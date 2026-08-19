@@ -398,9 +398,13 @@ export default function RoomScene({
   screenContent,
 }: RoomSceneWrapperProps) {
   const [showInstructions, setShowInstructions] = useState(true);
+  const canvasElementRef = useRef<HTMLCanvasElement | null>(null);
 
   const handleClick = () => {
-    document.body.requestPointerLock();
+    const canvasElement = canvasElementRef.current;
+    if (canvasElement) {
+      void canvasElement.requestPointerLock().catch(() => undefined);
+    }
     setShowInstructions(false);
   };
 
@@ -420,7 +424,8 @@ export default function RoomScene({
         camera={{ position: [0.85, 1.0, 0.15], fov: 60, near: 0.1, far: 100 }}
         shadows
         gl={{ alpha: false }}
-        onCreated={({ scene }) => {
+        onCreated={({ gl, scene }) => {
+          canvasElementRef.current = gl.domElement;
           scene.background = new THREE.Color("#0a0a1a");
         }}
       >
@@ -457,6 +462,12 @@ export default function RoomScene({
             </div>
             <p className="text-purple-300 text-sm mt-4 animate-pulse">Click anywhere to begin</p>
           </div>
+        </div>
+      )}
+
+      {showInstructions && !isBooted && (
+        <div className="pointer-events-none absolute bottom-8 left-1/2 z-30 -translate-x-1/2 whitespace-nowrap text-center text-sm font-semibold tracking-wide text-cyan-300 animate-bounce">
+          Press anywhere to move around
         </div>
       )}
 
