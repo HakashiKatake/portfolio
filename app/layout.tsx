@@ -29,7 +29,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={cn(playfair.variable, inter.variable, "font-sans", geist.variable)}>
-      <body className="antialiased font-inter">
+      <body className="antialiased font-inter" suppressHydrationWarning>
         {children}
         <ModeToggle />
       </body>

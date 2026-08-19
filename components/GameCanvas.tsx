@@ -22,7 +22,7 @@ export function GameCanvas({ data, onExit, onOpenSimple }: GameCanvasProps) {
       const { GameScene } = await import("@/game/GameScene");
 
       const config: Phaser.Types.Core.GameConfig = {
-        type: Phaser.AUTO,
+        type: Phaser.CANVAS,
         width: 960,
         height: 540,
         parent: gameRef.current!,
