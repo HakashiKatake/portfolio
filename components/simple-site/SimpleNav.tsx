@@ -3,31 +3,38 @@
 import { usePathname } from "next/navigation";
 import RetroLinkButton from "@/components/simple-site/RetroLinkButton";
 
-const NAV_ITEMS = [
-  { href: "/simple", label: "Home" },
-  { href: "/simple/games", label: "Games" },
-  { href: "/simple/projects", label: "Projects" },
-  { href: "/simple/blog", label: "Blog" },
-  { href: "/simple/about", label: "About" },
-  { href: "/simple/contact", label: "Contact" },
-] as const;
+interface SimpleNavProps {
+  worldPath?: string;
+}
 
-function isPathActive(pathname: string, href: string): boolean {
-  if (href === "/simple") {
+function getNavItems(worldPath: string) {
+  return [
+    { href: worldPath, label: "Home" },
+    { href: `${worldPath}/games`, label: "Games" },
+    { href: `${worldPath}/projects`, label: "Projects" },
+    { href: `${worldPath}/blog`, label: "Blog" },
+    { href: `${worldPath}/about`, label: "About" },
+    { href: `${worldPath}/contact`, label: "Contact" },
+  ] as const;
+}
+
+function isPathActive(pathname: string, href: string, worldPath: string): boolean {
+  if (href === worldPath) {
     return pathname === href;
   }
 
   return pathname === href || pathname.startsWith(`${href}/`);
 }
 
-export default function SimpleNav() {
+export default function SimpleNav({ worldPath = "/simple" }: SimpleNavProps) {
   const pathname = usePathname();
+  const navItems = getNavItems(worldPath);
 
   return (
     <nav aria-label="Primary">
       <ul className="simple-nav-list">
-        {NAV_ITEMS.map((item) => {
-          const active = isPathActive(pathname, item.href);
+        {navItems.map((item) => {
+          const active = isPathActive(pathname, item.href, worldPath);
           return (
             <li key={item.href}>
               <RetroLinkButton

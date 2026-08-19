@@ -36,7 +36,7 @@ export interface Project {
   name: string;
   description: string;
   engine: string;
-  category: "mobile" | "pc" | "gamejam" | "personal" | "tools";
+  category: "mobile" | "pc" | "gamejam" | "personal" | "tools" | "saas" | "ecommerce" | "backend" | "systems" | "ai" | "fullstack";
 
   // Interactive game fields
   demo: string;
@@ -53,7 +53,7 @@ export interface Project {
   year?: number;
   cover?: string;
   featured?: boolean;
-  links?: { play?: string; github?: string; store?: string; linkedin?: string };
+  links?: { play?: string; github?: string; store?: string; linkedin?: string; demo?: string };
   engagement?: "personal" | "team";
   teamSize?: number;
   responsibilities?: string[];

@@ -10,9 +10,30 @@ export function ModeToggle() {
   // Don't show on landing page
   if (pathname === "/") return null;
 
-  const isSimple = pathname === "/simple";
-  const targetHref = isSimple ? "/cool" : "/simple";
-  const label = isSimple ? "🎮 Interactive Mode" : "📄 Simple Mode";
+  let targetHref: string | null = null;
+  let label: string | null = null;
+
+  if (pathname.startsWith("/world/web/simple")) {
+    targetHref = pathname.replace("/world/web/simple", "/world/web/cool");
+    label = "😎 Cool Mode";
+  } else if (pathname.startsWith("/world/web/cool")) {
+    targetHref = pathname.replace("/world/web/cool", "/world/web/simple");
+    label = "📄 Simple Mode";
+  } else if (pathname.startsWith("/world/game/simple")) {
+    targetHref = pathname.replace("/world/game/simple", "/world/game/cool");
+    label = "😎 Cool Mode";
+  } else if (pathname.startsWith("/world/game/cool")) {
+    targetHref = pathname.replace("/world/game/cool", "/world/game/simple");
+    label = "📄 Simple Mode";
+  } else if (pathname === "/simple") {
+    targetHref = "/cool";
+    label = "🎮 Interactive Mode";
+  } else if (pathname === "/cool") {
+    targetHref = "/simple";
+    label = "📄 Simple Mode";
+  }
+
+  if (!targetHref || !label) return null;
 
   return (
     <div className="fixed bottom-6 right-6 z-[9999]">

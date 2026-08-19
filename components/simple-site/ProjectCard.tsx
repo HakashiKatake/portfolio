@@ -7,7 +7,7 @@ import { RETRO_CARD_PROPS } from "@/components/simple-site/theme";
 
 interface ProjectCardProps {
   project: Project;
-  hrefBase: "/simple/projects" | "/simple/games";
+  hrefBase: string;
   hasCover: boolean;
   revealDelay?: number;
 }

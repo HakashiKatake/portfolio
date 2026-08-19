@@ -8,9 +8,10 @@ import { formatDate, resolveBlogSlug } from "@/lib/simple-site";
 interface BlogCardProps {
   blog: Blog;
   revealDelay?: number;
+  worldPath?: string;
 }
 
-export default function BlogCard({ blog, revealDelay = 0 }: BlogCardProps) {
+export default function BlogCard({ blog, revealDelay = 0, worldPath = "/simple" }: BlogCardProps) {
   const slug = resolveBlogSlug(blog);
 
   return (
@@ -27,7 +28,7 @@ export default function BlogCard({ blog, revealDelay = 0 }: BlogCardProps) {
               </span>
             ))}
           </div>
-          <RetroLinkButton href={`/simple/blog/${slug}`} variant="primary" className="simple-card-button">
+          <RetroLinkButton href={`${worldPath}/blog/${slug}`} variant="primary" className="simple-card-button">
             Read Post
           </RetroLinkButton>
         </div>

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useCallback, useEffect, useRef } from "react";
+import { useState, useCallback, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import dynamic from "next/dynamic";
 import { PortfolioData } from "@/components/types";
@@ -32,9 +32,10 @@ const GameCanvas = dynamic(
 
 interface Props {
   data: PortfolioData;
+  worldPath?: string;
 }
 
-export function CoolPortfolioClient({ data }: Props) {
+export function CoolPortfolioClient({ data, worldPath = "" }: Props) {
   const router = useRouter();
 
   /* isBooted = PC has been booted (SPACE/E pressed) */
@@ -46,8 +47,8 @@ export function CoolPortfolioClient({ data }: Props) {
   const [booting, setBooting] = useState(false);
 
   const handleOpenSimple = useCallback(() => {
-    router.push("/simple");
-  }, [router]);
+    router.push(`${worldPath}/simple`);
+  }, [router, worldPath]);
 
   /* --- SPACE/E pressed: boot the PC --- */
   const handleBootPC = useCallback(() => {

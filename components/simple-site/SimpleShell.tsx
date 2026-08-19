@@ -7,12 +7,25 @@ import { RETRO_THEME } from "@/components/simple-site/theme";
 interface SimpleShellProps {
   data: PortfolioData;
   children: React.ReactNode;
+  worldPath?: string;
 }
 
-export default function SimpleShell({ data, children }: SimpleShellProps) {
+function getCoolModeLink(worldPath: string): string {
+  // Extract the world from worldPath (e.g., "/world/game/simple" -> "/world/game/cool")
+  if (worldPath.includes("/world/game")) {
+    return "/world/game/cool";
+  }
+  if (worldPath.includes("/world/web")) {
+    return "/world/web/cool";
+  }
+  return "/cool"; // fallback
+}
+
+export default function SimpleShell({ data, children, worldPath = "/simple" }: SimpleShellProps) {
   const name = data.meta?.name ?? data.name;
   const title = data.meta?.title ?? data.title;
   const resumes = data.resumes ?? [{ label: "Resume", url: data.meta?.resumeUrl ?? "/resume.pdf" }];
+  const coolModeLink = getCoolModeLink(worldPath);
 
   return (
     <div className="simple-shell">
@@ -25,7 +38,7 @@ export default function SimpleShell({ data, children }: SimpleShellProps) {
             <p className="simple-wordmark">{name}</p>
             <p className="simple-wordmark-subtitle">{title}</p>
           </div>
-          <SimpleNav />
+          <SimpleNav worldPath={worldPath} />
         </div>
       </header>
 
@@ -50,6 +63,9 @@ export default function SimpleShell({ data, children }: SimpleShellProps) {
                 {resume.label}
               </RetroLinkButton>
             ))}
+            <RetroLinkButton href={coolModeLink} variant="secondary">
+              🎮 Cool Mode
+            </RetroLinkButton>
           </div>
         </div>
       </footer>

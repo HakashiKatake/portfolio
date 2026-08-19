@@ -1,0 +1,595 @@
+SAURABH — WEB WORLD MASTER PROJECT DATABASE
+
+PURPOSE This is the master source document for the Web World of
+Saurabh’s portfolio. It records each project using the industry-standard
+structure: what it is, problem, solution, role, features, engineering,
+outcome, technology, recruiter signal, and portfolio priority.
+
+PORTFOLIO POSITIONING Core identity: “I build products and systems —
+from user-facing applications to the infrastructure underneath them.”
+
+Primary capability areas: - Product Engineering - Backend Systems - AI
+Engineering - Distributed Systems
+
+Do not reduce the identity to “React developer”, “Next.js developer”,
+“MERN developer”, or “AI enthusiast”.
+
+PROJECT PROGRESSION Frontend -> Full-stack applications -> SaaS/product
+engineering -> Automation + AI -> Distributed systems ->
+Security/DevSecOps -> AI agent infrastructure -> Systems programming.
+
+============================================================ TIER S —
+FLAGSHIP PROJECTS
+============================================================
+
+1.  NEBULAREALTIME Category: Distributed Systems / Backend / Real-Time
+    Infrastructure Role: Backend / Systems Engineer
+
+What is it? A production-oriented real-time multiplayer backend built
+around horizontally scalable WebSocket servers, Redis coordination,
+matchmaking, game simulation, persistence, and observability.
+
+Problem: Real-time multiplayer systems must handle persistent
+connections, matchmaking, presence, state synchronization, concurrent
+actions, and scaling across multiple server instances.
+
+Key systems: - WebSocket multiplayer infrastructure - Horizontal
+WebSocket scaling - Redis Pub/Sub - Matchmaking and presence -
+Server-authoritative simulation - Leaderboards - PostgreSQL
+persistence - BullMQ workers - JWT authentication - Prometheus metrics -
+Structured logging - Rate limiting - Distributed locks
+
+Documented engineering evidence: - ~48K req/s single instance - ~96K
+req/s combined multi-instance - ~1.29 ms average WebSocket RTT - ~1.98
+ms handshake - 5K concurrent connection profile - <15 ms p99 event-loop
+latency in documented profile - Hardening for race conditions, N+1
+queries, migration concurrency, connection limits, and WebSocket
+validation
+
+Tech: Node.js, TypeScript, Fastify, WebSocket, Redis, PostgreSQL,
+BullMQ, Docker, Prometheus, Pino, Zod
+
+Portfolio positioning: “I built and load-tested a horizontally scalable
+real-time multiplayer backend using WebSockets, Redis and PostgreSQL.”
+
+Recruiter signal: Distributed systems + backend architecture +
+performance engineering
+
+Priority: FLAGSHIP
+
+2.  SOCIOCONNECT Category: Full-Stack SaaS / Social Media Infrastructure
+    Role: Full-Stack Developer
+
+What is it? A centralized social media management and syndication
+platform for creators, agencies and brands.
+
+Problem: Content teams normally create and manage content separately
+across multiple social platforms.
+
+Solution: One system for creation, platform-specific customization,
+scheduling, publishing, community management and analytics.
+
+Key features: - Omnichannel composer - Master Mode / platform-specific
+overrides - Live device previews - Visual thread builder - Scheduled
+publishing - Background job processing - Retry handling - Syndication
+monitoring - Unified inbox - Analytics - Content calendar - Media
+processing - AI-assisted content generation
+
+Engineering focus: Cross-platform APIs, platform-specific content rules,
+scheduling, media processing, rate limits, retries, API failures, and
+complex composer state.
+
+Tech: Next.js 16, React 19, TypeScript, Tailwind CSS, Zustand,
+PostgreSQL, Prisma, Supabase, Upstash QStash, Redis, ImageKit, Recharts,
+Zod, Groq
+
+Live: https://socioconnect.stopwatchgames.com/
+
+Portfolio positioning: “A multi-platform publishing platform that turns
+one piece of content into a coordinated publishing workflow across
+multiple social networks.”
+
+Recruiter signal: Product engineering + full-stack architecture + APIs +
+async systems
+
+Priority: FLAGSHIP
+
+3.  GUARDRAIL / VIBEAUDIT Category: AI / DevSecOps / Security Role:
+    Backend Developer
+
+What is it? An AI-native production-readiness auditing platform for
+AI/vibe-coded applications, plus a standalone security CLI.
+
+Problem: AI-generated applications can contain exposed secrets,
+vulnerable dependencies, insecure code, compliance gaps, configuration
+problems, and deployment risks.
+
+Key systems: - Seven parallel scanner modules - Secrets scanning -
+Dependency vulnerabilities - AST analysis - OSINT - Compliance - License
+analysis - Unused dependency analysis - Vibe Score - GO / Conditional GO
+/ NO GO - Production-readiness assessment - Deployment intelligence -
+Remediation roadmap - AI remediation - Scan history/trends
+
+Vibeguard CLI: - Semgrep - Gitleaks - Trivy - OWASP Dependency-Check -
+Concurrent scanning - Normalization - Deduplication - Severity
+correlation - LLM summaries/fix prompts - Git pre-push hooks
+
+Pipeline: Repository extraction -> hashing -> caching -> concurrent
+scanning -> deduplication -> scoring -> readiness analysis ->
+persistence.
+
+Tech: TypeScript, Express, Python, MongoDB, Semgrep, Gitleaks, Trivy,
+OWASP Dependency-Check, OpenAI-compatible APIs
+
+Portfolio positioning: “An automated security and production-readiness
+gate for AI-generated applications.”
+
+Recruiter signal: Security engineering + backend architecture + AI +
+developer tooling
+
+Priority: FLAGSHIP
+
+4.  SRE INCIDENT TRIAGE ENV Category: AI Agents / Evaluation
+    Infrastructure / SRE Role: Developer / Team Member
+
+What is it? A deterministic environment for evaluating AI agents on
+realistic incident-response workflows.
+
+Problem: Real SRE incidents require evidence gathering, root-cause
+analysis, severity classification, safe mitigation, execution,
+postmortems and closure. Many agent benchmarks do not model this
+workflow.
+
+Key systems: - Deterministic scenarios - Easy / medium / hard
+difficulty - Public / holdout splits - Alerts, logs, traces and service
+metadata - Typed Pydantic contracts - Action system - Reward shaping -
+Deterministic grading - Inference runner - Benchmark runner - Docker
+deployment - FastAPI API
+
+Grading: Root cause, severity, mitigation, trace evidence, safety,
+efficiency, postmortem quality.
+
+Documented benchmark: April 8, 2026 deployment benchmark reported mean
+score 0.99 across six episodes.
+
+Achievement: User-reported: qualified the team for the Meta x Hugging
+Face hackathon and national-level Bangalore round. Treat as
+user-reported until official evidence is verified.
+
+Tech: Python, FastAPI, Pydantic, Docker, OpenEnv, LLM APIs
+
+Portfolio positioning: “A deterministic environment for testing whether
+AI agents can safely diagnose and resolve production-style incidents.”
+
+Recruiter signal: AI agents + evaluation + infrastructure + safety
+
+Priority: FLAGSHIP
+
+5.  CHECKPOINT Category: SaaS / Internal Tools / Analytics Role:
+    Full-Stack Developer
+
+What is it? An internal command center for game studios combining
+project management, production health and community analytics.
+
+Problem: Studio information can be fragmented between task managers,
+Discord, analytics dashboards and spreadsheets.
+
+Key features: - Kanban project management - Studio health scoring -
+RBAC - Projects, tasks and subtasks - Comments - Attachments -
+Milestones - Community metrics - Discord alerts - Analytics - Inactivity
+detection
+
+Engineering: Relational PostgreSQL architecture covering projects,
+members, columns, tasks, subtasks, comments, attachments and metrics.
+Server Components handle heavier data retrieval while the interactive
+Kanban remains client-side.
+
+Tech: Next.js 16, React 19, TypeScript, Supabase, PostgreSQL, Zustand,
+TanStack Query, dnd-kit, Zod, Vercel
+
+Portfolio positioning: “A production command center that connects game
+development workflows, team health and external community metrics.”
+
+Recruiter signal: Full-stack product engineering + relational
+architecture + RBAC
+
+Priority: FLAGSHIP
+
+6.  AURA Category: HealthTech / AI / Product Engineering Role: Backend
+    Developer
+
+What is it? An AI-powered women’s wellness platform designed around
+daily guidance rather than traditional calendar-based cycle tracking.
+
+Problem areas: - High-friction onboarding - Rigid cycle assumptions -
+Irregular cycles - PCOS considerations - Generic nutrition
+recommendations - Lifestyle constraints
+
+Core idea: Action-oriented, symptom-driven guidance rather than
+calendar-first tracking.
+
+Key features: - Low-friction daily check-ins - Symptom-driven
+cycle-phase inference - Indian-context nutrition - PCOS-aware
+recommendations - Fasting modes - Exercise/yoga recommendations -
+Stealth Mode - Mood prediction - AI voice companion - Hinglish
+interaction
+
+Technical challenge: Speech -> Whisper -> LLM routing -> response ->
+ElevenLabs TTS
+
+Tech: Next.js, React, AI APIs, Whisper, OpenRouter, ElevenLabs,
+react-tinder-card, react-player
+
+Achievement: User-reported: 1st place, Summer Hacks 2025. Treat as
+user-reported until official result is verified.
+
+Live: https://aura-sh.vercel.app/
+
+Portfolio positioning: “AI-powered women’s wellness platform that
+converts daily health signals into personalized actions.”
+
+Recruiter signal: AI product engineering + backend systems + health-tech
+product thinking
+
+Important: Do not claim medical validation or clinical accuracy without
+evidence.
+
+Priority: FLAGSHIP
+
+============================================================ TIER A —
+STRONG SUPPORTING PROJECTS
+============================================================
+
+7.  AUTONOMOUS AI LEAD GENERATION ENGINE Category: Automation / AI / Web
+    Scraping Role: Full-Stack & Automation Engineer
+
+Problem: Sales teams spend large amounts of time manually searching
+freelance platforms, communities and job boards.
+
+Solution: A 24/7 pipeline: scrape -> filter -> queue -> AI qualification
+-> scoring -> outreach draft -> Discord delivery.
+
+Key engineering: - 15+ sources - Tiered scraping - Concurrent
+execution - curl_cffi browser TLS fingerprinting - Real-time Discord
+ingestion - SQLite queue - Heuristic pre-filter - LLM qualification -
+Lead scoring - Outreach drafts - Health monitoring - Self-healing alerts
+
+Tech: Python, SQLite, concurrent.futures, curl_cffi, BeautifulSoup,
+lxml, Groq/Llama, Discord.py, Flask, Docker
+
+Priority: STRONG SUPPORTING
+
+8.  KHETIVETI Category: AgriTech / Mobile / Full-Stack Role: Full Stack
+    Developer & Team Lead
+
+Problem: Farmers face fragmented access to crop information, disease
+analysis, weather, marketplaces, government schemes and expert support.
+
+Solution: Multi-role agricultural ecosystem for farmers, dealers and
+officials.
+
+Key features: - AI crop analysis - Disease detection - MRL calculator -
+Resource optimization - Marketplace - Inventory - Weather - Government
+scheme discovery - Eligibility checking - Community - Expert chat -
+Multilingual support
+
+Tech: Node.js, Express, TypeScript, MongoDB, Redis, JWT, Cloudinary,
+React Native, Expo, Zustand, NativeWind, i18next
+
+Achievement: User-reported: Top 3 in SIH 2025 internal hackathon.
+
+Priority: STRONG SUPPORTING
+
+9.  LYSTRE Category: E-commerce / Full-Stack Role: Team project; exact
+    ownership should be verified before final case study.
+
+Problem: Build a complete fashion-commerce experience, not only a
+storefront.
+
+Customer features: Product discovery, filtering, product details, cart,
+wishlist, reviews, size guide, fit quiz, AI recommendations, checkout,
+orders, discounts.
+
+Admin features: Products, vendors, orders, invoices, payments, coupons,
+reports, RBAC.
+
+Tech: Next.js 15, TypeScript, PostgreSQL, Prisma, Zustand, JWT, Radix
+UI, Framer Motion, Recharts
+
+Achievement: User-reported: Top 5 at Odoo x SPIT national-level
+hackathon.
+
+Priority: STRONG SUPPORTING
+
+10. AI CHAT APPLICATION Category: AI / Full-Stack Role: Full-Stack
+    Developer
+
+Problem: Build a persistent AI chat product rather than a simple AI API
+wrapper.
+
+Key features: - GitHub OAuth - Persistent conversations - Message
+history - Streaming responses - Conversation CRUD - Responsive UI -
+Modular AI provider architecture
+
+Architecture: AIProvider interface -> OpenRouter / OpenAI /
+Anthropic-compatible providers
+
+Tech: Next.js, React, TypeScript, PostgreSQL, Drizzle, NextAuth,
+Zustand, OpenRouter
+
+Live: https://ai-chat-app-omega-blond.vercel.app/
+
+Priority: STRONG SUPPORTING
+
+11. PANDOAI Category: AI / HealthTech / Product Role: Team project;
+    exact responsibility should be verified.
+
+Problem: Provide an accessible wellness product combining AI
+conversation, mood tracking, reflection, mindfulness and analytics.
+
+Key features: AI chat, mood tracking, journaling, mindfulness, wellness
+games, analytics, crisis detection, data export, guest mode,
+authenticated mode, responsive UI, dark/light theme.
+
+Tech: Next.js 14, React 19, Tailwind CSS, MongoDB, Mongoose, Clerk,
+OpenRouter, Zustand, React Query, Recharts
+
+Achievement: User-reported: Top 5 teams selected to present at demo day.
+
+Live: https://pando-ai-iota.vercel.app/
+
+Important: Do not make clinical or medical efficacy claims without
+evidence.
+
+Priority: STRONG SUPPORTING
+
+12. GO JSON DATABASE Category: Systems Programming / Backend Role:
+    Developer
+
+Problem: Learn database-like file storage and concurrency without
+relying on an external database server or ORM.
+
+Solution: Lightweight JSON-based database in Go.
+
+Key engineering: - CRUD - Collections - Concurrent access - Mutex
+synchronization - Atomic writes - Temporary-file replacement - Logging
+
+Tech: Go
+
+Priority: SUPPORTING
+
+13. NES EMULATOR IN C++ Category: Systems Programming / Emulation
+    Status: Ongoing Role: Developer
+
+Problem: Understand hardware architecture and emulation by building an
+NES emulator from first principles.
+
+Current work: - 6502 CPU - CPU registers - Memory - Bus architecture -
+Address/data flow - NES memory architecture
+
+Current repository files shown: bus.cpp, bus.h, main.cpp, olc6502.cpp,
+olc6502.h plus architecture documentation/diagrams.
+
+Tech: C++
+
+Positioning: “Building an NES Emulator from Scratch in C++”
+
+Do not call it finished until the major emulator components are actually
+implemented.
+
+Priority: SUPPORTING / POTENTIAL FUTURE FLAGSHIP
+
+14. SWAGAR Category: Frontend / AR / Product UI Role: Team project;
+    exact responsibility should be verified.
+
+Problem: Create a web experience for virtual try-on.
+
+Solution: Virtual try-on website.
+
+Live: https://swag-ar-website.vercel.app/
+
+Priority: SUPPORTING
+
+15. IDEACKERS / LEARNIFY Category: EdTech / Gamification / Hackathon
+    Role: Team project; exact role should be verified.
+
+Problem: Traditional learning can struggle with motivation, engagement
+and practical application.
+
+Solution: Gamified learning platform with project-based learning,
+points, leaderboards, rewards, skill progression, guilds and AI code
+evaluation concepts.
+
+Live: https://ideakers.vercel.app/
+
+Priority: SUPPORTING
+
+============================================================ TIER B —
+SUPPORTING / LEARNING PROJECTS
+============================================================
+
+16. DROPLY Category: Full-Stack / File Management
+
+Problem: Provide simple personal cloud-style file management.
+
+Features: - Authentication - File uploads - File management - Starring -
+Trash - Responsive UI
+
+Tech: Next.js, HeroUI, Clerk, Neon PostgreSQL, Drizzle, ImageKit
+
+Live: https://droply-opal.vercel.app/
+
+Priority: ARCHIVE / SUPPORTING
+
+17. TRAVEL CAMPING APP Category: Frontend / UI Engineering
+
+Problem: Design an experience for discovering and planning camping
+trips.
+
+Features: - Responsive UI - Camping discovery - Booking concepts -
+Maps/location - Outdoor-focused design
+
+Tech: TypeScript, modern web technologies, Vercel
+
+Live: https://travel-camping-app.vercel.app/
+
+Primary value: Visual/frontend design.
+
+Priority: ARCHIVE / SUPPORTING
+
+18. FERP Category: Unknown / Needs Verification
+
+Live: https://ferp-six.vercel.app/
+
+There is not enough reliable information yet to describe its purpose,
+stack, role, features or results. Do not invent them.
+
+Priority: UNRANKED
+
+19. DJANGO POKEDEX Category: Django / Backend Fundamentals Role:
+    Developer / Learning project
+
+Problem: Build a database-driven web application while learning Django.
+
+Features: - Pokémon database - Search - Detailed Pokémon pages - Stats -
+Abilities - Responsive interface
+
+Tech: Python, Django, SQLite, HTML/CSS, Bootstrap
+
+Priority: ARCHIVE
+
+20. MATH VISUALIZER Category: Frontend / Visualization Status: Early
+    project
+
+Problem: Explore mathematical concepts through interactive
+visualization.
+
+Live: https://math-visualizer-chi.vercel.app/
+
+Priority: ARCHIVE
+
+============================================================ RECOMMENDED
+WEB WORLD ============================================================
+
+FEATURED: 1. NebulaRealtime 2. SocioConnect 3. GuardRail 4. Aura 5. SRE
+Incident Triage Env 6. Checkpoint
+
+SELECTED BUILDS: 7. Autonomous AI Lead Generation Engine 8. KhetiVeti 9.
+Lystré 10. AI Chat Application 11. PandoAI 12. NES Emulator 13. Go JSON
+Database 14. SwagAR
+
+EXPERIMENTS / ARCHIVE: 15. Droply 16. Ideackers / Learnify 17. Travel
+Camping App 18. FERP 19. Math Visualizer 20. Django Pokédex
+
+============================================================
+INDUSTRY-STANDARD PROJECT CASE STUDY FORMAT
+============================================================
+
+Every flagship/serious project should eventually have:
+
+1.  Project name
+2.  One-line positioning statement
+3.  Live Demo / GitHub / Case Study links
+4.  Overview
+5.  Problem
+6.  Solution
+7.  My Role / Ownership
+8.  Key Features
+9.  Engineering / Architecture
+10. Challenges
+11. Technical Decisions / Tradeoffs
+12. Results / Outcomes
+13. What I Learned
+14. Relevant Tech Stack
+15. Links
+
+Weak presentation: “Next.js + React + Tailwind + PostgreSQL + Prisma”
+
+Strong presentation: “Built a multi-instance WebSocket backend with
+Redis coordination, distributed matchmaking, authoritative simulation
+and PostgreSQL persistence; load-tested it to ~96K req/s across
+instances.”
+
+Focus on: Problem -> Solution -> Ownership -> Engineering -> Evidence ->
+Outcome.
+
+============================================================ TWO-WORLDS
+PORTFOLIO DIRECTION
+============================================================
+
+The current portfolio is primarily a Game Developer portfolio. The new
+site should become one personal universe containing two worlds.
+
+WORLD 1: GAME WORLD - Game development - Unity / Godot - Game jams -
+Game projects - Game design - Game development writing - Interactive
+game experiences
+
+WORLD 2: WEB WORLD - Full-stack products - Backend engineering - AI -
+Distributed systems - DevSecOps - Automation - Systems projects
+
+The Web World should not simply be another project grid. It should have
+the same depth and visual identity as the Game World while clearly
+communicating a different engineering discipline.
+
+The existing /cool route must remain important: - Three.js 3D room -
+Phaser top-down mini-game - NPC interactions - Dialogue - Portfolio
+information inside the game world
+
+The current portfolio already has: - /simple: retro-pixel portfolio -
+/cool: interactive 3D/game portfolio - /: mode selection landing page -
+/admin: contact submissions - /api/contact: MongoDB-backed contact form
+
+Do not remove the mini-game merely to add Web World.
+
+============================================================ ACHIEVEMENT
+CLAIM STATUS
+============================================================
+
+User-reported: - Aura: 1st place, Summer Hacks 2025 - SRE Incident
+Triage Env: qualified for Meta x Hugging Face hackathon and
+national-level Bangalore round - KhetiVeti: Top 3, SIH 2025 internal
+hackathon - Lystré: Top 5, Odoo x SPIT national-level hackathon -
+PandoAI: Top 5 demo-day presentation teams
+
+Use official event evidence when available. Until then, preserve these
+as user-reported achievements rather than silently presenting them as
+independently verified.
+
+Do not claim medical validation for health-tech prototypes without
+evidence.
+
+============================================================ CURRENT
+PORTFOLIO TECHNICAL CONTEXT
+============================================================
+
+Stack: - Next.js 16.3 App Router - TypeScript 6 - Tailwind CSS v4 -
+tw-animate-css - pixel-retroui - shadcn utilities - Three.js -
+@react-three/fiber - @react-three/drei - Phaser 4 - Framer Motion -
+Lucide React - MongoDB - Static portfolio.json - Markdown blog posts -
+Playfair Display, Inter, Geist, Jersey 10
+
+Architecture: 1. Landing page at / 2. Simple Mode at /simple/* 3. Cool
+Mode at /cool 4. Admin/contact infrastructure at /admin and /api/contact
+
+Simple Mode: Dark purple/indigo retro-pixel theme using pixel-retroui
+and custom simple.css. Pages include home, about, projects, project
+detail, contact, blog, games, and game detail.
+
+Cool Mode: Three.js 3D room + Phaser top-down pixel game. Visitors can
+explore, interact with NPCs and receive portfolio information.
+
+Data: portfolio.json contains projects, skills, blogs, game jams,
+achievements, testimonials, career timeline and NPC dialogue.
+
+Contact: Contact form -> /api/contact -> MongoDB. Admin dashboard
+displays submissions.
+
+Important current CSS observation: The simple route has two competing
+style systems: 1. globals.css with RetroUI/brutalist variables 2.
+simple.css with dark purple pixel variables This can create visual
+conflicts. Avoid making unrelated visual changes while restructuring the
+information architecture unless necessary.
+
+============================================================ END OF
+MASTER PROJECT DATABASE
+============================================================

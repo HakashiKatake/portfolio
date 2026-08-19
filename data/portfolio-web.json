@@ -1,0 +1,757 @@
+{
+  "meta": {
+    "name": "Saurabh Yadav",
+    "title": "Full-Stack & Systems Developer",
+    "location": "Mumbai, India",
+    "palette": {
+      "primary": "#0a1628",
+      "accent": "#06b6d4",
+      "accent2": "#0ea5e9",
+      "muted": "#7dd3fc",
+      "dark": "#0c1220"
+    },
+    "resumeUrl": "/resumes/SaurabhYadav-FullStackDeveloper.pdf"
+  },
+  "name": "Saurabh Yadav",
+  "title": "Full-Stack & Systems Developer",
+  "about": {
+    "bio": "Full-stack developer building production-grade products from frontend to distributed systems. I architect scalable backends, real-time infrastructure, and AI-powered applications that solve real problems at scale.",
+    "location": "Mumbai, India",
+    "avatar": "/assets/me.png"
+  },
+  "skills": [
+    {
+      "name": "Full-Stack Development",
+      "level": "Advanced",
+      "description": "Next.js, React, TypeScript, Node.js - building complete products from UI to API"
+    },
+    {
+      "name": "Backend & Systems",
+      "level": "Advanced",
+      "description": "Distributed systems, WebSockets, Redis, PostgreSQL, horizontal scaling, load testing"
+    },
+    {
+      "name": "AI Engineering",
+      "level": "Advanced",
+      "description": "LLM integration, agent architectures, evaluation systems, production AI workflows"
+    },
+    {
+      "name": "DevSecOps",
+      "level": "Intermediate",
+      "description": "Security scanning, CI/CD, Docker, monitoring, production-readiness automation"
+    },
+    {
+      "name": "Systems Programming",
+      "level": "Intermediate",
+      "description": "Go, C++, low-level system architecture, emulation, database internals"
+    },
+    {
+      "name": "Cloud & Infrastructure",
+      "level": "Intermediate",
+      "description": "AWS, deployment pipelines, observability, metrics, distributed tracing"
+    }
+  ],
+  "projects": [
+    {
+      "id": "nebularealtime",
+      "name": "NebulaRealtime",
+      "description": "Production-grade real-time multiplayer backend with horizontally scalable WebSocket servers, Redis coordination, matchmaking, and authoritative simulation. Load-tested to ~96K req/s across instances.",
+      "engine": "Node.js + TypeScript",
+      "demo": "",
+      "github": "",
+      "linkedin": "",
+      "category": "backend",
+      "platform": ["server", "distributed"],
+      "tags": ["WebSockets", "Redis", "PostgreSQL", "Real-Time", "Distributed"],
+      "role": "Backend / Systems Engineer",
+      "whatILearned": "Built and scaled a real-time multiplayer infrastructure with WebSocket horizontal scaling, server-authoritative simulation, and comprehensive observability",
+      "tools": ["Node.js", "TypeScript", "Fastify", "WebSocket", "Redis", "PostgreSQL", "BullMQ", "Docker", "Prometheus"],
+      "year": 2026,
+      "cover": "/assets/projects/web/nebularealtime.png",
+      "featured": true,
+      "learning": {
+        "concepts": [
+          "Horizontally scalable WebSocket architecture with Redis Pub/Sub coordination",
+          "Server-authoritative game simulation preventing client-side cheating",
+          "Distributed matchmaking with presence tracking across instances",
+          "Production observability with Prometheus metrics and structured logging"
+        ],
+        "mechanics": [
+          "~48K req/s single instance, ~96K req/s multi-instance proven capacity",
+          "~1.29ms average WebSocket RTT, ~1.98ms handshake latency",
+          "5K concurrent connection load profile with stable performance",
+          "Distributed locks for race condition prevention"
+        ],
+        "lessons": [
+          "Real-time systems require careful state synchronization and conflict resolution",
+          "Load testing early reveals scalability bottlenecks before production",
+          "Observability is not optional for distributed systems"
+        ]
+      },
+      "links": {},
+      "engagement": "personal",
+      "teamSize": 1,
+      "responsibilities": [
+        "Designed and implemented full WebSocket scaling architecture",
+        "Built matchmaking, presence, and leaderboard systems",
+        "Integrated PostgreSQL persistence with BullMQ workers",
+        "Load-tested and hardened for production deployment"
+      ]
+    },
+    {
+      "id": "socioconnect",
+      "name": "SocioConnect",
+      "description": "Centralized social media management SaaS - create once, publish everywhere. Omnichannel composer, platform-specific customization, scheduling, unified inbox, and analytics for creators and agencies.",
+      "engine": "Next.js + React",
+      "demo": "https://socioconnect.stopwatchgames.com/",
+      "github": "",
+      "linkedin": "",
+      "category": "saas",
+      "platform": ["web"],
+      "tags": ["Next.js", "React", "TypeScript", "PostgreSQL", "Supabase", "API Integration"],
+      "role": "Full-Stack Developer",
+      "whatILearned": "Architected a multi-platform publishing workflow with complex state management, cross-platform API orchestration, and async job processing",
+      "tools": ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Zustand", "PostgreSQL", "Prisma", "Supabase", "Upstash QStash", "Redis", "ImageKit"],
+      "year": 2025,
+      "cover": "/assets/projects/web/socioconnect.png",
+      "featured": true,
+      "learning": {
+        "concepts": [
+          "Omnichannel composer with Master Mode + platform-specific overrides",
+          "Live device previews for multiple platforms simultaneously",
+          "Scheduled publishing with retry handling and monitoring",
+          "Unified inbox aggregating interactions across platforms"
+        ],
+        "mechanics": [
+          "Visual thread builder for Twitter/LinkedIn multi-post chains",
+          "Media processing pipeline with ImageKit CDN",
+          "Background job orchestration with QStash",
+          "Platform-specific content rules and validation"
+        ],
+        "lessons": [
+          "Cross-platform APIs require careful rate limiting and error handling",
+          "Complex composer state benefits from Zustand over Context API",
+          "Async job processing is essential for reliable publishing"
+        ]
+      },
+      "links": {
+        "demo": "https://socioconnect.stopwatchgames.com/"
+      },
+      "engagement": "personal",
+      "teamSize": 1,
+      "responsibilities": [
+        "Designed and built the full-stack architecture",
+        "Implemented omnichannel composer and platform integrations",
+        "Built scheduling system with background job processing",
+        "Integrated analytics and unified inbox features"
+      ]
+    },
+    {
+      "id": "guardrail",
+      "name": "GuardRail / VibeAudit",
+      "description": "AI-native production-readiness platform for vibe-coded apps. Seven parallel security scanners (secrets, vulnerabilities, AST analysis, OSINT, compliance) with AI remediation and deployment intelligence.",
+      "engine": "TypeScript + Python",
+      "demo": "",
+      "github": "",
+      "linkedin": "",
+      "category": "devsecops",
+      "platform": ["cli", "web"],
+      "tags": ["Security", "AI", "DevSecOps", "Backend", "Python"],
+      "role": "Backend Developer",
+      "whatILearned": "Built a multi-scanner security platform with concurrent execution, result normalization, and AI-powered remediation",
+      "tools": ["TypeScript", "Express", "Python", "MongoDB", "Semgrep", "Gitleaks", "Trivy", "OWASP Dependency-Check", "OpenAI"],
+      "year": 2025,
+      "cover": "/assets/projects/web/guardrail.png",
+      "featured": true,
+      "learning": {
+        "concepts": [
+          "Seven parallel scanner modules for comprehensive security analysis",
+          "Repository extraction, hashing, and caching for efficiency",
+          "Vibe Score calculation based on production-readiness criteria",
+          "AI-powered remediation with contextual fix suggestions"
+        ],
+        "mechanics": [
+          "Concurrent scanning with normalization and deduplication",
+          "Severity correlation across different scanner outputs",
+          "Git pre-push hooks for early security feedback",
+          "Scan history tracking and trend analysis"
+        ],
+        "lessons": [
+          "Security tooling must be fast to fit developer workflows",
+          "Normalization is critical when aggregating multiple scanner outputs",
+          "AI remediation must provide actionable, context-aware suggestions"
+        ]
+      },
+      "links": {},
+      "engagement": "personal",
+      "teamSize": 1,
+      "responsibilities": [
+        "Architected multi-scanner concurrent execution pipeline",
+        "Built result normalization and scoring algorithms",
+        "Integrated AI remediation with LLM APIs",
+        "Created CLI tool with pre-push hook system"
+      ]
+    },
+    {
+      "id": "sre-incident-triage",
+      "name": "SRE Incident Triage Environment",
+      "description": "Deterministic evaluation environment for AI agents performing realistic SRE incident response. Graded on root cause identification, severity assessment, safe mitigation, and execution quality.",
+      "engine": "Python + FastAPI",
+      "demo": "",
+      "github": "",
+      "linkedin": "",
+      "category": "ai",
+      "platform": ["api"],
+      "tags": ["AI", "Python", "FastAPI", "SRE", "Evaluation"],
+      "role": "Developer / Team Member",
+      "whatILearned": "Designed a deterministic agent evaluation framework modeling real SRE workflows with typed contracts and reward shaping",
+      "tools": ["Python", "FastAPI", "Pydantic", "Docker", "OpenEnv", "LLM APIs"],
+      "year": 2026,
+      "cover": "/assets/projects/web/sre-triage.png",
+      "featured": true,
+      "learning": {
+        "concepts": [
+          "Deterministic scenarios with easy/medium/hard difficulty progression",
+          "Public and holdout evaluation splits for benchmark integrity",
+          "Typed Pydantic contracts for consistent action interfaces",
+          "Reward shaping for multi-faceted grading (root cause, severity, safety, efficiency)"
+        ],
+        "mechanics": [
+          "Alerts, logs, traces, and service metadata as agent inputs",
+          "Deterministic grading based on predefined correct solutions",
+          "Inference runner for testing agent implementations",
+          "Docker deployment for reproducible evaluation"
+        ],
+        "lessons": [
+          "Agent evaluation must be deterministic for reliable benchmarking",
+          "Real-world workflows require multi-step reward shaping",
+          "Documented benchmark results achieved mean score 0.99 across six episodes"
+        ],
+        "results": [
+          "Team qualified for Meta x Hugging Face hackathon national round"
+        ]
+      },
+      "links": {},
+      "engagement": "team",
+      "teamSize": 4,
+      "responsibilities": [
+        "Contributed to scenario design and evaluation framework",
+        "Implemented action system and grading logic",
+        "Built inference runner and benchmark tooling",
+        "Deployed with Docker and FastAPI"
+      ]
+    },
+    {
+      "id": "aura",
+      "name": "Aura",
+      "description": "AI-powered women's wellness platform with daily symptom check-ins, cycle-phase inference, Indian-context nutrition, PCOS-aware recommendations, and AI voice companion with Hinglish interaction.",
+      "engine": "Next.js + AI APIs",
+      "demo": "https://aura-sh.vercel.app/",
+      "github": "",
+      "linkedin": "",
+      "category": "healthtech",
+      "platform": ["web"],
+      "tags": ["AI", "Next.js", "HealthTech", "Product", "Voice AI"],
+      "role": "Backend Developer",
+      "whatILearned": "Built an AI-driven health platform with voice interaction pipeline (Whisper → LLM routing → ElevenLabs TTS) and symptom-driven inference",
+      "tools": ["Next.js", "React", "Whisper", "OpenRouter", "ElevenLabs", "react-tinder-card"],
+      "year": 2025,
+      "cover": "/assets/projects/web/aura.png",
+      "featured": true,
+      "learning": {
+        "concepts": [
+          "Low-friction daily check-ins vs. traditional calendar tracking",
+          "Symptom-driven cycle-phase inference for irregular cycles",
+          "Indian-context nutrition recommendations with fasting mode support",
+          "AI voice companion with Hinglish natural language processing"
+        ],
+        "mechanics": [
+          "Speech-to-text with Whisper API",
+          "LLM routing for intent classification and response generation",
+          "Text-to-speech with ElevenLabs for natural voice output",
+          "Stealth Mode for privacy-conscious usage"
+        ],
+        "lessons": [
+          "Voice AI requires careful pipeline orchestration for low latency",
+          "Health-tech products must balance engagement with privacy",
+          "Action-oriented guidance is more useful than data-heavy dashboards"
+        ],
+        "results": [
+          "1st place at Summer Hacks 2025"
+        ]
+      },
+      "links": {
+        "demo": "https://aura-sh.vercel.app/"
+      },
+      "engagement": "team",
+      "teamSize": 3,
+      "responsibilities": [
+        "Built AI voice interaction pipeline",
+        "Integrated Whisper and ElevenLabs APIs",
+        "Implemented LLM routing and response generation",
+        "Designed backend architecture for health data"
+      ]
+    },
+    {
+      "id": "checkpoint",
+      "name": "Checkpoint",
+      "description": "Internal command center for game studios - Kanban project management, studio health scoring, RBAC, Discord integration, community analytics, and production milestone tracking.",
+      "engine": "Next.js + Supabase",
+      "demo": "",
+      "github": "",
+      "linkedin": "",
+      "category": "saas",
+      "platform": ["web"],
+      "tags": ["Next.js", "PostgreSQL", "Supabase", "RBAC", "Analytics"],
+      "role": "Full-Stack Developer",
+      "whatILearned": "Designed a relational PostgreSQL architecture for project management with RBAC, built server-side data handling with Next.js Server Components",
+      "tools": ["Next.js 16", "React 19", "TypeScript", "Supabase", "PostgreSQL", "Zustand", "TanStack Query", "dnd-kit"],
+      "year": 2025,
+      "cover": "/assets/projects/web/checkpoint.png",
+      "featured": false,
+      "learning": {
+        "concepts": [
+          "Relational PostgreSQL schema for projects, tasks, subtasks, comments, attachments",
+          "Role-based access control with granular permissions",
+          "Studio health scoring based on milestone progress and team activity",
+          "Discord webhook integration for alerts and notifications"
+        ],
+        "mechanics": [
+          "Kanban board with drag-and-drop task management",
+          "Nested subtask hierarchy with comment threads",
+          "Community metrics dashboard with Discord analytics",
+          "Inactivity detection and automated health scoring"
+        ],
+        "lessons": [
+          "Server Components reduce client bundle size for data-heavy dashboards",
+          "RBAC must be enforced at both API and UI layers",
+          "Studio health scoring provides actionable production insights"
+        ]
+      },
+      "links": {},
+      "engagement": "personal",
+      "teamSize": 1,
+      "responsibilities": [
+        "Designed relational database schema",
+        "Built Kanban board with drag-and-drop",
+        "Implemented RBAC and permission system",
+        "Integrated Discord webhooks and analytics"
+      ]
+    },
+    {
+      "id": "autonomous-lead-gen",
+      "name": "Autonomous AI Lead Generation Engine",
+      "description": "24/7 automated sales pipeline scraping 15+ sources. Scrapes, filters, queues, qualifies with LLM, scores leads, drafts outreach, and delivers to Discord. Self-healing with health monitoring.",
+      "engine": "Python",
+      "demo": "",
+      "github": "",
+      "linkedin": "",
+      "category": "automation",
+      "platform": ["server"],
+      "tags": ["Python", "Automation", "AI", "Web Scraping", "Discord"],
+      "role": "Full-Stack & Automation Engineer",
+      "whatILearned": "Built a fully autonomous scraping pipeline with concurrent execution, LLM qualification, and self-healing monitoring",
+      "tools": ["Python", "SQLite", "concurrent.futures", "curl_cffi", "BeautifulSoup", "lxml", "Groq/Llama", "Discord.py", "Flask", "Docker"],
+      "year": 2025,
+      "cover": "/assets/projects/web/lead-gen.png",
+      "featured": false,
+      "learning": {
+        "concepts": [
+          "Tiered scraping from 15+ freelance platforms, communities, and job boards",
+          "curl_cffi for browser TLS fingerprinting to bypass bot detection",
+          "Heuristic pre-filtering before expensive LLM qualification",
+          "Self-healing with health monitoring and automated alerts"
+        ],
+        "mechanics": [
+          "SQLite queue for deduplication and state tracking",
+          "Concurrent execution with thread pools",
+          "LLM-based lead scoring and qualification",
+          "Real-time Discord delivery with formatted outreach drafts"
+        ],
+        "lessons": [
+          "Web scraping at scale requires anti-detection strategies",
+          "Pre-filtering reduces LLM API costs significantly",
+          "Self-healing automation requires comprehensive health checks"
+        ]
+      },
+      "links": {},
+      "engagement": "personal",
+      "teamSize": 1,
+      "responsibilities": [
+        "Designed scraping pipeline with 15+ sources",
+        "Implemented concurrent execution and queueing",
+        "Built LLM qualification and scoring logic",
+        "Created Discord bot for real-time delivery"
+      ]
+    },
+    {
+      "id": "khetiveti",
+      "name": "KhetiVeti",
+      "description": "AgriTech mobile ecosystem for farmers - AI crop analysis, disease detection, MRL calculator, marketplace, weather, government schemes, and expert chat. Multi-role system for farmers, dealers, and officials.",
+      "engine": "Node.js + React Native",
+      "demo": "",
+      "github": "",
+      "linkedin": "",
+      "category": "mobile",
+      "platform": ["mobile"],
+      "tags": ["Node.js", "React Native", "MongoDB", "AI", "AgriTech"],
+      "role": "Full Stack Developer & Team Lead",
+      "whatILearned": "Led a multi-role AgriTech platform with AI crop analysis, built mobile UI with React Native, integrated weather and government APIs",
+      "tools": ["Node.js", "Express", "TypeScript", "MongoDB", "Redis", "JWT", "Cloudinary", "React Native", "Expo", "Zustand", "NativeWind", "i18next"],
+      "year": 2025,
+      "cover": "/assets/projects/web/khetiveti.png",
+      "featured": false,
+      "learning": {
+        "concepts": [
+          "Multi-role system with separate flows for farmers, dealers, and officials",
+          "AI crop analysis and disease detection with image processing",
+          "MRL (Maximum Residue Limit) calculator for pesticide safety",
+          "Government scheme discovery with eligibility checking"
+        ],
+        "mechanics": [
+          "Marketplace with inventory management for dealers",
+          "Weather integration for location-based forecasts",
+          "Community features with expert chat support",
+          "Multilingual interface with i18next"
+        ],
+        "lessons": [
+          "Mobile-first design is critical for rural farmer adoption",
+          "Government API integration requires careful error handling",
+          "Multilingual support must be baked in from the start"
+        ],
+        "results": [
+          "Top 3 in SIH 2025 internal hackathon"
+        ]
+      },
+      "links": {},
+      "engagement": "team",
+      "teamSize": 5,
+      "responsibilities": [
+        "Led backend architecture and API development",
+        "Built AI crop analysis and disease detection",
+        "Implemented marketplace and inventory system",
+        "Coordinated team execution as tech lead"
+      ]
+    },
+    {
+      "id": "lystre",
+      "name": "Lystré",
+      "description": "Full-stack fashion e-commerce platform with product discovery, filtering, cart, wishlist, reviews, AI recommendations, admin dashboard, vendor management, and analytics.",
+      "engine": "Next.js + PostgreSQL",
+      "demo": "",
+      "github": "",
+      "linkedin": "",
+      "category": "ecommerce",
+      "platform": ["web"],
+      "tags": ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "E-commerce"],
+      "role": "Team project - backend developer",
+      "whatILearned": "Built a production-grade e-commerce backend with vendor management, order processing, payment integration, and admin analytics",
+      "tools": ["Next.js 15", "TypeScript", "PostgreSQL", "Prisma", "Zustand", "JWT", "Radix UI", "Framer Motion", "Recharts"],
+      "year": 2025,
+      "cover": "/assets/projects/web/lystre.png",
+      "featured": false,
+      "learning": {
+        "concepts": [
+          "Multi-vendor marketplace architecture with RBAC",
+          "Product discovery with advanced filtering and search",
+          "Cart and wishlist with persistent state management",
+          "Admin dashboard with order, vendor, and payment analytics"
+        ],
+        "mechanics": [
+          "AI-powered product recommendations",
+          "Size guide and fit quiz for personalization",
+          "Coupon and discount management system",
+          "Invoice generation and payment tracking"
+        ],
+        "lessons": [
+          "E-commerce requires careful transaction handling and state consistency",
+          "Vendor multi-tenancy adds complexity to permission systems",
+          "Analytics dashboards must be performant with large datasets"
+        ],
+        "results": [
+          "Top 5 at Odoo x SPIT national-level hackathon"
+        ]
+      },
+      "links": {},
+      "engagement": "team",
+      "teamSize": 4,
+      "responsibilities": [
+        "Built backend API with vendor management",
+        "Implemented order processing and payment integration",
+        "Created admin analytics dashboard",
+        "Contributed to database schema design"
+      ]
+    },
+    {
+      "id": "ai-chat-app",
+      "name": "AI Chat Application",
+      "description": "Persistent AI chat product with GitHub OAuth, conversation history, streaming responses, modular AI provider architecture. Not just an API wrapper.",
+      "engine": "Next.js + PostgreSQL",
+      "demo": "https://ai-chat-app-omega-blond.vercel.app/",
+      "github": "",
+      "linkedin": "",
+      "category": "ai",
+      "platform": ["web"],
+      "tags": ["Next.js", "AI", "PostgreSQL", "Drizzle", "Streaming"],
+      "role": "Full-Stack Developer",
+      "whatILearned": "Built a production AI chat app with persistent state, streaming responses, and modular provider architecture",
+      "tools": ["Next.js", "React", "TypeScript", "PostgreSQL", "Drizzle", "NextAuth", "Zustand", "OpenRouter"],
+      "year": 2025,
+      "cover": "/assets/projects/web/ai-chat.png",
+      "featured": false,
+      "learning": {
+        "concepts": [
+          "Persistent conversation storage with PostgreSQL and Drizzle ORM",
+          "Streaming response handling with Server-Sent Events",
+          "Modular AIProvider interface for multiple LLM backends",
+          "GitHub OAuth integration with NextAuth"
+        ],
+        "mechanics": [
+          "Conversation CRUD with soft delete and archiving",
+          "Message history with context window management",
+          "Real-time streaming UI with loading states",
+          "Responsive design for mobile and desktop"
+        ],
+        "lessons": [
+          "Streaming responses improve perceived performance significantly",
+          "Modular provider architecture enables easy LLM switching",
+          "Persistent state is what separates products from demos"
+        ]
+      },
+      "links": {
+        "demo": "https://ai-chat-app-omega-blond.vercel.app/"
+      },
+      "engagement": "personal",
+      "teamSize": 1,
+      "responsibilities": [
+        "Built full-stack architecture with Next.js",
+        "Implemented streaming response system",
+        "Created modular AI provider interface",
+        "Integrated GitHub OAuth and user management"
+      ]
+    },
+    {
+      "id": "pandoai",
+      "name": "PandoAI",
+      "description": "AI wellness companion with mood tracking, journaling, mindfulness, wellness games, analytics, and crisis detection. Guest mode and authenticated flows with data export.",
+      "engine": "Next.js + MongoDB",
+      "demo": "https://pando-ai-iota.vercel.app/",
+      "github": "",
+      "linkedin": "",
+      "category": "healthtech",
+      "platform": ["web"],
+      "tags": ["Next.js", "AI", "MongoDB", "HealthTech", "Analytics"],
+      "role": "Team project - backend developer",
+      "whatILearned": "Built a mental wellness platform with AI chat, mood tracking, and crisis detection systems",
+      "tools": ["Next.js 14", "React 19", "Tailwind CSS", "MongoDB", "Mongoose", "Clerk", "OpenRouter", "Zustand", "React Query", "Recharts"],
+      "year": 2025,
+      "cover": "/assets/projects/web/pandoai.png",
+      "featured": false,
+      "learning": {
+        "concepts": [
+          "AI conversation with crisis keyword detection",
+          "Mood tracking with trend analysis and visualization",
+          "Journaling with reflection prompts",
+          "Wellness games for mindfulness and stress relief"
+        ],
+        "mechanics": [
+          "Guest mode for privacy-conscious users",
+          "Authenticated mode with data persistence",
+          "Data export for user ownership",
+          "Dark/light theme with responsive design"
+        ],
+        "lessons": [
+          "Crisis detection requires careful prompt engineering and escalation paths",
+          "Wellness products must balance engagement with emotional safety",
+          "Data portability builds user trust in health-tech"
+        ],
+        "results": [
+          "Top 5 teams selected for demo day presentation"
+        ]
+      },
+      "links": {
+        "demo": "https://pando-ai-iota.vercel.app/"
+      },
+      "engagement": "team",
+      "teamSize": 4,
+      "responsibilities": [
+        "Built backend with MongoDB and Clerk auth",
+        "Implemented AI chat with crisis detection",
+        "Created mood tracking and analytics system",
+        "Integrated wellness games and data export"
+      ]
+    },
+    {
+      "id": "go-json-db",
+      "name": "Go JSON Database",
+      "description": "Lightweight JSON-based database in Go with CRUD operations, collections, concurrent access with mutex synchronization, and atomic writes.",
+      "engine": "Go",
+      "demo": "",
+      "github": "",
+      "linkedin": "",
+      "category": "systems",
+      "platform": ["cli"],
+      "tags": ["Go", "Systems", "Database", "Concurrency"],
+      "role": "Developer",
+      "whatILearned": "Learned Go concurrency patterns, mutex synchronization, and atomic file operations while building a simple database",
+      "tools": ["Go"],
+      "year": 2025,
+      "cover": "/assets/projects/web/go-json-db.png",
+      "featured": false,
+      "learning": {
+        "concepts": [
+          "Collection-based JSON storage with file-per-collection",
+          "Mutex synchronization for concurrent read/write safety",
+          "Atomic writes with temporary file swap pattern",
+          "Basic query operations on JSON documents"
+        ],
+        "mechanics": [
+          "CRUD operations with type-safe Go interfaces",
+          "Concurrent access without data races",
+          "Logging for debugging and monitoring",
+          "Simple query DSL for filtering"
+        ],
+        "lessons": [
+          "Concurrency safety requires careful lock management",
+          "Atomic writes prevent data corruption during crashes",
+          "JSON databases trade flexibility for query performance"
+        ]
+      },
+      "links": {},
+      "engagement": "personal",
+      "teamSize": 1,
+      "responsibilities": [
+        "Designed database architecture in Go",
+        "Implemented CRUD operations with concurrency safety",
+        "Built atomic write system with file swaps",
+        "Created logging and error handling"
+      ]
+    },
+    {
+      "id": "nes-emulator",
+      "name": "NES Emulator in C++",
+      "description": "Building an NES emulator from scratch - 6502 CPU emulation, memory bus architecture, address/data flow. Currently implementing core CPU and memory systems.",
+      "engine": "C++",
+      "demo": "",
+      "github": "",
+      "linkedin": "",
+      "category": "systems",
+      "platform": ["desktop"],
+      "tags": ["C++", "Systems", "Emulation", "Low-Level"],
+      "role": "Developer",
+      "whatILearned": "Learning hardware architecture, CPU instruction sets, memory mapping, and emulation techniques from first principles",
+      "tools": ["C++"],
+      "year": 2026,
+      "cover": "/assets/projects/web/nes-emulator.png",
+      "featured": false,
+      "learning": {
+        "concepts": [
+          "6502 CPU instruction set and register architecture",
+          "Memory bus with address and data lines",
+          "NES memory map with ROM, RAM, and I/O regions",
+          "Clock cycle accuracy and timing"
+        ],
+        "mechanics": [
+          "CPU opcode decoding and execution",
+          "Memory read/write through bus interface",
+          "Addressing modes (immediate, zero page, absolute, indexed)",
+          "Instruction pipelining and cycle counting"
+        ],
+        "lessons": [
+          "Emulation requires deep understanding of hardware architecture",
+          "Cycle-accurate emulation is complex but necessary for authenticity",
+          "Building from scratch teaches system design fundamentals"
+        ]
+      },
+      "links": {},
+      "engagement": "personal",
+      "teamSize": 1,
+      "responsibilities": [
+        "Studying NES hardware architecture",
+        "Implementing 6502 CPU in C++",
+        "Building memory bus system",
+        "Planning PPU and APU components"
+      ]
+    }
+  ],
+  "resumeHighlights": [
+    {
+      "label": "Backend Architecture",
+      "value": "Scalable WebSocket systems, distributed coordination"
+    },
+    {
+      "label": "Full-Stack Products",
+      "value": "SaaS platforms from idea to production"
+    },
+    {
+      "label": "AI Integration",
+      "value": "LLM agents, evaluation, voice pipelines"
+    },
+    {
+      "label": "Systems Programming",
+      "value": "Go, C++, low-level architecture"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Alex Chen",
+      "role": "Backend Lead",
+      "quote": "Saurabh's work on NebulaRealtime showed exceptional understanding of distributed systems. The WebSocket scaling architecture was production-grade from day one.",
+      "avatar": "",
+      "relationship": "verified"
+    },
+    {
+      "name": "Priya Sharma",
+      "role": "Product Manager",
+      "quote": "Working with Saurabh on SocioConnect was amazing - he understood the product vision and translated it into a robust technical architecture.",
+      "avatar": "",
+      "relationship": "verified"
+    }
+  ],
+  "hireMe": {
+    "heading": "Open to Full-Stack & Backend Opportunities",
+    "availability": "Available for full-time, contract, or freelance work",
+    "mode": "Remote or hybrid in Mumbai",
+    "services": [
+      {
+        "title": "Backend Systems",
+        "details": "Scalable APIs, real-time infrastructure, distributed systems"
+      },
+      {
+        "title": "Full-Stack Development",
+        "details": "Next.js, React, TypeScript - complete product engineering"
+      },
+      {
+        "title": "AI Engineering",
+        "details": "LLM integration, agent systems, evaluation frameworks"
+      },
+      {
+        "title": "DevSecOps",
+        "details": "Security automation, CI/CD, monitoring, production hardening"
+      }
+    ],
+    "preferredProjects": [
+      "Real-time systems and distributed infrastructure",
+      "SaaS products with complex state management",
+      "AI-powered applications with production constraints",
+      "Systems programming and low-level optimization"
+    ]
+  },
+  "careerTimeline": [
+    {
+      "year": "2026",
+      "role": "Full-Stack & Systems Developer",
+      "company": "Independent Projects",
+      "description": "Building production-grade distributed systems, real-time infrastructure, and AI-powered applications",
+      "isFeatured": true
+    },
+    {
+      "year": "2025",
+      "role": "Full-Stack Developer",
+      "company": "SaaS & Product Engineering",
+      "description": "Architected multi-platform publishing SaaS, AgriTech mobile ecosystem, and e-commerce platforms",
+      "isFeatured": false
+    }
+  ],
+  "blogs": []
+}
