@@ -72,8 +72,49 @@ export default function GameSimpleHomePage() {
         }
       />
 
+      {/* Key Achievements & Recognition */}
+      {data.achievements && data.achievements.length > 0 && (
+        <section className="simple-section">
+          <Reveal>
+            <div className="simple-section-head">
+              <h2 className="simple-section-title">Key Achievements & Milestones</h2>
+            </div>
+          </Reveal>
 
+          <div className="simple-grid simple-grid-cols-2">
+            {data.achievements.map((achievement, index) => (
+              <AchievementCard
+                key={achievement.id ?? achievement.title}
+                achievement={achievement}
+                variant="game"
+                revealDelay={index * 0.08}
+              />
+            ))}
+          </div>
+        </section>
+      )}
 
+      {/* Featured Games */}
+      <section className="simple-section">
+        <Reveal>
+          <div className="simple-section-head">
+            <h2 className="simple-section-title">Featured Games</h2>
+            <RetroLinkButton href="/world/game/simple/projects">Browse Full Archive</RetroLinkButton>
+          </div>
+        </Reveal>
+
+        <div className="simple-grid simple-grid-cols-3">
+          {featuredProjects.map((project, index) => (
+            <ProjectCard
+              key={project.id ?? project.name}
+              project={project}
+              hrefBase="/world/game/simple/projects"
+              hasCover={isPublicAssetAvailable(project.cover)}
+              revealDelay={index * 0.06}
+            />
+          ))}
+        </div>
+      </section>
 
       {/* Technology Stack with Icons */}
       {techArray.length > 0 && (
@@ -154,49 +195,6 @@ export default function GameSimpleHomePage() {
           </div>
         </section>
       ) : null}
-
-      <section className="simple-section">
-        <Reveal>
-          <div className="simple-section-head">
-            <h2 className="simple-section-title">Featured Games</h2>
-            <RetroLinkButton href="/world/game/simple/projects">Browse Full Archive</RetroLinkButton>
-          </div>
-        </Reveal>
-
-        <div className="simple-grid simple-grid-cols-3">
-          {featuredProjects.map((project, index) => (
-            <ProjectCard
-              key={project.id ?? project.name}
-              project={project}
-              hrefBase="/world/game/simple/projects"
-              hasCover={isPublicAssetAvailable(project.cover)}
-              revealDelay={index * 0.06}
-            />
-          ))}
-        </div>
-      </section>
-
-      {/* Key Achievements & Recognition */}
-      {data.achievements && data.achievements.length > 0 && (
-        <section className="simple-section">
-          <Reveal>
-            <div className="simple-section-head">
-              <h2 className="simple-section-title">Key Achievements & Milestones</h2>
-            </div>
-          </Reveal>
-
-          <div className="simple-grid simple-grid-cols-2">
-            {data.achievements.map((achievement, index) => (
-              <AchievementCard
-                key={achievement.id ?? achievement.title}
-                achievement={achievement}
-                variant="game"
-                revealDelay={index * 0.08}
-              />
-            ))}
-          </div>
-        </section>
-      )}
 
       {testimonials.length ? (
         <section className="simple-section simple-testimonial-showcase">

@@ -8,9 +8,17 @@ interface SimpleNavProps {
 }
 
 function getNavItems(worldPath: string) {
+  if (worldPath.includes("/world/game")) {
+    return [
+      { href: worldPath, label: "Home" },
+      { href: `${worldPath}/games`, label: "Games" },
+      { href: `${worldPath}/blog`, label: "Blog" },
+      { href: `${worldPath}/about`, label: "About" },
+      { href: `${worldPath}/contact`, label: "Contact" },
+    ] as const;
+  }
   return [
     { href: worldPath, label: "Home" },
-    { href: `${worldPath}/games`, label: "Games" },
     { href: `${worldPath}/projects`, label: "Projects" },
     { href: `${worldPath}/blog`, label: "Blog" },
     { href: `${worldPath}/about`, label: "About" },

@@ -56,8 +56,48 @@ export default function WebSimpleHomePage() {
         }
       />
 
+      {/* Key Achievements & Recognition */}
+      {data.achievements && data.achievements.length > 0 && (
+        <section className="web-world-section">
+          <Reveal>
+            <div className="web-world-section-head">
+              <h2 className="web-world-section-title">Key Achievements & Milestones</h2>
+            </div>
+          </Reveal>
 
+          <div className="web-world-grid web-world-grid-cols-2">
+            {data.achievements.map((achievement, index) => (
+              <AchievementCard
+                key={achievement.id ?? achievement.title}
+                achievement={achievement}
+                variant="web"
+                revealDelay={index * 0.08}
+              />
+            ))}
+          </div>
+        </section>
+      )}
 
+      {/* Featured Projects */}
+      <section className="web-world-section">
+        <Reveal>
+          <div className="web-world-section-head">
+            <h2 className="web-world-section-title">Featured Projects</h2>
+            <WebLinkButton href="/world/web/simple/projects">Browse All Projects</WebLinkButton>
+          </div>
+        </Reveal>
+
+        <div className="web-world-grid web-world-grid-cols-3">
+          {featuredProjects.map((project, index) => (
+            <WebProjectCard
+              key={project.id ?? project.name}
+              project={project}
+              hasCover={isPublicAssetAvailable(project.cover)}
+              revealDelay={index * 0.06}
+            />
+          ))}
+        </div>
+      </section>
 
       {/* Tech Stack with Icons */}
       {techArray.length > 0 && (
@@ -124,48 +164,6 @@ export default function WebSimpleHomePage() {
           </div>
         </section>
       ) : null}
-
-      <section className="web-world-section">
-        <Reveal>
-          <div className="web-world-section-head">
-            <h2 className="web-world-section-title">Featured Projects</h2>
-            <WebLinkButton href="/world/web/simple/projects">Browse All Projects</WebLinkButton>
-          </div>
-        </Reveal>
-
-        <div className="web-world-grid web-world-grid-cols-3">
-          {featuredProjects.map((project, index) => (
-            <WebProjectCard
-              key={project.id ?? project.name}
-              project={project}
-              hasCover={isPublicAssetAvailable(project.cover)}
-              revealDelay={index * 0.06}
-            />
-          ))}
-        </div>
-      </section>
-
-      {/* Key Achievements & Recognition */}
-      {data.achievements && data.achievements.length > 0 && (
-        <section className="web-world-section">
-          <Reveal>
-            <div className="web-world-section-head">
-              <h2 className="web-world-section-title">Key Achievements & Milestones</h2>
-            </div>
-          </Reveal>
-
-          <div className="web-world-grid web-world-grid-cols-2">
-            {data.achievements.map((achievement, index) => (
-              <AchievementCard
-                key={achievement.id ?? achievement.title}
-                achievement={achievement}
-                variant="web"
-                revealDelay={index * 0.08}
-              />
-            ))}
-          </div>
-        </section>
-      )}
     </div>
   );
 }
