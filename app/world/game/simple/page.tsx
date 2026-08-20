@@ -4,6 +4,7 @@ import ProjectCard from "@/components/simple-site/ProjectCard";
 import BlogCard from "@/components/simple-site/BlogCard";
 import RetroLinkButton from "@/components/simple-site/RetroLinkButton";
 import TestimonialCarousel from "@/components/simple-site/TestimonialCarousel";
+import AchievementCard from "@/components/AchievementCard";
 import Reveal from "@/components/simple-site/Reveal";
 import { StatsInfographic } from "@/components/svg/StatsInfographic";
 import { ProjectCategoryPie } from "@/components/svg/ProjectCategoryPie";
@@ -174,6 +175,28 @@ export default function GameSimpleHomePage() {
           ))}
         </div>
       </section>
+
+      {/* Key Achievements & Recognition */}
+      {data.achievements && data.achievements.length > 0 && (
+        <section className="simple-section">
+          <Reveal>
+            <div className="simple-section-head">
+              <h2 className="simple-section-title">Key Achievements & Milestones</h2>
+            </div>
+          </Reveal>
+
+          <div className="simple-grid simple-grid-cols-2">
+            {data.achievements.map((achievement, index) => (
+              <AchievementCard
+                key={achievement.id ?? achievement.title}
+                achievement={achievement}
+                variant="game"
+                revealDelay={index * 0.08}
+              />
+            ))}
+          </div>
+        </section>
+      )}
 
       {testimonials.length ? (
         <section className="simple-section simple-testimonial-showcase">

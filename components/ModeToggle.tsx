@@ -35,14 +35,19 @@ export function ModeToggle() {
 
   if (!targetHref || !label) return null;
 
+  const isWebWorld = pathname.startsWith("/world/web");
+  const bg = isWebWorld ? "#0891b2" : "#7c3aed";
+  const shadow = isWebWorld ? "#083344" : "#4c1d95";
+  const borderColor = isWebWorld ? "#06b6d4" : "#a855f7";
+
   return (
     <div className="fixed bottom-6 right-6 z-[9999]">
       <Link href={targetHref}>
         <Button
-          bg="#7c3aed"
+          bg={bg}
           textColor="#ffffff"
-          shadow="#4c1d95"
-          borderColor="#a855f7"
+          shadow={shadow}
+          borderColor={borderColor}
           className="text-sm px-4 py-2 cursor-pointer hover:scale-105 transition-transform"
         >
           {label}

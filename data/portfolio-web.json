@@ -753,5 +753,96 @@
       "isFeatured": false
     }
   ],
+  "achievements": [
+    {
+      "id": "summerhacks-2026-aura",
+      "title": "1st Place Winners — SummerHacks 2026 🏆",
+      "year": 2026,
+      "category": "Hackathon 1st Place",
+      "badge": "1st Prize Winner • HealthTech Innovation • Built Aura",
+      "summary": "Won 1st place at SummerHacks 2026 with Aura — a daily body guidance system engineered specifically for Indian women addressing PCOS, fasting rituals, local diets, and noiseless workouts.",
+      "story": "Built Aura, not just a period tracker, but a daily body guidance system tailored specifically for Indian women. Most health apps cater to Western demographics and textbook 28-day cycles with gym workouts and salads. Aura solves real Indian realities: managing PCOS, fasting during Navratri and Ekadashi, cooking in joint family kitchens, and noiseless small-space workouts.\n\nPowered by a Reverse-Chronobiology Engine where real-time symptoms dictate the cycle phase, Aura tells users what their body needs today—tailored nutrition (dal, makhana, sabudana for fasting), safe movement guidance, a Hinglish voice companion for hands-free kitchen queries, and a Stealth Mode for silent workouts. Full daily check-in takes under 10 seconds.",
+      "highlights": [
+        "1st Place Winner at SummerHacks 2026",
+        "Engineered Reverse-Chronobiology symptom-driven engine",
+        "Built Hinglish hands-free voice assistant for hands-busy kitchen queries",
+        "Designed Stealth Mode for silent, small-space home workouts",
+        "Under 10-second daily check-in workflow"
+      ],
+      "images": [
+        "/achievement/summerhacks.jpeg"
+      ],
+      "links": {
+        "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_summerhacks2026-hackathon-womenshealth-activity-7451895432588259329-5EAc"
+      }
+    },
+    {
+      "id": "meta-pytorch-openenv-hackathon",
+      "title": "Meta PyTorch OpenEnv Hackathon — National Finalists",
+      "year": 2026,
+      "category": "Competitive AI Hackathon",
+      "badge": "Top 800 / 31,000+ Teams • Meta x Scaler • Bangalore Finale",
+      "summary": "Selected among top 800 finalist teams nationwide from 31,000+ registered teams in the Meta PyTorch OpenEnv Hackathon x Scaler School of Technology, heading to the national in-person finale in Bangalore.",
+      "story": "31,000+ teams registered for the Meta PyTorch OpenEnv Hackathon x Scaler School of Technology. Entering with zero prior exposure to OpenEnv, navigated a steep learning curve, quickly grasped the framework's abstractions, built and iterated aggressively, and qualified among the top 800 teams nationwide heading to the Grand Finale in Bangalore to build alongside the creators of the core technology.",
+      "highlights": [
+        "Qualified top 800 out of 31,000+ registered teams nationwide",
+        "Overcame zero prior knowledge of OpenEnv with rapid prototyping",
+        "Invited to the Grand Finale in Bangalore by Meta & Scaler",
+        "Collaborated with core maintainers and AI industry engineers"
+      ],
+      "images": [
+        "/achievement/meta.jpeg"
+      ],
+      "links": {
+        "linkedin": "https://www.linkedin.com/posts/prince-vaviya-60b376311_we-had-never-heard-of-openenv-before-this-activity-7453393583400923136-XjcR"
+      }
+    },
+    {
+      "id": "pando-ai-demo-day",
+      "title": "Pando AI Demo Day Presentation & 2nd College Academic Rank (9.44 CGPA) 🏆",
+      "year": 2025,
+      "category": "Product Showcase & Academic Excellence",
+      "badge": "2nd College Rank (9.44 CGPA) • Demo Day Standout • AI Mental Wellness",
+      "summary": "Built Pando AI (mental wellness companion with mood tracking, journaling, calming games, and crisis detection). Adapted on the fly during a live server crash on Demo Day to win audience choice. Bagged 2nd rank college-wide with 9.44 CGPA.",
+      "story": "Developed Pando AI — an AI-powered mental wellness companion featuring conversational AI with crisis keyword detection, mood trend analytics, private journaling, and institutional wellbeing insights.\n\nOn Demo Day, right in the middle of our presentation, the live server went down. Instead of buckling, adapted instantaneously, engaged the audience and judges with live humor and walkthroughs, and finished strong—winning massive peer admiration. In the same year, secured 2nd place in the entire college in academics with a stellar 9.44 CGPA.",
+      "highlights": [
+        "2nd Rank in entire college in academics with 9.44 CGPA",
+        "Built AI wellness assistant with crisis keyword detection & escalation",
+        "Engineered mood analytics, calming interactive games & private journal",
+        "Delivered standout Demo Day pitch under live system failover conditions"
+      ],
+      "images": [
+        "/achievement/pandoai.jpeg",
+        "/achievement/pandoai2.jpeg",
+        "/achievement/trophy.jpeg"
+      ],
+      "links": {
+        "live": "https://pandoai.vercel.app",
+        "github": "https://github.com/SaurabhYadav-01/PandoAI",
+        "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_demo-day-the-day-we-lost-but-won-hearts-activity-7362021789146722304-7X2v"
+      }
+    },
+    {
+      "id": "mumbai-tech-week-2025",
+      "title": "Mumbai Tech Week 2025 — Startup Prototype Showcase",
+      "year": 2025,
+      "category": "Startup Showcase & Industry Networking",
+      "badge": "Student Corner Delegate • 2-Day Industry Innovation Showcase",
+      "summary": "Selected by college to present startup prototype and vision to industry leaders, CTOs, and tech founders at Mumbai Tech Week 2025 across two days of high-impact networking.",
+      "story": "Granted the opportunity by our college to present our startup idea and working prototype to a vibrant community of industry experts at Mumbai Tech Week 2025.\n\nOver two dynamic days, pitched to visionary CEOs, CTOs, and developers, receiving critical architectural and market feedback while engaging in sessions on cutting-edge AI advancements and digital transformation strategies.",
+      "highlights": [
+        "Selected by college to present startup prototype at Student Corner",
+        "Pitched directly to visionary CEOs, CTOs, and tech innovators",
+        "Received real-time feedback on architecture, AI integrations, and scaling",
+        "Participated in deep-dive panel discussions on emerging tech trends"
+      ],
+      "images": [
+        "/achievement/mtw.jpeg"
+      ],
+      "links": {
+        "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_mumbaitechweek-techinnovation-startupjourney-activity-7302288289858781184-ncsG"
+      }
+    }
+  ],
   "blogs": []
 }

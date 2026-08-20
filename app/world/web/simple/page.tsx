@@ -2,6 +2,7 @@ import { Card, ProgressBar } from "pixel-retroui";
 import WebPageIntro from "@/components/web-world/WebPageIntro";
 import WebProjectCard from "@/components/web-world/WebProjectCard";
 import WebLinkButton from "@/components/web-world/WebLinkButton";
+import AchievementCard from "@/components/AchievementCard";
 import Reveal from "@/components/simple-site/Reveal";
 import { StatsInfographic } from "@/components/svg/StatsInfographic";
 import { TechStackGrid } from "@/components/svg/TechStackGrid";
@@ -143,6 +144,28 @@ export default function WebSimpleHomePage() {
           ))}
         </div>
       </section>
+
+      {/* Key Achievements & Recognition */}
+      {data.achievements && data.achievements.length > 0 && (
+        <section className="web-world-section">
+          <Reveal>
+            <div className="web-world-section-head">
+              <h2 className="web-world-section-title">Key Achievements & Milestones</h2>
+            </div>
+          </Reveal>
+
+          <div className="web-world-grid web-world-grid-cols-2">
+            {data.achievements.map((achievement, index) => (
+              <AchievementCard
+                key={achievement.id ?? achievement.title}
+                achievement={achievement}
+                variant="web"
+                revealDelay={index * 0.08}
+              />
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }

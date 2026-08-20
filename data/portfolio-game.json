@@ -1221,28 +1221,91 @@
   ],
   "achievements": [
     {
-      "title": "12th in Graphics — Love Game Jam (Knight Spade)",
-      "year": 2025
+      "id": "unity-google-play-program",
+      "title": "Selected in Exclusive Google Play x Unity Program & Standout Project Feature",
+      "year": 2026,
+      "category": "Google Play x Unity Program",
+      "badge": "Top 500 / 5,000 Applicants • Unity Certified Associate (660/700) • 1 of 4 Featured Projects",
+      "summary": "Selected into the exclusive 6-month Google Play x Unity Game Developer Training Program from 5,000 applicants. Scored 660/700 on certification exam and had Fasteroid chosen as 1 of only 4 projects with a dedicated exhibition stand at graduation.",
+      "story": "Selected into the Google Play x Unity Game Developer Training Program (Maharashtra cohort) — 5,000 applicants, 500 accepted. The program ran from November 2025 to April 2026, covering game design fundamentals to advanced Unity development with lectures, assignments, and a rigorous final certification exam. Scored 660/700 and earned the Unity Certified Associate Game Developer credential.\n\nAt the graduation ceremony on April 24th, only 4 student projects across the entire cohort were selected to be featured on their own dedicated stand with custom banner graphics — Fasteroid was one of those 4. Furthermore, was chosen as one of 4 students for official testimonial videos for Google and Unity's social channels.",
+      "highlights": [
+        "Top 500 selected out of 5,000+ applicants (Top 10% acceptance)",
+        "Scored 660/700 — Unity Certified Associate Game Developer",
+        "1 of 4 projects chosen for dedicated exhibition stand at graduation",
+        "Selected for official Google Play & Unity testimonial feature"
+      ],
+      "images": [
+        "/achievement/unityxgoogle.jpeg",
+        "/achievement/unityxgoogle2.jpeg"
+      ],
+      "links": {
+        "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedev-unity-googleplay-ugcPost-7455235857181073410-M_33/"
+      }
     },
     {
-      "title": "7th Place — IndieDevGameJam5 (Joe the Scammer)",
-      "year": 2024
+      "id": "godot-peer-mentoring",
+      "title": "Godot Engine Peer Mentoring — 3 College Cohorts",
+      "year": 2026,
+      "category": "Peer Mentoring & Teaching",
+      "badge": "School of Future Tech • 50+ Students • 3-Hour Live Build",
+      "summary": "Led an intensive Godot Engine peer mentoring session for the School of Future Tech across all junior cohorts. 50+ students with zero prior engine experience built and shipped a complete 2D arcade platformer in 3 hours.",
+      "story": "Led a peer mentoring session on Godot Engine for the School of Future Tech across all four junior cohorts, with around 50 students attending. The session was structured around a hands-on challenge: walk in knowing nothing about Godot, walk out having created a fully playable game.\n\nUsing arcade-style assets, we guided students step-by-step through project architecture, understanding the node & scene paradigm, writing GDScript game logic, handling physics collisions, and composing playable levels. The energy was electric, with students pushing the engine, asking deep questions mid-build, and continuing to iterate on their games long after the session wrapped.",
+      "highlights": [
+        "50+ students mentored across all junior cohorts",
+        "Zero-to-playable game built from scratch in under 3 hours",
+        "Covered Node tree architecture, GDScript physics, and scene composition",
+        "Active student experiments and self-directed post-session builds"
+      ],
+      "images": [
+        "/achievement/godotclg.jpeg",
+        "/achievement/godotclg2.jpeg"
+      ],
+      "links": {
+        "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedev-godotengine-peermentoring-ugcPost-7460231946699386880-abPR/"
+      }
     },
     {
-      "title": "30th out of 300+ — BulletHellJam (Glitch in the Grid)",
-      "year": 2025
+      "id": "godot-thakur-college-workshop",
+      "title": "Guest Workshop Host — Live Godot Game Dev Workshop",
+      "year": 2025,
+      "category": "Live Interactive Workshop",
+      "badge": "Thakur College & CSI • Guest Speaker & Host • Live Game Build",
+      "summary": "Invited by CSI Thakur College in 2nd year of college to host a 3-hour live Godot workshop teaching students how to build a Donkey Kong-style arcade game from scratch.",
+      "story": "Invited as the guest workshop host to conduct a 3-hour Godot Game Development Workshop at Thakur Shyamnarayan Degree College. Taught students how to build a classic Donkey Kong-style arcade game live and from scratch in a fully interactive setting.\n\nCovered engine fundamentals, player state machines, ladder climbing mechanics, barrel physics, and win/loss states. Received overwhelming feedback from the students and faculty, compounding the journey from learning Godot to building games to teaching it.",
+      "highlights": [
+        "Invited as guest workshop host in 2nd year of college",
+        "Live-coded a Donkey Kong-style arcade game from scratch",
+        "Taught engine fundamentals, mechanics, physics, and gameplay loop",
+        "Partnered with CSI Thakur College and student mentors"
+      ],
+      "images": [
+        "/achievement/godot.jpeg",
+        "/achievement/godot2.jpeg"
+      ],
+      "links": {
+        "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_godot-gamedevelopment-workshop-ugcPost-7434214802799099904-bmDa/"
+      }
     },
     {
-      "title": "16th Best Theme Use — 3-Day Jam (Redacted Skies)",
-      "year": 2025
-    },
-    {
-      "title": "Global Game Jam 2025 Participant (Bubble Chef)",
-      "year": 2025
-    },
-    {
-      "title": "90th out of 500+ entries (Amnesia)",
-      "year": 2025
+      "id": "fasteroid-google-play-launch",
+      "title": "Fasteroid Launched on Google Play — 1K+ Downloads in 24 Hours",
+      "year": 2025,
+      "category": "Production Launch Milestone",
+      "badge": "Google Play Store • 1,000+ Downloads in 24h • Stopwatch Games",
+      "summary": "Shipped Fasteroid on Google Play after 3 months of rigorous development, performance tuning, and playtesting with Stopwatch Games. Surpassed 1,000+ downloads within 24 hours.",
+      "story": "Fasteroid went live on Google Play and crossed 1,000+ downloads in less than 24 hours. The culmination of 3 months of relentless development, physics optimization, shader tuning, and extensive community playtesting with the Stopwatch Games team.\n\nIterated across multiple beta builds based on player feedback to deliver a polished, responsive arcade space action game that validated months of late-night engineering on day one.",
+      "highlights": [
+        "1,000+ downloads within the first 24 hours of launch",
+        "3 months of agile iteration and community beta testing",
+        "Published commercially on Google Play with Stopwatch Games"
+      ],
+      "images": [
+        "/achievement/fasteroid.jpeg"
+      ],
+      "links": {
+        "playstore": "https://play.google.com/store/apps/details?id=com.StopwatchGames.Fasteroid",
+        "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_fasteroid-is-live-on-google-play-in-less-ugcPost-7404400604019888129-0MhI/"
+      }
     }
   ],
   "contact": {

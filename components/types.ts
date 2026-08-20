@@ -86,8 +86,22 @@ export interface GameJam {
 }
 
 export interface Achievement {
+  id?: string;
   title: string;
-  year: number;
+  year?: number;
+  category?: string;
+  badge?: string;
+  summary?: string;
+  story?: string;
+  highlights?: string[];
+  images?: string[];
+  links?: {
+    linkedin?: string;
+    playstore?: string;
+    github?: string;
+    live?: string;
+    demo?: string;
+  };
 }
 
 export interface Contact {
