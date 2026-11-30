@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 import { ArchitectureDiagram, ExperienceList, WorkingLinks } from "./work";
 import { EventPreview, GameJamList } from "./activity";
 import { LeadMedia, ProjectMedia, remainingMedia } from "./media";
-import { DocOrbitDiagram } from "./portfolio-diagrams";
+import { DocOrbitDiagram, GameDecisionDiagram } from "./portfolio-diagrams";
 import { ProjectGallery } from "./project-gallery";
 import { ProjectExhibit } from "./project-exhibit";
 import { activities, activityProjects, activityTitle, gameJams, linksFor, projectCover, projectMediaFor, projectsFor, tracks, type PortfolioProject, type Track } from "@/lib/portfolio";
@@ -170,7 +170,7 @@ export function CasePage({ track, slug }: { track: Track; slug: string }) {
   const details = project.details;
   const article = relatedWriting[slug];
   const isNebula = slug === "nebula-realtime";
-  const displayRole = project.role ?? details?.role;
+  const displayRole = details?.role ?? project.role;
   const relatedEvents = activities.filter((activity) => activityProjects[activity.slug]?.includes(project.href));
   const media = projectMediaFor(project);
   const cover = projectCover(project);
@@ -179,7 +179,7 @@ export function CasePage({ track, slug }: { track: Track; slug: string }) {
   const hasNotes = details || project.whatILearned || project.responsibilities?.length || project.learning || project.dossier?.length;
 
   return (
-    <div className="container page-content">
+    <div className="container page-content project-case">
       <Link className="breadcrumb" href={`/${track}`}><ArrowLeft size={16} aria-hidden="true" /> {tracks[track].name}</Link>
       <LeadMedia clip={media.clips[0]} cover={cover} photos={media.images} />
       <header className="case-header">
@@ -220,6 +220,8 @@ export function CasePage({ track, slug }: { track: Track; slug: string }) {
           </div>
           <figcaption>Fasteroid gameplay and main menu on Android.</figcaption>
         </figure>
+      ) : slug === "knight-spade" || slug === "terrific-traffic" ? (
+        <GameDecisionDiagram slug={slug} />
       ) : slug === "docorbit" ? (
         <DocOrbitDiagram />
       ) : slug === "socioconnect" ? (

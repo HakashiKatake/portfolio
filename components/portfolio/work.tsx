@@ -1,8 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, ChevronDown, Database, Gamepad2, Layers3, Server } from "lucide-react";
 import { TrackMark } from "./career-visuals";
-import { projectCover, type EvidenceLink, type Experience, type PortfolioProject } from "@/lib/portfolio";
+import { type EvidenceLink, type Experience } from "@/lib/portfolio";
 
 export function WorkingLinks({ links }: { links: EvidenceLink[] }) {
   if (!links.length) return null;
@@ -35,36 +34,6 @@ export function ArchitectureDiagram() {
       </div>
       <div className="architecture-foot"><span>WebSocket input</span><span>Server authority</span><span>PostgreSQL</span></div>
     </div>
-  );
-}
-
-export function ProjectFeature({ project, lead = false }: { project: PortfolioProject; lead?: boolean }) {
-  const cover = projectCover(project);
-  const fasteroid = project.slug === "fasteroid";
-  const nebula = project.slug === "nebula-realtime";
-
-  return (
-    <article className="project-feature">
-      {fasteroid ? (
-        <div className="feature-art fasteroid-art">
-          <Image src="/assets/projects/fasteroid.png" alt="" fill sizes="(max-width: 720px) 94vw, 55vw" preload={lead} />
-        </div>
-      ) : nebula ? (
-        <ArchitectureDiagram />
-      ) : cover ? (
-        <div className="feature-art">
-          <Image src={cover.src} alt="" fill sizes="(max-width: 720px) 94vw, 45vw" />
-        </div>
-      ) : null}
-      <div className="feature-caption">
-        <div>
-          <div className="feature-meta">{project.details?.status || project.status ? <span>{project.details?.status ?? project.status}</span> : null}<span>{project.engine}</span></div>
-          <h3><Link className="feature-title-link" href={project.href}>{project.name}</Link></h3>
-          <p>{project.details?.summary ?? project.description}</p>
-        </div>
-        <span className="feature-arrow" aria-hidden="true"><ArrowUpRight size={25} /></span>
-      </div>
-    </article>
   );
 }
 

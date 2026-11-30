@@ -56,7 +56,7 @@ export function ProjectExhibit({ project, context, lead = false, preload = false
 
   return (
     <article className="project-exhibit">
-      <div className="exhibit-art">
+      <div className={project.slug === "knight-spade" ? "exhibit-art exhibit-art--knight-spade" : "exhibit-art"}>
         {project.slug === "nebula-realtime" ? <ArchitectureDiagram /> : cover ? (
           <Image src={cover.src} alt="" fill sizes={lead ? "(max-width: 690px) 90vw, 53vw" : "(max-width: 520px) 90vw, (max-width: 920px) 47vw, 31vw"} preload={preload} />
         ) : <ProjectIllustration nodes={projectDiagrams[project.slug]} />}

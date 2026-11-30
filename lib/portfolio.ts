@@ -163,6 +163,25 @@ const cases: Record<string, CaseDetails> = {
       { title: "Balancing authored and procedural rooms", text: "The project combines generated rooms with handcrafted moments. That gives the player variety while giving the team control over key encounters." },
     ],
   },
+  "knight-spade": {
+    summary: "A LÖVE Jam boss fight where the card drawn at the start changes the power-up and the way you play the run.",
+    status: "Playable game jam entry",
+    role: "Team Lead & Lead Lua Programmer",
+    links: [{ label: "Play on itch.io", href: "https://memo-dev.itch.io/knight-spade" }],
+    sections: [
+      { title: "Designing around the draw", text: "I led the team and owned the core Lua programming. The card draw changes the player's abilities, giving the boss fight a different approach from one run to the next." },
+      { title: "Jam results", text: "Knight Spade placed 12th in graphics and 41st overall among more than 400 entries." },
+    ],
+  },
+  "terrific-traffic": {
+    summary: "A Stopwatch Games Unity prototype about clearing a busy intersection. Removing a car helps manage the traffic, but every removal costs reputation.",
+    status: "Prototype",
+    role: "Team Lead, Lead Programmer & Game Design Lead",
+    links: [],
+    sections: [
+      { title: "The cost of clearing traffic", text: "I led the team and implemented the core tap-to-delete interaction. Reputation provides a reason to consider when to act and how much traffic to remove." },
+    ],
+  },
   "joe-the-scammer": {
     summary: "A browser game about running an underwater pawn shop and bargaining your way out of debt. Made with a team for Indie Dev Game Jam 5.",
     status: "Playable game jam entry",

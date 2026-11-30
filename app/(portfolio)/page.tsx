@@ -1,13 +1,24 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowDown, ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
+import { AccordionGallery } from "@/components/portfolio/accordion-gallery";
 import { activityPhotos, EventGrid } from "@/components/portfolio/activity";
-import { ExperienceList, ProjectFeature } from "@/components/portfolio/work";
-import { activities, experience, featuredFor, writing } from "@/lib/portfolio";
+import { ArchitectureDiagram, ExperienceList } from "@/components/portfolio/work";
+import { activities, experience, featuredFor, projectCover, writing } from "@/lib/portfolio";
 
 export default function Home() {
-  const [fasteroid] = featuredFor("games");
+  const games = featuredFor("games");
+  const [fasteroid] = games;
   const [nebula] = featuredFor("software");
+  const selectedWork = [...games.filter(({ slug }) => ["fasteroid", "color-sort", "knight-spade"].includes(slug)), nebula].map((project) => {
+    const cover = projectCover(project);
+    return {
+      href: project.href,
+      title: project.name,
+      caption: project.details?.role ?? project.role ?? project.engine,
+      media: project.slug === "nebula-realtime" ? <ArchitectureDiagram /> : cover ? <Image src={cover.src} alt="" fill sizes="(max-width: 460px) 94vw, (max-width: 900px) 46vw, 35vw" /> : null,
+    };
+  });
   const highlightedEvents = ["unity-google-play-program", "summerhacks-2026-aura", "godot-peer-mentoring", "mumbai-tech-week-2025"]
     .flatMap((slug) => activities.filter((event) => event.slug === slug));
 
@@ -62,10 +73,7 @@ export default function Home() {
               <Link href="/software">Software <ArrowUpRight size={16} aria-hidden="true" /></Link>
             </div>
           </div>
-          <div className="feature-grid">
-            <ProjectFeature project={fasteroid} lead />
-            <ProjectFeature project={nebula} />
-          </div>
+          <AccordionGallery items={selectedWork} />
         </section>
         <section className="home-section" aria-labelledby="home-events-title">
           <div className="section-heading">

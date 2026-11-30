@@ -1,4 +1,4 @@
-import { ArrowRight, FileSearch, FolderGit2, Gamepad2, ListFilter, Monitor, RefreshCw } from "lucide-react";
+import { ArrowRight, CarFront, FileSearch, FolderGit2, Gamepad2, Hand, Layers, ListFilter, Monitor, RefreshCw, Shield, Spade, Swords } from "lucide-react";
 
 const maze = [
   { name: "Pick a neighbor", detail: "Choose an unvisited cell next to the current one.", path: "M16 16h32", cell: [32, 0] },
@@ -75,6 +75,44 @@ export function GameLoopDiagram() {
         ))}
       </ol>
       <p className="diagram-note">The loop repeats as the game runs.</p>
+    </section>
+  );
+}
+
+const decisionFlows = {
+  "knight-spade": {
+    title: "How the card draw changes the fight",
+    steps: [
+      { title: "Draw a card", detail: "The first draw determines the power-up.", icon: Spade },
+      { title: "Adapt the build", detail: "Use the ability the card gives you.", icon: Layers },
+      { title: "Fight the boss", detail: "A different draw changes the next run.", icon: Swords },
+    ],
+  },
+  "terrific-traffic": {
+    title: "How the traffic prototype plays",
+    steps: [
+      { title: "Read the intersection", detail: "Watch which cars are about to cross.", icon: CarFront },
+      { title: "Tap to remove a car", detail: "Removing cars creates a gap in traffic.", icon: Hand },
+      { title: "Protect your reputation", detail: "Every removal also costs reputation.", icon: Shield },
+    ],
+  },
+};
+
+export function GameDecisionDiagram({ slug }: { slug: keyof typeof decisionFlows }) {
+  const { title, steps } = decisionFlows[slug];
+  return (
+    <section className="portfolio-explainer" aria-labelledby="decision-flow">
+      <h2 id="decision-flow">{title}</h2>
+      <ol className="documentation-steps">
+        {steps.map(({ title: step, detail, icon: Icon }, index) => (
+          <li key={step}>
+            <Icon size={26} aria-hidden="true" />
+            <strong>{step}</strong>
+            <p>{detail}</p>
+            {index < steps.length - 1 ? <ArrowRight className="documentation-arrow" size={22} aria-hidden="true" /> : null}
+          </li>
+        ))}
+      </ol>
     </section>
   );
 }
