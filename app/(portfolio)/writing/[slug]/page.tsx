@@ -5,6 +5,7 @@ import ReactMarkdown from "react-markdown";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import { MazeWalkthrough } from "@/components/portfolio/maze-walkthrough";
 import { WorkingLinks } from "@/components/portfolio/work";
 import { LeadMedia, ProjectMedia, remainingMedia } from "@/components/portfolio/media";
 import { entryCover, projectMediaFor, writing } from "@/lib/portfolio";
@@ -56,7 +57,7 @@ export default async function WritingArticle({ params }: Props) {
   ];
 
   return (
-    <article className="container page-content">
+    <article className="container page-content detail-page">
       <Link className="breadcrumb" href="/writing"><ArrowLeft size={16} aria-hidden="true" /> Writing</Link>
       <LeadMedia clip={media.clips[0]} cover={cover} photos={media.images} />
       <header className="page-intro case-intro">
@@ -64,6 +65,7 @@ export default async function WritingArticle({ params }: Props) {
         <p>{article.description}</p>
         {article.tags?.length ? <p className="case-tools">{article.tags.join(" · ")}</p> : null}
       </header>
+      {slug === "infinite-dread" ? <MazeWalkthrough /> : null}
       {source ? <div className="case-copy article-copy"><ReactMarkdown skipHtml>{source}</ReactMarkdown></div> : null}
       <ProjectMedia media={{ ...gallery, source: undefined, title: gallery.images.length && !gallery.clips.length ? "Images" : gallery.title }} />
       {links.length || related ? (

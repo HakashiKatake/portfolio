@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { activities, activityTitle, gameJams, projectsFor, type Activity, type Media, type Track } from "@/lib/portfolio";
+import { activities, activityProjects, activityTitle, gameJams, projectsFor, type Activity, type Media, type Track } from "@/lib/portfolio";
 import { isPublicAssetAvailable } from "@/lib/simple-site";
 
 const photoDescriptions: Record<string, string> = {
@@ -30,10 +30,12 @@ export function activityPhotos(activity: Activity): Media[] {
 export { PhotoGallery } from "./photo-gallery";
 
 export function EventGrid({ events, feature = false }: { events: Activity[]; feature?: boolean }) {
+  const projects = [...projectsFor("games"), ...projectsFor("software")];
   return (
     <div className={`event-grid${feature ? " event-grid--feature" : ""}`}>
       {events.map((event) => {
         const [photo] = activityPhotos(event);
+        const related = projects.filter(({ href }) => activityProjects[event.slug]?.includes(href));
         return (
           <article className="event-item" key={event.slug}>
             {photo ? <div className="event-image"><Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 640px) 94vw, 45vw" /></div> : null}
@@ -41,6 +43,11 @@ export function EventGrid({ events, feature = false }: { events: Activity[]; fea
               <p>{event.category} {event.year ? <span>· {event.year}</span> : null}</p>
               <h3><Link href={`/events/${event.slug}`}>{activityTitle(event)} <ArrowUpRight size={18} aria-hidden="true" /></Link></h3>
               <p>{event.summary}</p>
+              {related.length ? (
+                <div className="event-project-links">
+                  {related.map(({ href, name }) => <Link className="inline-link" href={href} key={href}>{name} <ArrowUpRight size={15} aria-hidden="true" /></Link>)}
+                </div>
+              ) : null}
             </div>
           </article>
         );

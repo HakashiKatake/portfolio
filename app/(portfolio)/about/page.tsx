@@ -33,8 +33,8 @@ export default function AboutPage() {
         <div className="section-heading"><h2>Professional experience</h2></div>
         <ExperienceList items={experience} detailed />
       </section>
-      <section className="page-section">
-        <div className="section-heading"><h2>Career timeline</h2></div>
+      <details className="page-section experience-history">
+        <summary>Earlier career timeline</summary>
         <div className="profile-columns">
           {Object.entries(projectSources).map(([track, data]) => (
             <div key={track}>
@@ -54,7 +54,7 @@ export default function AboutPage() {
             </div>
           ))}
         </div>
-      </section>
+      </details>
       <section className="page-section" id="skills">
         <div className="section-heading"><h2>Technical skills</h2></div>
         <div className="profile-columns">

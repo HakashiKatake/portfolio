@@ -7,7 +7,7 @@ type Clip = MediaCollection["clips"][number];
 function MediaVideo({ clip, poster, lead = false }: { clip: Clip; poster?: string; lead?: boolean }) {
   return (
     <figure className={lead ? "detail-lead media-video" : "media-video"} id={lead ? "project-lead-media" : undefined}>
-      <video controls preload="none" playsInline poster={clip.poster ?? poster} aria-label={clip.title} muted>
+      <video controls preload="none" playsInline poster={poster ?? clip.poster} aria-label={clip.title} muted>
         <source src={clip.src} type="video/mp4" />
       </video>
       <figcaption>{clip.title} · <a href={clip.src}>Open video file</a></figcaption>
@@ -15,8 +15,8 @@ function MediaVideo({ clip, poster, lead = false }: { clip: Clip; poster?: strin
   );
 }
 
-export function LeadMedia({ clip, cover, photos = [] }: { clip?: Clip; cover?: Media; photos?: Media[] }) {
-  if (clip) return <MediaVideo clip={clip} poster={cover?.src} lead />;
+export function LeadMedia({ clip, cover, photos = [], poster }: { clip?: Clip; cover?: Media; photos?: Media[]; poster?: string }) {
+  if (clip) return <MediaVideo clip={clip} poster={poster ?? clip.poster ?? cover?.src} lead />;
   if (!cover) return null;
 
   return (
