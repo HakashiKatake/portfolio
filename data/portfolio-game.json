@@ -59,7 +59,7 @@
       "engine": "Unity",
       "demo": "",
       "github": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_thekeyhole-indiehorror-horrorgame-activity-7370009045727899648-6oNS",
       "category": "pc",
       "platform": [
         "pc",
@@ -150,7 +150,8 @@
           "Monetization/integration quality impacts post-release stability."
         ],
         "results": [
-          "Crossed 1,000 downloads in less than 24 hours."
+          "Crossed 1,000 downloads in less than 24 hours.",
+          "The closed-test build included a wider field of view, a tutorial tab, a live score display, UI and settings fixes, and alien collectibles."
         ]
       },
       "links": {
@@ -368,7 +369,7 @@
       "engine": "Unity",
       "demo": "",
       "github": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedevelopment-unity3d-androiddev-activity-7217570525982662656-iRzt",
       "category": "mobile",
       "platform": [
         "mobile"
@@ -835,7 +836,7 @@
       "engine": "Love2D (Lua)",
       "demo": "https://hakashi-katake.itch.io/glitch-in-the-grid",
       "github": "",
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedev-bullethelljam-indiegame-activity-7331692078613065728-cuQ5",
       "category": "gamejam",
       "platform": [
         "pc",
@@ -1115,21 +1116,158 @@
         "Owning primary programming and systems implementation.",
         "Leading game design and flow decisions from prototype onward."
       ]
+    },
+    {
+      "id": "the-last-tea-house",
+      "name": "The Last Tea House",
+      "description": "An in-development cozy game about running a tea house, meeting travellers, and restoring its old tea rituals. Client work helped fund the studio’s Steam Direct fee.",
+      "engine": "Game development",
+      "category": "pc",
+      "demo": "",
+      "github": "",
+      "year": 2026,
+      "engagement": "team",
+      "status": "In development",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7494070165299445761/",
+      "learning": {
+        "concepts": [
+          "Tea-making rituals, travellers, dialogue and narrative progression."
+        ],
+        "challenges": [
+          "Balancing studio client work with development of an original game."
+        ]
+      }
+    },
+    {
+      "id": "chicken-panic",
+      "name": "Chicken Panic",
+      "description": "A Unity mobile prototype about catching runaway chickens, building a flock, and delivering it before the timer runs out.",
+      "engine": "Unity · C#",
+      "category": "mobile",
+      "demo": "",
+      "github": "",
+      "year": 2026,
+      "engagement": "team",
+      "status": "MVP · Playtesting",
+      "linkedin": "https://in.linkedin.com/company/stopwatchgames",
+      "learning": {
+        "mechanics": [
+          "Mobile joystick and camera feel.",
+          "Pickup, flock behavior, timed delivery and scoring."
+        ],
+        "results": [
+          "The studio announced a completed MVP and called for outside playtesters."
+        ]
+      }
+    },
+    {
+      "id": "looming-shadows",
+      "name": "Looming Shadows",
+      "description": "A team game project that shifted from top-down exploration to a platformer. Its Shadow Castle devlogs cover the map layout, character animation, enemy design and vertical exploration.",
+      "engine": "2D game design",
+      "category": "personal",
+      "demo": "",
+      "github": "",
+      "year": 2025,
+      "engagement": "team",
+      "status": "Development retrospective",
+      "learning": {
+        "challenges": [
+          "Art and design constraints limited the top-down approach. The team switched to a platformer."
+        ],
+        "mechanics": [
+          "The castle layout explores secrets, traps, hidden paths and vertical movement."
+        ]
+      }
+    },
+    {
+      "id": "house-of-77",
+      "name": "House of 77",
+      "description": "A browser-playable survival game credited to Hakashi Katake and Eagle.",
+      "engine": "HTML5 build",
+      "category": "gamejam",
+      "demo": "https://hakashi-katake.itch.io/house-of-77",
+      "github": "",
+      "engagement": "team",
+      "status": "Playable in browser",
+      "year": 2026,
+      "learning": {
+        "results": [
+          "Published browser build for Official 2026 Unity Game Jam."
+        ]
+      },
+      "cover": "/portfolio/media/projects/house-of-77-cover.webp"
+    },
+    {
+      "id": "delay-launch",
+      "name": "Delay Launch",
+      "description": "A browser strategy game about inventing excuses to delay a rocket launch before the countdown ends. Credited to Hakashi Katake and Eagle.",
+      "engine": "HTML5 build",
+      "category": "gamejam",
+      "demo": "https://hakashi-katake.itch.io/delay-launch",
+      "github": "",
+      "engagement": "team",
+      "status": "Playable in browser",
+      "year": 2026,
+      "learning": {
+        "results": [
+          "Published browser build for GMTK Game Jam 2026."
+        ]
+      },
+      "cover": "/portfolio/media/projects/delay-launch-cover.webp"
+    },
+    {
+      "id": "nitro-rush",
+      "name": "Nitro Rush",
+      "description": "An early 2D Pygame platformer with three different skills to choose from. Developed with Radiant_Jayden_07.",
+      "engine": "Python · Pygame",
+      "category": "personal",
+      "demo": "https://hakashi-katake.itch.io/nitro-rush",
+      "github": "https://github.com/HakashiKatake/NitroRush",
+      "year": 2023,
+      "engagement": "team",
+      "status": "Released project",
+      "cover": "/portfolio/media/projects/nitro-rush-cover.webp"
+    },
+    {
+      "id": "titan-crad",
+      "name": "Titan Crad",
+      "description": "An early Unity and C# mobile platformer that marked the start of my Unity work.",
+      "engine": "Unity · C#",
+      "category": "mobile",
+      "demo": "https://titan-crad-website.vercel.app/",
+      "github": "https://github.com/HakashiKatake/AGPSUR",
+      "year": 2023,
+      "status": "Early prototype"
+    },
+    {
+      "id": "snapchat-fire-lens",
+      "name": "Snapchat Fire Lens",
+      "description": "A workshop experiment that emits a fire effect when the user opens their mouth on camera.",
+      "engine": "Snapchat AR",
+      "category": "personal",
+      "demo": "",
+      "github": "",
+      "status": "Published workshop experiment",
+      "learning": {
+        "mechanics": [
+          "Mouth-open detection triggers a real-time AR effect."
+        ]
+      }
     }
   ],
   "blogs": [
     {
       "slug": "game-design-patterns",
-      "title": "Game Design with Game Programming Patterns",
-      "description": "A deep dive into Game Programming Patterns by Robert Nystrom — covering Command, Observer, State, Component, Game Loop, and Flyweight patterns for building robust game systems.",
+      "title": "🔧 Taking a Close Look at Game Design with Game Programming Patterns 🎮",
+      "description": "Six patterns from Robert Nystrom’s book and how I apply them to game development.",
       "date": "2024-08-15",
       "tags": [
-        "design-patterns",
-        "programming",
-        "game-architecture"
+        "game design",
+        "programming"
       ],
       "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedevelopment-designpatterns-programming-activity-7243287632925868032-Yssx",
-      "cover": "/assets/blog/game-design-patterns.svg"
+      "cover": "/portfolio/media/writing/game-design-patterns-linkedin-D4D22AQHuIcUnY0X3-Q.webp"
     },
     {
       "slug": "game-every-language-day1",
@@ -1145,6 +1283,90 @@
       "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedev-polyglotcoding-pygame-activity-7328822712930340864-XABF",
       "github": "https://github.com/HakashiKatake/Making-A-Game-In-Every-Language",
       "cover": "/assets/blog/game-every-language.svg"
+    },
+    {
+      "slug": "looming-shadows-journey-begins",
+      "linkedin": "",
+      "title": "Looming Shadows — The Journey Begins! 🌑",
+      "description": "The first look at the Shadow Castle, its tilesets, and the light-and-shadow mechanics.",
+      "tags": [
+        "game design",
+        "devlog"
+      ],
+      "cover": "/portfolio/media/writing/looming-shadows-journey-begins-linkedin-D4D22AQE_SnB2LuMypQ.webp"
+    },
+    {
+      "slug": "castle-map-and-enemy-brainstorming",
+      "linkedin": "",
+      "title": "Castle Map Progress & Enemy Brainstorming! 🚀",
+      "description": "A Looming Shadows level design update on castle rooms, secret passages, and enemy concepts.",
+      "tags": [
+        "level design",
+        "devlog"
+      ],
+      "cover": "/portfolio/media/writing/castle-map-and-enemy-brainstorming-linkedin-D4D22AQGvs8jkZRlH_Q.webp"
+    },
+    {
+      "slug": "infinite-dread",
+      "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedev-unity3d-indiegame-activity-7423290136282488832-Sr2s",
+      "title": "Building “Infinite Dread” — How Our Procedural Horror Works",
+      "description": "How The Keyhole generates rooms and uses player behavior to guide anomaly spawning.",
+      "tags": [
+        "game design",
+        "level design",
+        "procedural generation"
+      ],
+      "date": "2026-01-31",
+      "cover": "/portfolio/media/writing/infinite-dread-linkedin-D4D22AQH1p5Fv-SFzRA.webp"
+    },
+    {
+      "slug": "unity-performance-optimization",
+      "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_unity-gamedevelopment-indiegamedev-activity-7463508808208834561-edr2",
+      "title": "Learning Unity Performance Optimization",
+      "description": "Notes on Unity’s Profiler, occlusion culling, async scene loading, and object pooling.",
+      "tags": [
+        "Unity",
+        "performance",
+        "programming"
+      ],
+      "date": "2026-05-22",
+      "cover": "/portfolio/media/writing/unity-performance-optimization-linkedin-dpKXwR9Y.jpg"
+    },
+    {
+      "slug": "looming-shadows-platformer-pivot",
+      "title": "Looming Shadows: from top-down to platformer",
+      "description": "A design retrospective on the team’s shift to a platformer, the Shadow Castle map, and the prototype’s enemy concepts.",
+      "tags": [
+        "game design",
+        "level design",
+        "devlog"
+      ],
+      "linkedin": "",
+      "cover": "/portfolio/media/writing/castle-map-and-enemy-brainstorming-linkedin-D4D22AQGvs8jkZRlH_Q.webp"
+    },
+    {
+      "slug": "fasteroid-closed-test-to-launch",
+      "title": "Fasteroid: from closed test to launch",
+      "description": "What was in our Android closed-test build and how it fits into the road to the Google Play release.",
+      "tags": [
+        "Unity",
+        "playtesting",
+        "mobile"
+      ],
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7404400605240320001/",
+      "cover": "/assets/projects/fasteroid.png"
+    },
+    {
+      "slug": "developer-resources",
+      "title": "My Development Resources",
+      "description": "A collection of references I used to learn frontend, backend, and game development in English and Hindi.",
+      "tags": [
+        "learning",
+        "web development",
+        "game development"
+      ],
+      "linkedin": "",
+      "github": "https://github.com/HakashiKatake/Development-Resouces"
     }
   ],
   "gameJams": [
@@ -1181,7 +1403,7 @@
       "project": "Bubble Chef",
       "role": "Developer",
       "year": 2025,
-      "result": "Completed"
+      "result": "4th place reported in the event recap"
     },
     {
       "name": "3-Day Jam",
@@ -1306,6 +1528,20 @@
         "playstore": "https://play.google.com/store/apps/details?id=com.StopwatchGames.Fasteroid",
         "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_fasteroid-is-live-on-google-play-in-less-ugcPost-7404400604019888129-0MhI/"
       }
+    },
+    {
+      "id": "stopwatch-games-rebrand",
+      "title": "Creative Individuals becomes Stopwatch Games",
+      "year": 2025,
+      "category": "Studio milestone",
+      "summary": "Our indie team announced its move from Creative Individuals to Stopwatch Games in June 2025.",
+      "story": "Creative Individuals started with early game prototypes and grew into a collaborative team. As the team prepared its next steps, it chose Stopwatch Games as its new name.",
+      "links": {
+        "linkedin": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_creative-individuals-is-stopwatch-games-now-activity-7343305571166515200-jTha"
+      },
+      "images": [
+        "/portfolio/media/events/studio-rename-cover.webp"
+      ]
     }
   ],
   "contact": {
@@ -1349,15 +1585,15 @@
     },
     {
       "label": "Performance",
-      "value": "Improved mid-range builds from ~45 FPS to stable 60 FPS"
+      "value": "Built and debugged two multiplayer drone simulation prototypes at Vyorius"
     },
     {
       "label": "Launch Impact",
-      "value": "Fasteroid reached 1,000+ active users on day one"
+      "value": "Stopwatch Games reported 1,000+ Fasteroid downloads in the first 24 hours"
     },
     {
       "label": "Studio Role",
-      "value": "Founder & Lead Game Developer at Stopwatch Games"
+      "value": "Founder, Creative Director, and Lead Programmer at Stopwatch Games Studio"
     }
   ],
   "resumes": [
@@ -1370,30 +1606,6 @@
       "label": "Game Developer Resume",
       "focus": "General game development profile for multi-platform production",
       "url": "/resumes/SaurabhYadav-GameDeveloper.pdf"
-    }
-  ],
-  "experience": [
-    {
-      "role": "Founder & Lead Game Developer",
-      "company": "Stopwatch Games",
-      "period": "Dec 2024 - Present",
-      "location": "Mumbai, India",
-      "bullets": [
-        "Designed and shipped Unity projects spanning core gameplay, player mechanics, level logic, and UI.",
-        "Built modular C# architecture for fast iteration, testing, and post-release feature expansion.",
-        "Managed live mobile and PC builds with performance tuning, bug fixing, and release maintenance."
-      ]
-    },
-    {
-      "role": "Unity Developer Intern",
-      "company": "Vyorius",
-      "period": "Oct 2024 - Jan 2025",
-      "location": "Remote",
-      "bullets": [
-        "Integrated AR/VR simulation features in Unity with focus on interaction quality and runtime stability.",
-        "Optimized gameplay systems and scenes; improved average performance from ~45 FPS to stable 60 FPS on mid-range devices.",
-        "Collaborated with designers and artists to debug issues and refine in-game interaction loops."
-      ]
     }
   ],
   "certifications": [
@@ -1494,7 +1706,7 @@
       "period": "Jul 2025 - Present",
       "type": "Studio Leadership",
       "location": "India (Remote)",
-      "summary": "Founded and lead Stopwatch Games, driving project direction from concept to launch with a focus on gameplay quality and shipping discipline.",
+      "summary": "Founded and lead Stopwatch Games, driving project direction from concept to launch with a focus on gameplay quality and shipping discipline. The team previously used the name Creative Individuals and announced its rename to Stopwatch Games in June 2025.",
       "highlights": [
         "Leading technical implementation and game design direction.",
         "Managing production flow from prototype to release-ready builds."

@@ -48,6 +48,7 @@ export interface Project {
   platform?: string[];
   tags?: string[];
   role?: string;
+  status?: string;
   whatILearned?: string;
   tools?: string[];
   year?: number;
@@ -169,6 +170,13 @@ export interface CareerTimelineItem {
   highlights?: string[];
 }
 
+export interface SoftwareTimelineItem {
+  year: string;
+  role: string;
+  company: string;
+  description: string;
+}
+
 export interface Testimonial {
   name: string;
   role: string;
@@ -198,6 +206,6 @@ export interface PortfolioData {
   certifications?: Certification[];
   education?: EducationItem[];
   hireMe?: HireMe;
-  careerTimeline?: CareerTimelineItem[];
+  careerTimeline?: (CareerTimelineItem | SoftwareTimelineItem)[];
   testimonials?: Testimonial[];
 }

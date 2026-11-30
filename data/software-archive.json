@@ -1,0 +1,223 @@
+[
+  {
+    "id": "chemical-equipment-visualizer",
+    "name": "Chemical Equipment Parameter Visualizer",
+    "description": "A web and desktop application for uploading equipment CSVs, inspecting measurements, and generating reports.",
+    "engine": "Django REST · React · PyQt5",
+    "category": "fullstack",
+    "demo": "https://chemical-equipment-visualizer-mauve.vercel.app",
+    "github": "https://github.com/HakashiKatake/Chemical-Equipment-Parameter-Visualizer",
+    "learning": {
+      "mechanics": [
+        "CSV ingestion and validation",
+        "Summary statistics and data charts",
+        "PDF report generation for a dataset"
+      ]
+    }
+  },
+  {
+    "id": "swagar",
+    "name": "SwagAR",
+    "description": "A team project exploring virtual try-on through a web interface.",
+    "engine": "Web · AR",
+    "category": "fullstack",
+    "demo": "https://swag-ar-website.vercel.app/",
+    "github": "https://github.com/HakashiKatake/SwagAR-Website",
+    "role": "Team contributor",
+    "learning": {
+      "mechanics": [
+        "Virtual try-on interface",
+        "Web-based product experience"
+      ]
+    }
+  },
+  {
+    "id": "learnify",
+    "name": "Ideakers / Learnify",
+    "description": "A gamified learning platform concept built around practical projects and collaborative learning.",
+    "engine": "Web · EdTech",
+    "category": "fullstack",
+    "demo": "https://ideakers.vercel.app/",
+    "github": "https://github.com/HakashiKatake/Ideakers-Learnify",
+    "role": "Hackathon team contributor",
+    "learning": {
+      "mechanics": [
+        "Project-based learning and progression",
+        "Points, rewards, leaderboards, and guilds",
+        "AI-assisted code evaluation concept"
+      ]
+    }
+  },
+  {
+    "id": "droply",
+    "name": "Droply",
+    "description": "A personal file-management app that organizes uploads, starred items, and trashed files.",
+    "engine": "Next.js · PostgreSQL",
+    "category": "fullstack",
+    "demo": "https://droply-opal.vercel.app/",
+    "github": "https://github.com/HakashiKatake/Droply",
+    "learning": {
+      "mechanics": [
+        "Authentication and authenticated uploads",
+        "File operations, starring and trash",
+        "Clerk, Neon, Drizzle, ImageKit, and HeroUI"
+      ]
+    }
+  },
+  {
+    "id": "travel-camping-app",
+    "name": "Travel Camping App",
+    "description": "A responsive frontend concept for discovering and planning camping trips.",
+    "engine": "TypeScript · Web",
+    "category": "fullstack",
+    "demo": "https://travel-camping-app.vercel.app/",
+    "github": "https://github.com/HakashiKatake/Travel-Camping-App",
+    "learning": {
+      "mechanics": [
+        "Camping discovery and location information",
+        "Booking interface concepts",
+        "Responsive layout for desktop and mobile"
+      ]
+    }
+  },
+  {
+    "id": "django-pokedex",
+    "name": "Django Pokédex",
+    "description": "A database-backed Pokédex that I built while learning Django.",
+    "engine": "Python · Django · SQLite",
+    "category": "fullstack",
+    "demo": "",
+    "github": "",
+    "role": "Learning project",
+    "learning": {
+      "mechanics": [
+        "Search and detailed Pokémon pages",
+        "Stats and abilities stored in a database",
+        "Responsive interface using Bootstrap"
+      ]
+    }
+  },
+  {
+    "id": "math-visualizer",
+    "name": "Math Visualizer",
+    "description": "An early frontend project exploring mathematical ideas through interactive visualization.",
+    "engine": "Web · Visualization",
+    "category": "fullstack",
+    "demo": "https://math-visualizer-chi.vercel.app/",
+    "github": "https://github.com/HakashiKatake/math-visualizer",
+    "learning": {
+      "mechanics": [
+        "Interactive visualization of mathematical concepts"
+      ]
+    }
+  },
+  {
+    "id": "ferp",
+    "name": "FERP",
+    "description": "An early web project listed in my original project archive.",
+    "engine": "Web",
+    "category": "fullstack",
+    "demo": "https://ferp-six.vercel.app/",
+    "github": ""
+  },
+  {
+    "id": "docorbit",
+    "name": "DocOrbit",
+    "description": "An open-source developer tool that finds documentation for a project’s dependency versions and checks generated API usage against the documented contract.",
+    "engine": "TypeScript · Node.js · SQLite · MCP",
+    "category": "tools",
+    "demo": "https://hakashikatake.github.io/docorbit/",
+    "github": "https://github.com/HakashiKatake/docorbit",
+    "year": 2026,
+    "role": "Creator",
+    "status": "Public source",
+    "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7504855701391839232/",
+    "learning": {
+      "concepts": [
+        "Dependency version resolution and task-specific documentation retrieval.",
+        "API contract checks for deprecated or mismatched endpoints and parameters."
+      ],
+      "mechanics": [
+        "Local SQLite indexing and full-text search.",
+        "CLI and MCP interfaces for docs retrieval and verification."
+      ],
+      "results": [
+        "Public repository includes integration tests, continuous integration and a package publishing workflow."
+      ]
+    }
+  },
+  {
+    "id": "nextjs-go-template",
+    "name": "Next.js + Go Template",
+    "description": "A reusable full-stack starter with a Next.js dashboard, a Go/Gin API, Clerk authentication and MongoDB persistence.",
+    "engine": "Next.js · Go · Gin · Clerk · MongoDB",
+    "category": "fullstack",
+    "demo": "",
+    "github": "https://github.com/HakashiKatake/nextjs-go-template",
+    "year": 2025,
+    "role": "Creator",
+    "status": "Public source",
+    "learning": {
+      "concepts": [
+        "Separating the Next.js frontend from the Go API.",
+        "Clerk authentication and user synchronization with MongoDB."
+      ],
+      "challenges": [
+        "Bringing the specific frontend, backend, and authentication stack together in a reusable starter."
+      ]
+    }
+  },
+  {
+    "id": "ikhtiyaar",
+    "name": "Ikhtiyaar",
+    "description": "An early freelance website project for an NGO.",
+    "engine": "Web development",
+    "category": "fullstack",
+    "demo": "",
+    "github": "https://github.com/HakashiKatake/ikhtiyaar",
+    "year": 2024,
+    "status": "Client work archive"
+  },
+  {
+    "id": "captain-hook",
+    "name": "Captain Hook",
+    "description": "An early multipurpose Discord bot and companion website.",
+    "engine": "Discord bot · Web",
+    "category": "tools",
+    "demo": "",
+    "github": "https://github.com/HakashiKatake/Captain_Hook",
+    "year": 2022,
+    "status": "Early project archive",
+    "links": {
+      "github": "https://github.com/HakashiKatake/Captain-Hook-Discord-Bot-Website"
+    }
+  },
+  {
+    "id": "smart-bin-iot",
+    "name": "Smart Bin IoT Prototype",
+    "description": "A team lab prototype that uses an IR sensor and a servo for contactless opening, with notifications through Blynk.",
+    "engine": "ESP8266 · IR sensor · Servo · Blynk",
+    "category": "systems",
+    "demo": "",
+    "github": "",
+    "engagement": "team",
+    "status": "Lab prototype",
+    "learning": {
+      "lessons": [
+        "Hardware testing required repeated calibration of the servo arm and sensor behavior."
+      ]
+    }
+  },
+  {
+    "id": "india-gold-trading",
+    "name": "India Gold Trading",
+    "description": "An early freelance website project for a gold trading business, listed on my LinkedIn profile.",
+    "engine": "Web development",
+    "category": "fullstack",
+    "year": 2024,
+    "demo": "",
+    "github": "",
+    "status": "Client work archive",
+    "linkedin": "https://www.linkedin.com/in/saurabh-yadav-925a7527a/"
+  }
+]

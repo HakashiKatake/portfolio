@@ -1,0 +1,274 @@
+{
+  "nebularealtime": [
+    {
+      "title": "Problem",
+      "text": "Real-time multiplayer systems must handle persistent connections, matchmaking, presence, state synchronization, concurrent actions, and scaling across multiple server instances."
+    },
+    {
+      "title": "System design",
+      "items": [
+        "WebSocket multiplayer infrastructure",
+        "Horizontal WebSocket scaling",
+        "Redis Pub/Sub",
+        "Matchmaking and presence",
+        "Server-authoritative simulation",
+        "Leaderboards",
+        "PostgreSQL persistence",
+        "BullMQ workers",
+        "JWT authentication",
+        "Prometheus metrics",
+        "Structured logging",
+        "Rate limiting",
+        "Distributed locks"
+      ]
+    }
+  ],
+  "socioconnect": [
+    {
+      "title": "Problem",
+      "text": "Content teams normally create and manage content separately across multiple social platforms."
+    },
+    {
+      "title": "Approach",
+      "text": "One system for creation, platform-specific customization, scheduling, publishing, community management and analytics."
+    },
+    {
+      "title": "Key features",
+      "items": [
+        "Omnichannel composer",
+        "Master Mode / platform-specific overrides",
+        "Live device previews",
+        "Visual thread builder",
+        "Scheduled publishing",
+        "Background job processing",
+        "Retry handling",
+        "Syndication monitoring",
+        "Unified inbox",
+        "Analytics",
+        "Content calendar",
+        "Media processing",
+        "AI-assisted content generation"
+      ]
+    },
+    {
+      "title": "Engineering focus",
+      "text": "Cross-platform APIs, platform-specific content rules, scheduling, media processing, rate limits, retries, API failures, and complex composer state."
+    }
+  ],
+  "guardrail": [
+    {
+      "title": "Problem",
+      "text": "AI-generated applications can contain exposed secrets, vulnerable dependencies, insecure code, compliance gaps, configuration problems, and deployment risks."
+    },
+    {
+      "title": "System design",
+      "items": [
+        "Seven parallel scanner modules",
+        "Secrets scanning",
+        "Dependency vulnerabilities",
+        "AST analysis",
+        "OSINT",
+        "Compliance",
+        "License analysis",
+        "Unused dependency analysis",
+        "Vibe Score",
+        "GO / Conditional GO / NO GO",
+        "Production-readiness assessment",
+        "Deployment intelligence",
+        "Remediation roadmap",
+        "AI remediation",
+        "Scan history/trends"
+      ]
+    },
+    {
+      "title": "Processing pipeline",
+      "text": "Repository extraction -> hashing -> caching -> concurrent scanning -> deduplication -> scoring -> readiness analysis -> persistence."
+    }
+  ],
+  "sre-incident-triage": [
+    {
+      "title": "Problem",
+      "text": "Real SRE incidents require evidence gathering, root-cause analysis, severity classification, safe mitigation, execution, postmortems and closure. Many agent benchmarks do not model this workflow."
+    },
+    {
+      "title": "System design",
+      "items": [
+        "Deterministic scenarios",
+        "Easy / medium / hard difficulty",
+        "Public / holdout splits",
+        "Alerts, logs, traces and service metadata",
+        "Typed Pydantic contracts",
+        "Action system",
+        "Reward shaping",
+        "Deterministic grading",
+        "Inference runner",
+        "Benchmark runner",
+        "Docker deployment",
+        "FastAPI API"
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "title": "Problem",
+      "text": "Studio information can be fragmented between task managers, Discord, analytics dashboards and spreadsheets."
+    },
+    {
+      "title": "Key features",
+      "items": [
+        "Kanban project management",
+        "Studio health scoring",
+        "RBAC",
+        "Projects, tasks and subtasks",
+        "Comments",
+        "Attachments",
+        "Milestones",
+        "Community metrics",
+        "Discord alerts",
+        "Analytics",
+        "Inactivity detection"
+      ]
+    },
+    {
+      "title": "Engineering",
+      "text": "Relational PostgreSQL architecture covering projects, members, columns, tasks, subtasks, comments, attachments and metrics. Server Components handle heavier data retrieval while the interactive Kanban remains client-side."
+    }
+  ],
+  "aura": [
+    {
+      "title": "Key features",
+      "items": [
+        "Low-friction daily check-ins",
+        "Symptom-driven cycle-phase inference",
+        "Indian-context nutrition",
+        "PCOS-aware recommendations",
+        "Fasting modes",
+        "Exercise/yoga recommendations",
+        "Stealth Mode",
+        "Mood prediction",
+        "AI voice companion",
+        "Hinglish interaction"
+      ]
+    },
+    {
+      "title": "Technical challenge",
+      "text": "Speech -> Whisper -> LLM routing -> response -> ElevenLabs TTS"
+    }
+  ],
+  "autonomous-lead-gen": [
+    {
+      "title": "Problem",
+      "text": "Sales teams spend large amounts of time manually searching freelance platforms, communities and job boards."
+    },
+    {
+      "title": "Approach",
+      "text": "A 24/7 pipeline: scrape -> filter -> queue -> AI qualification -> scoring -> outreach draft -> Discord delivery."
+    },
+    {
+      "title": "Engineering details",
+      "items": [
+        "15+ sources",
+        "Tiered scraping",
+        "Concurrent execution",
+        "curl_cffi browser TLS fingerprinting",
+        "Real-time Discord ingestion",
+        "SQLite queue",
+        "Heuristic pre-filter",
+        "LLM qualification",
+        "Lead scoring",
+        "Outreach drafts",
+        "Health monitoring",
+        "Self-healing alerts"
+      ]
+    }
+  ],
+  "khetiveti": [
+    {
+      "title": "Problem",
+      "text": "Farmers face fragmented access to crop information, disease analysis, weather, marketplaces, government schemes and expert support."
+    },
+    {
+      "title": "Approach",
+      "text": "Multi-role agricultural ecosystem for farmers, dealers and officials."
+    },
+    {
+      "title": "Key features",
+      "items": [
+        "AI crop analysis",
+        "Disease detection",
+        "MRL calculator",
+        "Resource optimization",
+        "Marketplace",
+        "Inventory",
+        "Weather",
+        "Government scheme discovery",
+        "Eligibility checking",
+        "Community",
+        "Expert chat",
+        "Multilingual support"
+      ]
+    }
+  ],
+  "lystre": [
+    {
+      "title": "Problem",
+      "text": "Build a complete fashion-commerce experience, not only a storefront."
+    }
+  ],
+  "ai-chat-app": [
+    {
+      "title": "Problem",
+      "text": "Build a persistent AI chat product rather than a simple AI API wrapper."
+    },
+    {
+      "title": "Key features",
+      "items": [
+        "GitHub OAuth",
+        "Persistent conversations",
+        "Message history",
+        "Streaming responses",
+        "Conversation CRUD",
+        "Responsive UI",
+        "Modular AI provider architecture"
+      ]
+    }
+  ],
+  "pandoai": [
+    {
+      "title": "Problem",
+      "text": "Provide an accessible wellness product combining AI conversation, mood tracking, reflection, mindfulness and analytics."
+    },
+    {
+      "title": "Key features",
+      "text": "AI chat, mood tracking, journaling, mindfulness, wellness games, analytics, crisis detection, data export, guest mode, authenticated mode, responsive UI, dark/light theme."
+    }
+  ],
+  "go-json-db": [
+    {
+      "title": "Problem",
+      "text": "Learn database-like file storage and concurrency without relying on an external database server or ORM."
+    },
+    {
+      "title": "Approach",
+      "text": "Lightweight JSON-based database in Go."
+    },
+    {
+      "title": "Engineering details",
+      "items": [
+        "CRUD",
+        "Collections",
+        "Concurrent access",
+        "Mutex synchronization",
+        "Atomic writes",
+        "Temporary-file replacement",
+        "Logging"
+      ]
+    }
+  ],
+  "nes-emulator": [
+    {
+      "title": "Problem",
+      "text": "Understand hardware architecture and emulation by building an NES emulator from first principles."
+    }
+  ]
+}

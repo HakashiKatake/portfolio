@@ -1,0 +1,166 @@
+[
+  {
+    "id": "stopwatch-games",
+    "track": "games",
+    "role": "Founder · Creative Director · Lead Programmer",
+    "company": "Stopwatch Games Studio",
+    "type": "Self-employed",
+    "period": "Jul 2025 – Present",
+    "location": "India · Remote",
+    "description": "Lead a game development studio that builds and releases mobile and PC games.",
+    "bullets": [
+      "Coordinate five or more development teams of at least four people each, covering project planning, design, development, delivery, and release schedules.",
+      "Lead gameplay design, programming, and performance optimization, with rapid iteration informed by player feedback.",
+      "Led Fasteroid’s Google Play release. The studio reported 1,000+ downloads in the first 24 hours.",
+      "Lead development on The Keyhole, an in-development Steam project."
+    ],
+    "links": [{"label":"Studio website","href":"https://www.stopwatchgames.com/"},{"label":"Fasteroid","href":"/games/fasteroid"},{"label":"The Keyhole","href":"/games/the-keyhole"}]
+  },
+  {
+    "id": "relicwave",
+    "track": "software",
+    "role": "Full Stack Engineer",
+    "company": "RelicWave Technologies",
+    "type": "Internship",
+    "period": "Jan 2026 – Apr 2026",
+    "location": "Mumbai, India · Remote",
+    "description": "Built reporting dashboards and Node.js APIs for commission reporting, payouts, and wallet management."
+  },
+  {
+    "id": "surveynex",
+    "track": "software",
+    "role": "Full Stack Engineer",
+    "company": "SurveyNex",
+    "type": "Internship",
+    "period": "Jul 2025 – Sep 2025",
+    "location": "Bengaluru, India · Remote",
+    "description": "Led development of the SurveyNex website and MongoDB-backed waitlist.",
+    "bullets": [
+      "Built a responsive Next.js site with support for 15+ languages across 10+ pages, contributing to both UI design and frontend implementation.",
+      "Built waitlist capture and Excel export routes for internal tracking of early signups.",
+      "Coordinated tasks and mentored a group of interns.",
+      "Reported a roughly 50–60% improvement in page-load performance after rendering and optimization work."
+    ],
+    "links": [{"label":"SurveyNex website","href":"https://www.surveynex.com/"}]
+  },
+  {
+    "id": "stork",
+    "track": "software",
+    "role": "Frontend Developer",
+    "company": "Stork Innovation Pvt. Ltd.",
+    "type": "Internship",
+    "period": "Mar 2025 – Jun 2025",
+    "location": "Mumbai, India · Hybrid",
+    "description": "Built frontend pages and signup flows for the Stork platform.",
+    "bullets": [
+      "Developed 5+ responsive pages with React, Tailwind CSS, and ReactBits.",
+      "Worked with designers and developers to turn product ideas into reusable UI components.",
+      "Connected signup forms to MongoDB-backed systems and built Excel exports for internal tracking.",
+      "Reported a roughly 50–70% reduction in page-load time after component, asset, and rendering changes."
+    ],
+    "links": [{"label":"Stork website","href":"https://www.storkcareerlauncher.com/"}]
+  },
+  {
+    "id": "fliq",
+    "track": "software",
+    "role": "Backend Developer",
+    "company": "Fliq AI",
+    "type": "Freelance",
+    "period": "Apr 2025 – May 2025",
+    "location": "United Kingdom · Remote",
+    "description": "Built a Node.js and Firebase backend for a student-focused AI platform that supported a reported 10,000+ users.",
+    "bullets": [
+      "Built Express APIs and Firestore-backed profiles, dynamic questionnaires, and personalized data processing.",
+      "Implemented email/password sign-in and Google, Apple, and Facebook OAuth.",
+      "Integrated Google Vertex AI for real-time student insights and added validation, rate limiting, CORS, and Helmet.",
+      "Reported roughly 50% better AI processing efficiency through parallel generation and a roughly 60–70% reduction in response latency after backend optimization."
+    ]
+  },
+  {
+    "id": "vyorius",
+    "track": "games",
+    "role": "Unity Developer",
+    "company": "Vyorius",
+    "type": "Internship",
+    "period": "Oct 2024 – Jan 2025",
+    "location": "Delhi, India · Remote",
+    "description": "Built two multiplayer drone simulation prototypes for the Vyorius simulator.",
+    "bullets": [
+      "Built lobbies, client spawning, session handling, and RPC-based state synchronization with Mirror Networking.",
+      "Connected Python-based systems and proprietary tools to Unity simulation scenes.",
+      "Fixed WebGL controller input issues and implemented Cinemachine multi-camera drone tracking."
+    ]
+  },
+  {
+    "id": "android-game-development",
+    "track": "games",
+    "role": "Android Game Development",
+    "company": "Stopwatch Games Studio",
+    "type": "Self-employed",
+    "period": "Jul 2024 – Jan 2025",
+    "location": "Remote",
+    "description": "Built seven hypercasual Android games in seven days using Unity.",
+    "bullets": [
+      "Designed core loops, player controls, scoring, UI, and basic physics across the prototypes.",
+      "Prototyped, tested, and iterated on each game within a 24-hour development cycle."
+    ],
+    "links": [{"label":"Sky Racer","href":"/games/sky-racer"},{"label":"Browse the games","href":"/games#archive"}]
+  },
+  {
+    "id": "headstarter",
+    "track": "software",
+    "role": "Head Starter Fellowship",
+    "company": "Headstarter AI",
+    "type": "Internship",
+    "period": "Jul 2024 – Jan 2025",
+    "location": "United States · Remote",
+    "description": "A project-based software engineering fellowship focused on AI applications and rapid product development.",
+    "bullets": [
+      "Built AI-driven projects with web integrations and APIs, including OpenAI.",
+      "Collaborated on team projects and weekly hackathons, iterating on products under deadlines.",
+      "Practiced data structures, interview preparation, and resume writing alongside project work."
+    ],
+    "links": [{"label":"Fellowship acceptance","href":"/events/headstarter-fellowship-acceptance"}]
+  },
+  {
+    "id": "ikhtiyaar",
+    "track": "software",
+    "role": "Ikhtiyaar website",
+    "company": "Ikhtiyaar",
+    "type": "Freelance",
+    "period": "May 2024 – Jan 2025",
+    "location": "Mumbai, India · Remote",
+    "description": "Developed and deployed a website for a Mumbai-based NGO.",
+    "bullets": [
+      "Built 15+ responsive pages with HTML, CSS, JavaScript, Bootstrap, and Tailwind CSS.",
+      "Organized the NGO’s mission, initiatives, and impact into a clear, navigable website."
+    ],
+    "links": [{"label":"Ikhtiyaar project","href":"/software/ikhtiyaar"}]
+  },
+  {
+    "id": "india-gold-trading",
+    "track": "software",
+    "role": "India Gold Trading website",
+    "company": "IGT India Gold Trading LLP",
+    "type": "Freelance",
+    "period": "Mar 2024 – Jan 2025",
+    "location": "Mumbai, India · Remote",
+    "description": "Built and deployed responsive pages for a gold trading business’s website.",
+    "bullets": [
+      "Developed 25+ responsive pages or templates with HTML, CSS, JavaScript, and Bootstrap.",
+      "Added WhatsApp and email inquiry links and worked with the client on navigation and page structure.",
+      "Reported a roughly 40–60% reduction in page-load time after optimizing assets and layouts."
+    ],
+    "links": [{"label":"India Gold Trading project","href":"/software/india-gold-trading"}]
+  },
+  {
+    "id": "pygame",
+    "track": "games",
+    "role": "Python and Pygame Development",
+    "company": "Independent",
+    "type": "Self-employed",
+    "period": "Apr 2023 – Jan 2025",
+    "description": "Learned Python and used Pygame to build 2D games, starting with Outerspace.",
+    "links": [{"label":"Outerspace on itch.io","href":"https://creative-individuals.itch.io/outerspace"}]
+  }
+]

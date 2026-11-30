@@ -1,0 +1,770 @@
+{
+  "bubble-chef": {
+    "images": [
+      {
+        "src": "/portfolio/media/projects/bubble-chef-1.webp",
+        "alt": "Bubble Chef screenshot 1 from itch.io",
+        "caption": "Bubble Chef · screenshot 1",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "src": "/portfolio/media/projects/bubble-chef-2.webp",
+        "alt": "Bubble Chef screenshot 2 from itch.io",
+        "caption": "Bubble Chef · screenshot 2",
+        "width": 1200,
+        "height": 676
+      },
+      {
+        "src": "/portfolio/media/projects/bubble-chef-linkedin-D4D22AQGQkv4OuDXykg.webp",
+        "alt": "Bubble Chef image 1",
+        "caption": "Bubble Chef · image from the original update",
+        "width": 800,
+        "height": 552
+      },
+      {
+        "src": "/portfolio/media/projects/bubble-chef-linkedin-D4D22AQGF5W6dITvrsw.webp",
+        "alt": "Bubble Chef image 2",
+        "caption": "Bubble Chef · image from the original update",
+        "width": 800,
+        "height": 451
+      },
+      {
+        "src": "/portfolio/media/projects/bubble-chef-linkedin-D4D22AQFeD4cvpAU8dg.webp",
+        "alt": "Bubble Chef image 3",
+        "caption": "Bubble Chef · image from the original update",
+        "width": 800,
+        "height": 441
+      },
+      {
+        "src": "/portfolio/media/projects/bubble-chef-linkedin-D4D22AQH5GMXqqmpZdg.webp",
+        "alt": "Bubble Chef image 4",
+        "caption": "Bubble Chef · image from the original update",
+        "width": 800,
+        "height": 445
+      },
+      {
+        "src": "/portfolio/media/projects/bubble-chef-linkedin-D4D22AQGOHrgL3ZUaaQ.webp",
+        "alt": "Bubble Chef image 5",
+        "caption": "Bubble Chef · image from the original update",
+        "width": 800,
+        "height": 450
+      }
+    ],
+    "source": "https://hakashi-katake.itch.io/bubble-chef"
+  },
+  "redacted-skies": {
+    "images": [
+      {
+        "src": "/portfolio/media/projects/redacted-skies-1.webp",
+        "alt": "Redacted Skies screenshot 1 from itch.io",
+        "caption": "Redacted Skies · screenshot 1",
+        "width": 1200,
+        "height": 780
+      },
+      {
+        "src": "/portfolio/media/projects/redacted-skies-2.webp",
+        "alt": "Redacted Skies screenshot 2 from itch.io",
+        "caption": "Redacted Skies · screenshot 2",
+        "width": 1200,
+        "height": 780
+      },
+      {
+        "src": "/portfolio/media/projects/redacted-skies-linkedin-D4D22AQFxTjAWg9t_rg.webp",
+        "alt": "Redacted Skies image 1",
+        "caption": "Redacted Skies · image from the original update",
+        "width": 800,
+        "height": 364
+      },
+      {
+        "src": "/portfolio/media/projects/redacted-skies-linkedin-D4D22AQFLB47I5FW7BQ.webp",
+        "alt": "Redacted Skies image 2",
+        "caption": "Redacted Skies · image from the original update",
+        "width": 800,
+        "height": 517
+      },
+      {
+        "src": "/portfolio/media/projects/redacted-skies-linkedin-D4D22AQEg8vFnY4gWiw.webp",
+        "alt": "Redacted Skies image 3",
+        "caption": "Redacted Skies · image from the original update",
+        "width": 800,
+        "height": 489
+      },
+      {
+        "src": "/portfolio/media/projects/redacted-skies-linkedin-D4D22AQGkp1eY-n5Mfg.webp",
+        "alt": "Redacted Skies image 4",
+        "caption": "Redacted Skies · image from the original update",
+        "width": 800,
+        "height": 483
+      }
+    ],
+    "source": "https://hakashi-katake.itch.io/redactedskies"
+  },
+  "knight-spade": {
+    "images": [
+      {
+        "src": "/portfolio/media/projects/knight-spade-1.webp",
+        "alt": "Knight Spade screenshot 1 from itch.io",
+        "caption": "Knight Spade · screenshot 1",
+        "width": 610,
+        "height": 527
+      },
+      {
+        "src": "/portfolio/media/projects/knight-spade-linkedin-D4D22AQHfJmdbRjXfeA.webp",
+        "alt": "Knight Spade image 1",
+        "caption": "Knight Spade · image from the original update",
+        "width": 800,
+        "height": 624
+      },
+      {
+        "src": "/portfolio/media/projects/knight-spade-linkedin-D4D22AQFCjyYzxDXrRw.webp",
+        "alt": "Knight Spade image 2",
+        "caption": "Knight Spade · image from the original update",
+        "width": 800,
+        "height": 378
+      },
+      {
+        "src": "/portfolio/media/projects/knight-spade-linkedin-D4D22AQHShyZU5CTOyQ.webp",
+        "alt": "Knight Spade image 3",
+        "caption": "Knight Spade · image from the original update",
+        "width": 800,
+        "height": 646
+      },
+      {
+        "src": "/portfolio/media/projects/knight-spade-linkedin-D4D22AQGTUNJyAVQadQ.webp",
+        "alt": "Knight Spade image 4",
+        "caption": "Knight Spade · image from the original update",
+        "width": 800,
+        "height": 771
+      }
+    ],
+    "source": "https://memo-dev.itch.io/knight-spade"
+  },
+  "glitch-in-the-grid": {
+    "images": [
+      {
+        "src": "/portfolio/media/projects/glitch-in-the-grid-1.webp",
+        "alt": "Glitch in the Grid screenshot 1 from itch.io",
+        "caption": "Glitch in the Grid · screenshot 1",
+        "width": 979,
+        "height": 745
+      },
+      {
+        "src": "/portfolio/media/projects/glitch-in-the-grid-2.webp",
+        "alt": "Glitch in the Grid screenshot 2 from itch.io",
+        "caption": "Glitch in the Grid · screenshot 2",
+        "width": 985,
+        "height": 739
+      }
+    ],
+    "source": "https://hakashi-katake.itch.io/glitch-in-the-grid",
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/glitch-in-the-grid-linkedin-dD9qn77T.mp4",
+        "title": "Glitch in the Grid · LinkedIn video",
+        "poster": "/portfolio/media/projects/glitch-in-the-grid-linkedin-dD9qn77T.jpg"
+      }
+    ]
+  },
+  "amnesia": {
+    "images": [
+      {
+        "src": "/portfolio/media/projects/amnesia-1.webp",
+        "alt": "Amnesia screenshot 1 from itch.io",
+        "caption": "Amnesia · screenshot 1",
+        "width": 1200,
+        "height": 750
+      },
+      {
+        "src": "/portfolio/media/projects/amnesia-2.webp",
+        "alt": "Amnesia screenshot 2 from itch.io",
+        "caption": "Amnesia · screenshot 2",
+        "width": 1200,
+        "height": 750
+      }
+    ],
+    "source": "https://xzo-00.itch.io/amnesia",
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/amnesia-linkedin-du9SYZdy.mp4",
+        "title": "Amnesia · LinkedIn video",
+        "poster": "/portfolio/media/projects/amnesia-linkedin-du9SYZdy.jpg"
+      }
+    ]
+  },
+  "joe-the-scammer": {
+    "source": "https://hakashi-katake.itch.io/joe-the-scammer",
+    "images": [
+      {
+        "src": "/portfolio/media/projects/joe-the-scammer-1.webp",
+        "alt": "Joe the Scammer game screenshot 1",
+        "caption": "Joe the Scammer · itch.io screenshot 1",
+        "width": 1200,
+        "height": 676
+      },
+      {
+        "src": "/portfolio/media/projects/joe-the-scammer-2.webp",
+        "alt": "Joe the Scammer game screenshot 2",
+        "caption": "Joe the Scammer · itch.io screenshot 2",
+        "width": 1200,
+        "height": 677
+      },
+      {
+        "src": "/portfolio/media/projects/joe-the-scammer-3.webp",
+        "alt": "Joe the Scammer game screenshot 3",
+        "caption": "Joe the Scammer · itch.io screenshot 3",
+        "width": 1200,
+        "height": 676
+      },
+      {
+        "src": "/portfolio/media/projects/joe-the-scammer-4.webp",
+        "alt": "Joe the Scammer game screenshot 4",
+        "caption": "Joe the Scammer · itch.io screenshot 4",
+        "width": 1200,
+        "height": 666
+      },
+      {
+        "src": "/portfolio/media/projects/joe-the-scammer-linkedin-D4D22AQF6b7_y6VEblg.webp",
+        "alt": "Joe the Scammer image 1",
+        "caption": "Joe the Scammer · image from the original update",
+        "width": 1185,
+        "height": 368
+      },
+      {
+        "src": "/portfolio/media/projects/joe-the-scammer-linkedin-D4D22AQFt4utBhq9f0A.webp",
+        "alt": "Joe the Scammer image 2",
+        "caption": "Joe the Scammer · image from the original update",
+        "width": 794,
+        "height": 448
+      },
+      {
+        "src": "/portfolio/media/projects/joe-the-scammer-linkedin-D4D22AQEXS8Y8tsj9uw.webp",
+        "alt": "Joe the Scammer image 3",
+        "caption": "Joe the Scammer · image from the original update",
+        "width": 794,
+        "height": 447
+      },
+      {
+        "src": "/portfolio/media/projects/joe-the-scammer-linkedin-D4D22AQENa-u7ONxtlQ.webp",
+        "alt": "Joe the Scammer image 4",
+        "caption": "Joe the Scammer · image from the original update",
+        "width": 794,
+        "height": 447
+      }
+    ]
+  },
+  "socioconnect": {
+    "source": "https://socioconnect.stopwatchgames.com/",
+    "images": [
+      {
+        "src": "/portfolio/media/projects/socioconnect-capture.webp",
+        "alt": "SocioConnect public product site",
+        "caption": "SocioConnect public product site",
+        "width": 1200,
+        "height": 797
+      }
+    ]
+  },
+  "aura": {
+    "source": "https://aura-sh.vercel.app/",
+    "images": [
+      {
+        "src": "/portfolio/media/projects/aura-capture.webp",
+        "alt": "Aura’s wellness app opening screen",
+        "caption": "Aura’s wellness app opening screen",
+        "width": 1200,
+        "height": 797
+      }
+    ]
+  },
+  "lystre": {
+    "source": "https://lystre.vercel.app/",
+    "images": [
+      {
+        "src": "/portfolio/media/projects/lystre-capture.webp",
+        "alt": "Lystré fashion storefront home page",
+        "caption": "Lystré fashion storefront home page",
+        "width": 1200,
+        "height": 797
+      }
+    ]
+  },
+  "ai-chat-app": {
+    "source": "https://ai-chat-app-omega-blond.vercel.app/",
+    "images": [
+      {
+        "src": "/portfolio/media/projects/ai-chat-app-capture.webp",
+        "alt": "AI Chat application opening screen",
+        "caption": "AI Chat application opening screen",
+        "width": 1200,
+        "height": 797
+      }
+    ]
+  },
+  "pandoai": {
+    "images": [
+      {
+        "src": "/achievement/pandoai2.jpeg",
+        "alt": "PandoAI’s public product homepage and dashboard preview",
+        "caption": "PandoAI product preview from Demo Day"
+      }
+    ]
+  },
+  "the-keyhole": {
+    "source": "https://store.steampowered.com/app/4120770/The_Keyhole/",
+    "images": [
+      {
+        "src": "/portfolio/media/projects/the-keyhole-room.avif",
+        "alt": "Interior from The Keyhole’s published Steam media",
+        "caption": "The Keyhole · Steam development image",
+        "width": 1250,
+        "height": 1080
+      },
+      {
+        "src": "/portfolio/media/projects/the-keyhole-linkedin-D4D22AQEHZbCs5z8PGQ.webp",
+        "alt": "The Keyhole image 4",
+        "caption": "The Keyhole · image from the original update",
+        "width": 400,
+        "height": 224
+      }
+    ],
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/the-keyhole-clip-1.mp4",
+        "title": "The Keyhole · Steam development clip 1",
+        "poster": "/portfolio/media/projects/the-keyhole-clip-1-poster.webp"
+      },
+      {
+        "src": "/portfolio/media/projects/the-keyhole-clip-2.mp4",
+        "title": "The Keyhole · Steam development clip 2",
+        "poster": "/portfolio/media/projects/the-keyhole-clip-2-poster.webp"
+      },
+      {
+        "src": "/portfolio/media/projects/the-keyhole-linkedin-dxqJ6tpf.mp4",
+        "title": "The Keyhole · LinkedIn video (2025-09-06)",
+        "poster": "/portfolio/media/projects/the-keyhole-linkedin-dxqJ6tpf.jpg"
+      },
+      {
+        "src": "/portfolio/media/projects/the-keyhole-linkedin-dzzPwyFQ.mp4",
+        "title": "The Keyhole · LinkedIn video (2025-10-04)",
+        "poster": "/portfolio/media/projects/the-keyhole-linkedin-dzzPwyFQ.jpg"
+      },
+      {
+        "src": "/portfolio/media/projects/the-keyhole-linkedin-dUQD44jF.mp4",
+        "title": "The Keyhole · LinkedIn video (2025-11-18)",
+        "poster": "/portfolio/media/projects/the-keyhole-linkedin-dUQD44jF.jpg"
+      }
+    ]
+  },
+  "fasteroid": {
+    "source": "https://fasteroid.vercel.app/",
+    "images": [
+      {
+        "src": "/assets/projects/fasteroid.png",
+        "alt": "Fasteroid logo and pixel-art Earth",
+        "caption": "Fasteroid promotional cover"
+      }
+    ],
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/fasteroid-studio-preview.mp4",
+        "title": "Fasteroid · published studio preview excerpt",
+        "poster": "/portfolio/media/projects/fasteroid-studio-poster.webp"
+      }
+    ]
+  },
+  "hotshot": {
+    "source": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamejam-polymarsxscorespace-gamedev-activity-7223783393828732929-_Us1",
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/hotshot-linkedin-d8Wz4hwe.mp4",
+        "title": "Hotshot · LinkedIn video",
+        "poster": "/portfolio/media/projects/hotshot-linkedin-d8Wz4hwe.jpg"
+      }
+    ]
+  },
+  "squishy-sophie": {
+    "source": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gmtkjam2024-gamedev-squishysophie-activity-7232060317302710272-rbI4",
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/squishy-sophie-linkedin-d4UEPJgD.mp4",
+        "title": "Squishy Sophie · LinkedIn video",
+        "poster": "/portfolio/media/projects/squishy-sophie-linkedin-d4UEPJgD.jpg"
+      }
+    ]
+  },
+  "stardew-valley-clone": {
+    "source": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedevelopment-godot-learning-activity-7234254866653536256-uHHj",
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/stardew-valley-clone-linkedin-stardew-valley-clone.mp4",
+        "title": "Stardew Valley Clone · LinkedIn video",
+        "poster": "/portfolio/media/projects/stardew-valley-clone-linkedin-stardew-valley-clone.jpg"
+      }
+    ]
+  },
+  "crashed-ship": {
+    "source": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedevelopment-gamejam-indiegames-activity-7236755431237316608-4rKm",
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/crashed-ship-linkedin-dD79WKWt.mp4",
+        "title": "Crashed Ship · LinkedIn video",
+        "poster": "/portfolio/media/projects/crashed-ship-linkedin-dD79WKWt.jpg"
+      }
+    ]
+  },
+  "deep-bound": {
+    "source": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedev-gmtkgamejam-indiedev-activity-7359929145352404993-QDWz",
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/deep-bound-linkedin-dsNZ8FRS.mp4",
+        "title": "Deep Bound · LinkedIn video",
+        "poster": "/portfolio/media/projects/deep-bound-linkedin-dsNZ8FRS.jpg"
+      }
+    ]
+  },
+  "infinite-dread": {
+    "source": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedev-unity3d-indiegame-activity-7423290136282488832-Sr2s",
+    "images": [
+      {
+        "src": "/portfolio/media/writing/infinite-dread-linkedin-D4D22AQH1p5Fv-SFzRA.webp",
+        "alt": "Building “Infinite Dread” — How Our Procedural Horror Works image 1",
+        "caption": "Building “Infinite Dread” — How Our Procedural Horror Works · image from the original update",
+        "width": 677,
+        "height": 496
+      },
+      {
+        "src": "/portfolio/media/writing/infinite-dread-linkedin-D4D22AQHLZrvjli1JEw.webp",
+        "alt": "Building “Infinite Dread” — How Our Procedural Horror Works image 2",
+        "caption": "Building “Infinite Dread” — How Our Procedural Horror Works · image from the original update",
+        "width": 800,
+        "height": 512
+      }
+    ]
+  },
+  "unity-performance-optimization": {
+    "source": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_unity-gamedevelopment-indiegamedev-activity-7463508808208834561-edr2",
+    "clips": [
+      {
+        "src": "/portfolio/media/writing/unity-performance-optimization-linkedin-dpKXwR9Y.mp4",
+        "title": "Learning Unity Performance Optimization · LinkedIn video",
+        "poster": "/portfolio/media/writing/unity-performance-optimization-linkedin-dpKXwR9Y.jpg"
+      }
+    ]
+  },
+  "sky-racer": {
+    "source": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedevelopment-unity3d-androiddev-activity-7215980709327343616-UwmH",
+    "images": [
+      {
+        "src": "/portfolio/media/projects/sky-racer-linkedin-D4D22AQEoVRyKOCNhYA.webp",
+        "alt": "Sky Racer image 1",
+        "caption": "Sky Racer · image from the original update",
+        "width": 356,
+        "height": 609
+      },
+      {
+        "src": "/portfolio/media/projects/sky-racer-linkedin-D4D22AQHJt8H11Qi-Bg.webp",
+        "alt": "Sky Racer image 2",
+        "caption": "Sky Racer · image from the original update",
+        "width": 341,
+        "height": 592
+      },
+      {
+        "src": "/portfolio/media/projects/sky-racer-linkedin-D4D22AQExlXIknivcdw.webp",
+        "alt": "Sky Racer image 3",
+        "caption": "Sky Racer · image from the original update",
+        "width": 344,
+        "height": 611
+      }
+    ]
+  },
+  "fast-ball": {
+    "source": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedevelopment-unity3d-androiddev-activity-7216440560025255936-vl3h",
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/fast-ball-linkedin-dwFtGZMy.mp4",
+        "title": "Fast Ball · LinkedIn video",
+        "poster": "/portfolio/media/projects/fast-ball-linkedin-dwFtGZMy.jpg"
+      }
+    ]
+  },
+  "the-fish-master": {
+    "source": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedevelopment-unity3d-androiddev-activity-7216825573266927618-q362",
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/the-fish-master-linkedin-dB3dyGQJ.mp4",
+        "title": "TheFishMaster · LinkedIn video",
+        "poster": "/portfolio/media/projects/the-fish-master-linkedin-dB3dyGQJ.jpg"
+      }
+    ]
+  },
+  "collect-it": {
+    "source": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedevelopment-unity3d-androiddev-activity-7217208371249090560-Ykz4",
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/collect-it-linkedin-dQSmRZX9.mp4",
+        "title": "Collect It! · LinkedIn video",
+        "poster": "/portfolio/media/projects/collect-it-linkedin-dQSmRZX9.jpg"
+      }
+    ]
+  },
+  "shinobi-runner": {
+    "source": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedevelopment-unity3d-androiddev-activity-7217570525982662656-iRzt",
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/shinobi-runner-linkedin-dfGVqkuj.mp4",
+        "title": "Shinobi Runner · LinkedIn video",
+        "poster": "/portfolio/media/projects/shinobi-runner-linkedin-dfGVqkuj.jpg"
+      }
+    ]
+  },
+  "donkey-kong-clone": {
+    "source": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedevelopment-unity3d-androiddev-activity-7218294902760062976-RdsH",
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/donkey-kong-clone-linkedin-dbbXydq6.mp4",
+        "title": "Donkey Kong Clone · LinkedIn video",
+        "poster": "/portfolio/media/projects/donkey-kong-clone-linkedin-dbbXydq6.jpg"
+      }
+    ]
+  },
+  "shoot-it": {
+    "source": "https://www.linkedin.com/posts/saurabh-yadav-925a7527a_gamedevelopment-unity3d-androiddev-activity-7217925216700682240-23HG",
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/shoot-it-linkedin-dNDm5Way.mp4",
+        "title": "Shoot It! · LinkedIn video",
+        "poster": "/portfolio/media/projects/shoot-it-linkedin-dNDm5Way.jpg"
+      }
+    ]
+  },
+  "game-design-patterns": {
+    "images": [
+      {
+        "src": "/portfolio/media/writing/game-design-patterns-linkedin-D4D22AQHuIcUnY0X3-Q.webp",
+        "alt": "🔧 Taking a Close Look at Game Design with Game Programming Patterns 🎮 image 1",
+        "caption": "🔧 Taking a Close Look at Game Design with Game Programming Patterns 🎮 · image from the original update",
+        "width": 586,
+        "height": 344
+      },
+      {
+        "src": "/portfolio/media/writing/game-design-patterns-linkedin-D4D22AQHlN_lydzPjzw.webp",
+        "alt": "🔧 Taking a Close Look at Game Design with Game Programming Patterns 🎮 image 2",
+        "caption": "🔧 Taking a Close Look at Game Design with Game Programming Patterns 🎮 · image from the original update",
+        "width": 619,
+        "height": 386
+      },
+      {
+        "src": "/portfolio/media/writing/game-design-patterns-linkedin-D4D22AQFERsrcdLF6oA.webp",
+        "alt": "🔧 Taking a Close Look at Game Design with Game Programming Patterns 🎮 image 3",
+        "caption": "🔧 Taking a Close Look at Game Design with Game Programming Patterns 🎮 · image from the original update",
+        "width": 640,
+        "height": 230
+      }
+    ]
+  },
+  "looming-shadows-journey-begins": {
+    "images": [
+      {
+        "src": "/portfolio/media/writing/looming-shadows-journey-begins-linkedin-D4D22AQE_SnB2LuMypQ.webp",
+        "alt": "Looming Shadows — The Journey Begins! 🌑 image 1",
+        "caption": "Looming Shadows — The Journey Begins! 🌑 · image from the original update",
+        "width": 1280,
+        "height": 1051
+      },
+      {
+        "src": "/portfolio/media/writing/looming-shadows-journey-begins-linkedin-D4D22AQHRsbe6siybEQ.webp",
+        "alt": "Looming Shadows — The Journey Begins! 🌑 image 2",
+        "caption": "Looming Shadows — The Journey Begins! 🌑 · image from the original update",
+        "width": 1280,
+        "height": 902
+      },
+      {
+        "src": "/portfolio/media/writing/looming-shadows-journey-begins-linkedin-D4D22AQFhegz9dNLbvw.webp",
+        "alt": "Looming Shadows — The Journey Begins! 🌑 image 3",
+        "caption": "Looming Shadows — The Journey Begins! 🌑 · image from the original update",
+        "width": 1280,
+        "height": 661
+      }
+    ]
+  },
+  "castle-map-and-enemy-brainstorming": {
+    "images": [
+      {
+        "src": "/portfolio/media/writing/castle-map-and-enemy-brainstorming-linkedin-D4D22AQGvs8jkZRlH_Q.webp",
+        "alt": "Castle Map Progress & Enemy Brainstorming! 🚀 image 1",
+        "caption": "Castle Map Progress & Enemy Brainstorming! 🚀 · image from the original update",
+        "width": 1280,
+        "height": 732
+      },
+      {
+        "src": "/portfolio/media/writing/castle-map-and-enemy-brainstorming-linkedin-D4D22AQFBxH9F9h4FzQ.webp",
+        "alt": "Castle Map Progress & Enemy Brainstorming! 🚀 image 2",
+        "caption": "Castle Map Progress & Enemy Brainstorming! 🚀 · image from the original update",
+        "width": 1280,
+        "height": 518
+      },
+      {
+        "src": "/portfolio/media/writing/castle-map-and-enemy-brainstorming-linkedin-D4D22AQGjtLqoMOztwQ.webp",
+        "alt": "Castle Map Progress & Enemy Brainstorming! 🚀 image 3",
+        "caption": "Castle Map Progress & Enemy Brainstorming! 🚀 · image from the original update",
+        "width": 1280,
+        "height": 704
+      }
+    ]
+  },
+  "docorbit": {
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/docorbit-portfolio-1.mp4",
+        "title": "DocOrbit · original project video",
+        "poster": "/portfolio/media/projects/docorbit-portfolio-1.jpg"
+      }
+    ],
+    "images": [
+      {
+        "src": "/portfolio/media/projects/docorbit-portfolio-1.webp",
+        "alt": "DocOrbit project banner · project image 1",
+        "caption": "DocOrbit project banner · original project image",
+        "width": 1376,
+        "height": 768
+      }
+    ]
+  },
+  "the-last-tea-house": {
+    "images": [
+      {
+        "src": "/portfolio/media/projects/the-last-tea-house-portfolio-1.webp",
+        "alt": "The Last Tea House · project image 1",
+        "caption": "The Last Tea House · original project image",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "src": "/portfolio/media/projects/the-last-tea-house-portfolio-2.webp",
+        "alt": "The Last Tea House · project image 2",
+        "caption": "The Last Tea House · original project image",
+        "width": 628,
+        "height": 310
+      },
+      {
+        "src": "/portfolio/media/projects/the-last-tea-house-portfolio-3.webp",
+        "alt": "The Last Tea House · project image 3",
+        "caption": "The Last Tea House · original project image",
+        "width": 800,
+        "height": 483
+      }
+    ]
+  },
+  "delay-launch": {
+    "images": [
+      {
+        "src": "/portfolio/media/projects/delay-launch-cover.webp",
+        "alt": "Delay Launch · cover artwork",
+        "caption": "Delay Launch · cover artwork",
+        "width": 630,
+        "height": 500
+      },
+      {
+        "src": "/portfolio/media/projects/delay-launch-portfolio-1.webp",
+        "alt": "Delay Launch · project image 1",
+        "caption": "Delay Launch · original project image",
+        "width": 1440,
+        "height": 815
+      },
+      {
+        "src": "/portfolio/media/projects/delay-launch-portfolio-2.webp",
+        "alt": "Delay Launch · project image 2",
+        "caption": "Delay Launch · original project image",
+        "width": 1440,
+        "height": 832
+      }
+    ]
+  },
+  "terrific-traffic": {
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/terrific-traffic-portfolio-1.mp4",
+        "title": "Terrific Traffic · original project video",
+        "poster": "/portfolio/media/projects/terrific-traffic-portfolio-1.jpg"
+      }
+    ]
+  },
+  "game-in-every-language": {
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/game-in-every-language-portfolio-1.mp4",
+        "title": "Making a Game in Every Language · original project video",
+        "poster": "/portfolio/media/projects/game-in-every-language-portfolio-1.jpg"
+      }
+    ]
+  },
+  "game-every-language-day1": {
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/game-in-every-language-portfolio-1.mp4",
+        "title": "Making a Game in Every Language · original project video",
+        "poster": "/portfolio/media/projects/game-in-every-language-portfolio-1.jpg"
+      }
+    ]
+  },
+  "fasteroid-closed-test-to-launch": {
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/fasteroid-studio-preview.mp4",
+        "title": "Fasteroid · studio preview",
+        "poster": "/portfolio/media/projects/fasteroid-studio-poster.webp"
+      }
+    ]
+  },
+  "house-of-77": {
+    "images": [
+      {
+        "src": "/portfolio/media/projects/house-of-77-cover.webp",
+        "alt": "House of 77 · cover artwork",
+        "caption": "House of 77 · cover artwork",
+        "width": 630,
+        "height": 500
+      },
+      {
+        "src": "/portfolio/media/projects/house-of-77-1.webp",
+        "alt": "House of 77 · screenshot 1",
+        "caption": "House of 77 · screenshot 1",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "src": "/portfolio/media/projects/house-of-77-2.webp",
+        "alt": "House of 77 · screenshot 2",
+        "caption": "House of 77 · screenshot 2",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  "nitro-rush": {
+    "images": [
+      {
+        "src": "/portfolio/media/projects/nitro-rush-cover.webp",
+        "alt": "Nitro Rush · cover artwork",
+        "caption": "Nitro Rush · cover artwork",
+        "width": 630,
+        "height": 500
+      },
+      {
+        "src": "/portfolio/media/projects/nitro-rush-1.webp",
+        "alt": "Nitro Rush · screenshot 1",
+        "caption": "Nitro Rush · screenshot 1",
+        "width": 630,
+        "height": 500
+      },
+      {
+        "src": "/portfolio/media/projects/nitro-rush-2.webp",
+        "alt": "Nitro Rush · screenshot 2",
+        "caption": "Nitro Rush · screenshot 2",
+        "width": 900,
+        "height": 598
+      }
+    ]
+  }
+}
