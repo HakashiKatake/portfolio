@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Mail, MessageSquare } from "lucide-react";
+import { TrackMark } from "@/components/portfolio/career-visuals";
 import { ContactForm } from "@/components/portfolio/contact-form";
 import { contact, projectSources } from "@/lib/portfolio";
 
@@ -17,7 +18,7 @@ export default function ContactPage() {
       </div>
       <div className="profile-columns">
         <section>
-          <h2>Direct channels</h2>
+          <h2 className="profile-icon-heading"><Mail size={23} aria-hidden="true" />Direct channels</h2>
           <ul className="writing-list">
             <li><a href={`mailto:${contact.email}`}>{contact.email}</a></li>
             <li><a href={contact.linkedin}>LinkedIn <ArrowUpRight size={17} aria-hidden="true" /></a></li>
@@ -27,9 +28,9 @@ export default function ContactPage() {
             <li><Link href="/resume">Resumes <ArrowUpRight size={17} aria-hidden="true" /></Link></li>
           </ul>
         </section>
-        {process.env.MONGODB_URI ? <section><h2>Send a message</h2><ContactForm /></section> :
+        {process.env.MONGODB_URI ? <section><h2 className="profile-icon-heading"><MessageSquare size={23} aria-hidden="true" />Send a message</h2><ContactForm /></section> :
           <section><h2>Availability</h2><ul className="profile-details">
-            {Object.entries(projectSources).map(([track, data]) => data.hireMe ? <li key={track}><h3>{track === "games" ? "Game development" : "Software engineering"}</h3><p>{data.hireMe.availability}</p><p>{data.hireMe.mode}</p></li> : null)}
+            {Object.entries(projectSources).map(([track, data]) => data.hireMe ? <li key={track}><h3 className="profile-icon-heading"><TrackMark track={track === "games" ? "games" : "software"} />{track === "games" ? "Game development" : "Software engineering"}</h3><p>{data.hireMe.availability}</p><p>{data.hireMe.mode}</p></li> : null)}
           </ul></section>}
       </div>
     </div>

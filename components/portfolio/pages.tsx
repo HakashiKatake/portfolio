@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowLeft, ArrowRight, Download } from "lucide-react";
+import { ArrowDown, ArrowLeft, ArrowRight, ChevronDown, Download } from "lucide-react";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { ArchitectureDiagram, ExperienceList, WorkingLinks } from "./work";
@@ -142,8 +142,15 @@ function ProjectNotes({ project }: { project: PortfolioProject }) {
         </div>
       ) : null}
       <div className="project-notes-grid">
-        {notes.map(({ title, items }) => <section key={title}><h3>{title}</h3><ul>{items?.map((item) => <li key={item}>{item}</li>)}</ul></section>)}
-        {project.dossier?.map(({ title, items, text }) => <section key={title}><h3>{title}</h3>{text ? <p>{text}</p> : null}{items?.length ? <ul>{items.map((item) => <li key={item}>{item}</li>)}</ul> : null}</section>)}
+        {[...notes.map((note) => ({ ...note, text: undefined })), ...(project.dossier ?? [])].map(({ title, items, text }, index) => (
+          <details className="career-disclosure project-note" key={title} open={index === 0}>
+            <summary>{title} <ChevronDown size={17} aria-hidden="true" /></summary>
+            <div className="experience-detail">
+              {text ? <p>{text}</p> : null}
+              {items?.length ? <ul>{items.map((item) => <li key={item}>{item}</li>)}</ul> : null}
+            </div>
+          </details>
+        ))}
       </div>
     </section>
   );

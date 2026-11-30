@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { TrackMark } from "./career-visuals";
 import { ArrowUpRight } from "lucide-react";
 
 export type TimelineFocus = "Games" | "Software";
@@ -32,10 +33,10 @@ export function ResumeTimeline({ entries }: { entries: TimelineEntry[] }) {
         </div>
       </div>
       <p className="sr-only" role="status">{visible.length} timeline entries</p>
-      <ul className="timeline-entries">
+      <ul className="timeline-entries" key={filter}>
         {visible.map(({ id, focus, period, title, context, description, links, photo }) => (
           <li key={id} className={photo ? "timeline-entry timeline-entry--photo" : "timeline-entry"}>
-            <div className="timeline-date"><span>{period}</span><span>{focus}</span></div>
+            <div className="timeline-date"><TrackMark track={focus === "Games" ? "games" : "software"} /><span>{period}</span><span>{focus}</span></div>
             <div className="timeline-entry-copy">
               <h3>{title}</h3><span>{context}</span><p>{description}</p>
               <div className="timeline-links">{links.map(({ label, href }) => <Link key={href} href={href}>{label}<ArrowUpRight size={15} aria-hidden="true" /></Link>)}</div>

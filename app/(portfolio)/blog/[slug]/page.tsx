@@ -5,7 +5,7 @@ import ReactMarkdown from "react-markdown";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { DocOrbitDiagram, MazeDiagram } from "@/components/portfolio/portfolio-diagrams";
+import { DocOrbitDiagram, GameLoopDiagram, MazeDiagram } from "@/components/portfolio/portfolio-diagrams";
 import { WorkingLinks } from "@/components/portfolio/work";
 import { LeadMedia, ProjectMedia, remainingMedia } from "@/components/portfolio/media";
 import { entryCover, projectMediaFor, writing } from "@/lib/portfolio";
@@ -64,6 +64,7 @@ export default async function BlogArticle({ params }: Props) {
       </header>
       {slug === "infinite-dread" ? <MazeDiagram /> : null}
       {slug === "docorbit-walkthrough" ? <DocOrbitDiagram /> : null}
+      {slug === "game-design-patterns" ? <GameLoopDiagram /> : null}
       {source ? <div className="case-copy article-copy"><ReactMarkdown skipHtml>{source}</ReactMarkdown></div> : null}
       <ProjectMedia media={{ ...gallery, source: undefined, title: gallery.images.length && !gallery.clips.length ? "Images" : gallery.title }} />
       {links.length || related ? (

@@ -1,4 +1,4 @@
-import { ArrowRight, FileSearch, FolderGit2, ListFilter } from "lucide-react";
+import { ArrowRight, FileSearch, FolderGit2, Gamepad2, ListFilter, Monitor, RefreshCw } from "lucide-react";
 
 const maze = [
   { name: "Pick a neighbor", detail: "Choose an unvisited cell next to the current one.", path: "M16 16h32", cell: [32, 0] },
@@ -49,6 +49,32 @@ export function DocOrbitDiagram() {
           </li>
         ))}
       </ol>
+    </section>
+  );
+}
+
+
+const frameSteps = [
+  { title: "Read input", detail: "Capture the player’s controls.", icon: Gamepad2 },
+  { title: "Update", detail: "Advance gameplay and the state of each object.", icon: RefreshCw },
+  { title: "Render", detail: "Draw the new state to the screen.", icon: Monitor },
+];
+
+export function GameLoopDiagram() {
+  return (
+    <section className="portfolio-explainer" aria-labelledby="game-loop-title">
+      <h2 id="game-loop-title">One pass through the game loop</h2>
+      <ol className="documentation-steps game-loop">
+        {frameSteps.map(({ title, detail, icon: Icon }, index) => (
+          <li key={title}>
+            <Icon size={25} aria-hidden="true" />
+            <strong>{title}</strong>
+            <p>{detail}</p>
+            {index < frameSteps.length - 1 ? <ArrowRight className="documentation-arrow" size={22} aria-hidden="true" /> : null}
+          </li>
+        ))}
+      </ol>
+      <p className="diagram-note">The loop repeats as the game runs.</p>
     </section>
   );
 }

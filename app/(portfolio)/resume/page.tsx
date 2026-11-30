@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Download } from "lucide-react";
+import { TrackMark } from "@/components/portfolio/career-visuals";
 import { ResumeTabs } from "@/components/portfolio/resume-tabs";
 import { ResumeTimeline, type TimelineEntry } from "@/components/portfolio/resume-timeline";
 import { experience, projectSources, tracks } from "@/lib/portfolio";
@@ -54,9 +55,13 @@ function ClassicResume() {
   return (
     <>
       <h2 className="sr-only">Classic Resume downloads</h2>
-      <ul className="project-list resume-list">
+      <ul className="resume-downloads">
         {Object.values(tracks).map(({ name, title, resume, resumeLabel, summary }) => (
           <li key={name}>
+            <div className="pdf-preview" aria-hidden="true">
+              <svg viewBox="0 0 112 130" focusable="false"><path d="M18 2H72L96 26V112Q96 117 90 117H18Q12 117 12 111V8Q12 2 18 2ZM72 2V26H96M27 61H80M27 73H80M27 85H66M27 97H74" /></svg>
+              <TrackMark track={name === "Games" ? "games" : "software"} />
+            </div>
             <div><h3>{title}</h3><p>{summary}</p></div>
             <a className="button button-dark" href={resume} download aria-label={`Download PDF, ${resumeLabel}`}>Download PDF <Download size={17} aria-hidden="true" /></a>
           </li>

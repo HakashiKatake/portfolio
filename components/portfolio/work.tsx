@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Database, Gamepad2, Layers3, Server } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Database, Gamepad2, Layers3, Server } from "lucide-react";
+import { TrackMark } from "./career-visuals";
 import { projectCover, type EvidenceLink, type Experience, type PortfolioProject } from "@/lib/portfolio";
 
 export function WorkingLinks({ links }: { links: EvidenceLink[] }) {
@@ -68,30 +69,32 @@ export function ProjectFeature({ project, lead = false }: { project: PortfolioPr
 }
 
 export function ExperienceList({ items, detailed = false }: { items: Experience[]; detailed?: boolean }) {
-  if (detailed) return (
-    <ul className="project-list">
-      {items.map(({ id, role, company, type, period, location, description, bullets, links }) => (
-        <li key={id} id={`experience-${id}`} className="profile-entry">
-          <div><h3>{role}</h3><p>{company} · {type}</p><p>{period}</p>{location ? <p>{location}</p> : null}</div>
-          <div className="experience-detail">
-            <p>{description}</p>
-            {bullets?.length ? <ul>{bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}</ul> : null}
-            {links?.length ? <div className="timeline-links">{links.map(({ label, href }) => <Link key={href} href={href}>{label}<ArrowUpRight size={15} aria-hidden="true" /></Link>)}</div> : null}
+  return (
+    <ol className={`career-rail${detailed ? " career-rail--detailed" : ""}`}>
+      {items.map(({ id, track, role, company, type, period, location, description, bullets, links }) => (
+        <li key={id} className="career-role" id={detailed ? `experience-${id}` : undefined}>
+          <TrackMark track={track} />
+          <div className="career-role-content">
+            <div className="career-role-heading">
+              <div><h3>{role}</h3><p>{company} · {type}</p></div>
+              <span className="career-period">{period}</span>
+            </div>
+            <p className="career-contribution">{description}</p>
+            {detailed ? (
+              location || bullets?.length || links?.length ? (
+                <details className="career-disclosure">
+                  <summary>Role details <ChevronDown size={17} aria-hidden="true" /></summary>
+                  <div className="experience-detail">
+                    {location ? <p>{location}</p> : null}
+                    {bullets?.length ? <ul>{bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}</ul> : null}
+                    {links?.length ? <div className="timeline-links">{links.map(({ label, href }) => <Link key={href} href={href}>{label}<ArrowUpRight size={15} aria-hidden="true" /></Link>)}</div> : null}
+                  </div>
+                </details>
+              ) : null
+            ) : <Link className="inline-link career-role-link" href={`/about#experience-${id}`}>View role <ArrowUpRight size={15} aria-hidden="true" /></Link>}
           </div>
         </li>
       ))}
-    </ul>
-  );
-
-  return (
-    <ul className="experience-list">
-      {items.map(({ id, role, company, period, description }) => (
-        <li key={id}>
-          <div><h3>{role}</h3><p>{company}</p></div>
-          <p>{description}</p>
-          <span>{period}</span>
-        </li>
-      ))}
-    </ul>
+    </ol>
   );
 }
