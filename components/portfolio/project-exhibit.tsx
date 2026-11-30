@@ -5,7 +5,6 @@ import { projectCover, projectMediaFor, type PortfolioProject } from "@/lib/port
 import { ArchitectureDiagram } from "./work";
 
 const projectDiagrams: Record<string, [string, string, string]> = {
-  "chicken-panic": ["Catch", "Build a flock", "Deliver"],
   "titan-crad": ["Prototype", "Play", "Iterate"],
   "snapchat-fire-lens": ["Open mouth", "Detect pose", "Trigger effect"],
   guardrail: ["App source", "Scan findings", "Review"],

@@ -1,4 +1,123 @@
 {
+  "color-sort": {
+    "source": "https://play.google.com/store/apps/details?id=com.stopwatchgames.colorsort",
+    "icon": {
+      "src": "/portfolio/media/projects/color-sort/app-icon.webp",
+      "alt": "Color Sort: Hue Puzzle app icon",
+      "caption": "App icon from Google Play",
+      "width": 512,
+      "height": 512
+    },
+    "images": [
+      {
+        "src": "/portfolio/media/projects/color-sort/play-store-1.webp",
+        "alt": "Color Sort: Hue Puzzle main menu with a daily puzzle",
+        "caption": "The main menu and daily puzzle",
+        "width": 900,
+        "height": 1600
+      },
+      {
+        "src": "/portfolio/media/projects/color-sort/play-store-2.webp",
+        "alt": "Color Sort: Hue Puzzle cross-shaped gradient board with fixed anchor tiles",
+        "caption": "Swap tiles around fixed anchors",
+        "width": 900,
+        "height": 1600
+      },
+      {
+        "src": "/portfolio/media/projects/color-sort/play-store-3.webp",
+        "alt": "Color Sort: Hue Puzzle mosaic board with an irregular silhouette",
+        "caption": "An irregular mosaic board",
+        "width": 900,
+        "height": 1600
+      },
+      {
+        "src": "/portfolio/media/projects/color-sort/play-store-4.webp",
+        "alt": "Color Sort: Hue Puzzle gradient puzzle on a dark background",
+        "caption": "The high-contrast dark theme",
+        "width": 900,
+        "height": 1600
+      },
+      {
+        "src": "/portfolio/media/projects/color-sort/play-store-5.webp",
+        "alt": "Color Sort: Hue Puzzle gradient board marked with circles, squares, diamonds and triangles",
+        "caption": "Colorblind symbol overlays",
+        "width": 900,
+        "height": 1600
+      },
+      {
+        "src": "/portfolio/media/projects/color-sort/play-store-6.webp",
+        "alt": "Color Sort: Hue Puzzle completed puzzle with a rating and palette reward",
+        "caption": "Puzzle completion and palette rewards",
+        "width": 900,
+        "height": 1600
+      },
+      {
+        "src": "/portfolio/media/projects/color-sort/play-store-7.webp",
+        "alt": "Color Sort: Hue Puzzle daily streak challenge menu",
+        "caption": "Daily challenge and streak",
+        "width": 900,
+        "height": 1600
+      },
+      {
+        "src": "/portfolio/media/projects/color-sort/play-store-8.webp",
+        "alt": "Color Sort: Hue Puzzle completed pixel-art wave in the masterpiece gallery",
+        "caption": "A completed mosaic in the art gallery",
+        "width": 900,
+        "height": 1600
+      }
+    ],
+    "clips": [
+      {
+        "youtubeId": "GQ9w8uVTq1I",
+        "title": "Color Sort: Hue Puzzle · Official trailer",
+        "poster": "/portfolio/media/projects/color-sort/official-trailer.webp"
+      },
+      {
+        "src": "/portfolio/media/projects/color-sort/store-preview.mp4",
+        "title": "Color Sort: Hue Puzzle · Google Play teaser",
+        "poster": "/portfolio/media/projects/color-sort/official-trailer.webp"
+      }
+    ]
+  },
+  "chicken-panic": {
+    "source": "https://www.linkedin.com/feed/update/urn:li:activity:7444353924515504128/",
+    "images": [
+      {
+        "src": "/portfolio/media/projects/chicken-panic/prototype-3.webp",
+        "alt": "Overhead view of the farm with the touch joystick and countdown on screen",
+        "caption": "Touch joystick and countdown in the early build · Studio devlog",
+        "width": 1100,
+        "height": 494
+      },
+      {
+        "src": "/portfolio/media/projects/chicken-panic/prototype-7.webp",
+        "alt": "The player moving past farm buildings during the timed run",
+        "caption": "Navigating the farm during the timed run · Studio devlog",
+        "width": 1100,
+        "height": 494
+      },
+      {
+        "src": "/portfolio/media/projects/chicken-panic/prototype-11.webp",
+        "alt": "Overhead view of the prototype farm clearing",
+        "caption": "Prototype farm layout · Studio devlog",
+        "width": 1100,
+        "height": 494
+      }
+    ],
+    "clips": [
+      {
+        "src": "/portfolio/media/projects/chicken-panic/prototype.mp4",
+        "title": "Chicken Panic · Early gameplay from the studio devlog",
+        "poster": "/portfolio/media/projects/chicken-panic/prototype-cover.webp"
+      },
+      {
+        "youtubeId": "i5gTB-8HFYQ",
+        "title": "Chicken Panic · Studio gameplay Short",
+        "poster": "/portfolio/media/projects/chicken-panic/studio-short.webp",
+        "vertical": true
+      }
+    ]
+  },
   "bubble-chef": {
     "images": [
       {

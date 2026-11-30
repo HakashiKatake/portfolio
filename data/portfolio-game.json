@@ -1145,22 +1145,107 @@
       "id": "chicken-panic",
       "collection": "professional",
       "name": "Chicken Panic",
-      "description": "A Unity mobile prototype about catching runaway chickens, building a flock, and delivering it before the timer runs out.",
-      "engine": "Unity · C#",
+      "description": "A Stopwatch Games Android arcade game about catching runaway chickens, building a flock, and delivering it as biome-specific disasters reshape the run.",
+      "engine": "Unity 6 · C# · URP · HLSL",
       "category": "mobile",
       "demo": "",
       "github": "",
       "year": 2026,
+      "platform": [
+        "Android"
+      ],
       "engagement": "team",
-      "status": "MVP · Playtesting",
-      "linkedin": "https://in.linkedin.com/company/stopwatchgames",
+      "status": "Android release",
+      "role": "Gameplay, graphics & mobile systems",
+      "cover": "/portfolio/media/projects/chicken-panic/prototype-cover.webp",
+      "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7444353924515504128/",
+      "links": {
+        "store": "https://play.google.com/store/apps/details?id=com.StopwatchGamesStudio.ChickenPanic"
+      },
+      "tools": [
+        "Unity 6",
+        "C#",
+        "URP",
+        "HLSL",
+        "Google Play Games Services",
+        "Unity IAP",
+        "LevelPlay",
+        "Python"
+      ],
       "learning": {
+        "concepts": [
+          "Seven biomes change how the game plays. Spring Farm is the baseline. Winter Wonderland changes traction, Wild West Desert reduces top speed, and Volcanic Wasteland increases bounce and the rate at which chaos builds.",
+          "Alien Oasis expands pickup range, Candy Land increases movement and acceleration, and Autumn Forest increases the penalty from carrying weight. Lighting, fog, sky, weather, props and a distant island signal the transitions.",
+          "RunDirector and ILevelObjective compose twelve modes: Sprint, Trick Shot, Flock Train, Color Order, Golden Chase, Hot Potato, Long Shot, Cow Bowling, Combo Blitz, Baiting, Volcano Toss and Storm Rescue.",
+          "ChaosSystem and ChaosEventBootstrapper route thirteen disasters by biome, including tornadoes, earthquakes, meteor strikes, lava geysers, UFO tractor beams and gravity anomalies. Trick shots, timed combos and large flocks affect scoring."
+        ],
         "mechanics": [
-          "Mobile joystick and camera feel.",
-          "Pickup, flock behavior, timed delivery and scoring."
+          "Separate chicken, cow, pig and cat state machines handle wandering, resting and reactions to disasters. Cow Bowling connects hits with impact effects, camera shake and haptics.",
+          "Custom URP shaders implement mobile cel shading, squash and stretch, procedural tornadoes, construction holograms, tractor beams, meteor warning decals, cloud wipes and an animated chaos meter. GPU instancing and MaterialPropertyBlock keep shared rendering state reusable.",
+          "The portrait UI handles display cutouts, modal focus, card drafts, cosmetic previews and responsive feedback. Finger-ID tracking prevents joystick touches from rotating the camera."
+        ],
+        "challenges": [
+          "Five device-quality presets tune render scale, shadows and antialiasing. A 120 Hz option is available on compatible hardware.",
+          "Pooling, non-allocating physics queries, distance-based AI ticks, reduced NavMesh polling and StringBuilder HUD formatting target recurring work and allocations."
         ],
         "results": [
-          "The studio announced a completed MVP and called for outside playtesters."
+          "Four persistent upgrades, cosmetics and UTC-seeded Daily Challenges. Daily runs have a separate scene so they do not advance campaign progress.",
+          "Unity IAP v5 and LevelPlay handle purchases, mediation, rewarded revives and No Ads restoration.",
+          "Atomic local saves with backups and integrity checks, cloud conflict handling through Google Play Games Services v2, 15 achievements, two leaderboards and localization in nine languages.",
+          "Editor and Python tools generate store screenshots, launch captures and achievement materials. A playtesting bridge supports automated runs."
+        ]
+      }
+    },
+    {
+      "id": "color-sort",
+      "collection": "professional",
+      "name": "Color Sort: Hue Puzzle",
+      "description": "A Stopwatch Games Android puzzle game about restoring gradients around anchor tiles. I rebuilt a single-level prototype into a modular game with handcrafted and procedural boards.",
+      "engine": "Unity 6 · C# · HLSL · DOTween",
+      "category": "mobile",
+      "demo": "",
+      "github": "",
+      "year": 2026,
+      "platform": [
+        "Android"
+      ],
+      "engagement": "team",
+      "status": "Released on Android",
+      "role": "Puzzle design & Unity engineering",
+      "cover": "/portfolio/media/projects/color-sort/official-trailer.webp",
+      "links": {
+        "store": "https://play.google.com/store/apps/details?id=com.stopwatchgames.colorsort"
+      },
+      "tools": [
+        "Unity 6",
+        "C#",
+        "HLSL",
+        "DOTween",
+        "ScriptableObjects",
+        "Google Play Games Services",
+        "Unity IAP",
+        "LevelPlay",
+        "Python"
+      ],
+      "learning": {
+        "concepts": [
+          "Split a monolithic 8×8 prototype into ScriptableObject content and distinct board, input, move-history, hint and UI systems.",
+          "Six gradient modes support bilinear corner blends, directional and hue/lightness blends, custom pixel arrays, void cells, and isometric or hexagonal layouts.",
+          "The procedural generator uses a derangement shuffle with a minimum of two unlocked tiles to avoid starting with a solved board. Daily geometric puzzles are generated separately."
+        ],
+        "mechanics": [
+          "Drag-and-drop and tap-to-swap share a grid snapping path, raycast fallback and safe-area adaptation. Input state resets when the app loses focus.",
+          "Colorblind overlays add circle, square, triangle and diamond markers. Rec. 709 luminance determines anchor contrast. Dark mode, Zen mode, color inversion and UV effects give players additional display options.",
+          "Five custom HLSL shaders support mosaic and hue-wave transitions, tile shimmer, gold foil and the animated menu background. DOTween handles tile feedback. Players can export and share unlocked art as Android wallpapers."
+        ],
+        "challenges": [
+          "Cloud saves use revision counters, a persistent retry queue and JSON backups. Conflicts keep maximum progress and merge achievement sets to avoid overwriting offline progress.",
+          "Fixed restart soft-locks, input state and hint issues, raycast-blocking overlays, and tween cleanup. A short grace period allows late reward callbacks to arrive after an ad closes."
+        ],
+        "results": [
+          "60 handcrafted levels, 300+ levels total, and 30+ chapters documented in the project notes.",
+          "Unity IAP v5, LevelPlay, Google Play Games Services v2, notification permissions and channels, and native Android haptics.",
+          "18 unit tests, seven Play Mode end-to-end scenarios, 12 Unity Editor tools and 12 Python scripts for content creation, store captures and build checks."
         ]
       }
     },
@@ -1264,6 +1349,8 @@
   "blogs": [
     {
       "slug": "chicken-panic-playtesting",
+      "mediaSlug": "chicken-panic",
+      "cover": "/portfolio/media/projects/chicken-panic/prototype-cover.webp",
       "title": "Chicken Panic: From Prototype to Playtesting",
       "description": "How our mobile prototype connects joystick and camera controls with catching and delivering a flock.",
       "tags": ["devlog", "playtesting", "Unity"],

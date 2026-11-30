@@ -184,7 +184,10 @@ export function CasePage({ track, slug }: { track: Track; slug: string }) {
       <LeadMedia clip={media.clips[0]} cover={cover} photos={media.images} />
       <header className="case-header">
         <div className="page-intro case-intro">
-          <h1>{project.name}</h1>
+          <h1 className={media.icon ? "case-title-with-icon" : undefined}>
+            {media.icon ? <Image src={media.icon.src} alt="" width={72} height={72} /> : null}
+            {project.name}
+          </h1>
           <p>{details?.summary ?? project.description}</p>
           <WorkingLinks links={linksFor(project)} />
           {media.clips.length || hasGallery || hasNotes ? <div className="case-jumps">

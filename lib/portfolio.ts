@@ -9,8 +9,8 @@ import { getSortedBlogs, getSortedProjects, isPublicAssetAvailable, resolveBlogS
 export type Track = "games" | "software";
 export type EvidenceLink = { label: string; href: string };
 export type Media = { src: string; alt: string; caption: string; width?: number; height?: number };
-type Video = { src: string; title: string; poster?: string };
-type ProjectMedia = { images?: Media[]; clips?: Video[]; source?: string };
+type Video = { title: string; poster?: string } & ({ src: string } | { youtubeId: string; vertical?: boolean });
+type ProjectMedia = { icon?: Media; images?: Media[]; clips?: Video[]; source?: string };
 type DossierSection = { title: string; items?: string[]; text?: string };
 type CaseDetails = {
   summary: string;
@@ -98,7 +98,7 @@ export const tracks = {
     summary: "Unity and C# gameplay systems, from early game jam builds to an Android release.",
     resume: gameData.meta!.resumeUrl,
     resumeLabel: "Unity gameplay resume",
-    featured: ["fasteroid", "the-keyhole", "joe-the-scammer"],
+    featured: ["fasteroid", "color-sort", "chicken-panic", "the-keyhole", "joe-the-scammer"],
     experience: experience.filter((item) => item.track === "games"),
   },
   software: {
@@ -125,6 +125,31 @@ const cases: Record<string, CaseDetails> = {
       { title: "The control loop", text: "I led implementation of the tap-and-steer controls. Speed increases the challenge during a run, while obstacles make each steering decision matter." },
       { title: "Progression and release", text: "I led systems integration for launch, including Google Play Games Services leaderboards and achievements. Players can unlock cosmetics as they progress." },
       { title: "On Google Play", text: "The public listing shows 1K+ downloads. It also includes screenshots and the playable Android release." },
+    ],
+  },
+  "color-sort": {
+    summary: "I rebuilt a single 8×8 prototype into a Unity puzzle game where players swap tiles to restore color gradients around fixed anchors.",
+    status: "Released on Android",
+    role: "Puzzle design & Unity engineering",
+    links: [{ label: "View on Google Play", href: "https://play.google.com/store/apps/details?id=com.stopwatchgames.colorsort" }],
+    sections: [
+      { title: "Building more than one board", text: "I separated board state, input, undo and hints from the level data. ScriptableObjects hold authored puzzles, while procedural layouts add variation without a stored image for every board." },
+      { title: "Designing for different ways to see and play", text: "I supported both drag-and-drop and tap-to-swap. Optional shapes mark tile groups, and anchor contrast adapts to the tile’s luminance." },
+      { title: "Keeping offline progress", text: "Local backups and revision-aware cloud merging preserve the highest unlocked progress and combine achievements when devices reconnect." },
+    ],
+  },
+  "chicken-panic": {
+    summary: "I built systems for a Stopwatch Games Android arcade game about catching chickens and delivering a flock while the farm grows more chaotic.",
+    status: "Android release",
+    role: "Gameplay, graphics & mobile systems",
+    links: [
+      { label: "Watch studio gameplay", href: "https://www.youtube.com/watch?v=i5gTB-8HFYQ" },
+      { label: "Google Play listing", href: "https://play.google.com/store/apps/details?id=com.StopwatchGamesStudio.ChickenPanic" },
+    ],
+    sections: [
+      { title: "Changing the rules during a run", text: "I separated the objective, environmental modifiers and disasters so each can change the pressure on the player. For example, ice makes turns harder to stop, while an alien biome increases pickup range." },
+      { title: "Giving the animals their own behavior", text: "I wrote individual state machines for four species and connected them to hazards and feedback. A thrown chicken can hit a cow during Cow Bowling, with scoring, effects and haptics reporting the result." },
+      { title: "Budgeting work for mobile", text: "I added hardware-quality presets, allocation-conscious physics and time-sliced AI updates. On supported devices players can choose a 120 Hz setting." },
     ],
   },
   "the-keyhole": {
@@ -256,8 +281,9 @@ export function entryCover(entry: { slug: string; mediaSlug?: string; cover?: st
 export function projectMediaFor(entry: { slug: string; mediaSlug?: string }) {
   const media = mediaByProject[entry.mediaSlug ?? entry.slug];
   const images = (media?.images ?? []).filter(({ src }) => isPublicAssetAvailable(src));
-  const clips = (media?.clips ?? []).filter(({ src }) => isPublicAssetAvailable(src));
+  const clips = (media?.clips ?? []).filter((clip) => "src" in clip ? isPublicAssetAvailable(clip.src) : /^[A-Za-z0-9_-]{11}$/.test(clip.youtubeId));
   return {
+    icon: isPublicAssetAvailable(media?.icon?.src) ? media?.icon : undefined,
     images,
     clips,
     title: clips.length ? (images.length ? "Screenshots & video" : "Video") : "Screenshots",
