@@ -98,7 +98,7 @@ export const tracks = {
     summary: "Unity and C# gameplay systems, from early game jam builds to an Android release.",
     resume: gameData.meta!.resumeUrl,
     resumeLabel: "Unity gameplay resume",
-    featured: ["fasteroid", "color-sort", "chicken-panic", "the-keyhole", "joe-the-scammer"],
+    featured: ["fasteroid", "color-sort", "chicken-panic", "the-keyhole", "terrific-traffic", "knight-spade", "joe-the-scammer"],
     experience: experience.filter((item) => item.track === "games"),
   },
   software: {

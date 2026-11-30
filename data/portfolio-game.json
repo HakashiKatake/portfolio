@@ -1072,6 +1072,8 @@
     },
     {
       "id": "terrific-traffic",
+      "collection": "professional",
+      "status": "Prototype",
       "name": "Terrific Traffic",
       "description": "Upcoming hypercasual arcade project where you play as a chaos manager at a 4-way intersection and strategically delete traffic while preserving reputation.",
       "engine": "Unity",
