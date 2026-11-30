@@ -39,10 +39,7 @@ export type Activity = (typeof activities)[number];
 const mediaByProject: Record<string, ProjectMedia> = projectMediaData;
 const dossiersByProject: Record<string, DossierSection[]> = dossierData;
 const supplementalLinks: Record<string, EvidenceLink[]> = {
-  docorbit: [
-    { label: "View DocOrbit source", href: "https://github.com/HakashiKatake/docorbit" },
-    { label: "Integration tests", href: "https://github.com/HakashiKatake/docorbit/tree/main/tests" },
-  ],
+  docorbit: [{ label: "Integration tests", href: "https://github.com/HakashiKatake/docorbit/tree/main/tests" }],
   "chicken-panic": [{ label: "Studio devlogs", href: "https://www.youtube.com/@stopwatchgamesstudio" }],
   "the-keyhole": [
     { label: "September development update", href: "https://lnkd.in/p/dxqJ6tpf" },

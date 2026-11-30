@@ -37,7 +37,7 @@ export default async function EventPage({ params }: Props) {
   const story = event.story?.split(/\n\s*\n/).filter(Boolean);
 
   return (
-    <article className="container page-content detail-page">
+    <article className="container page-content">
       <Link href="/events" className="breadcrumb"><ArrowLeft size={17} aria-hidden="true" /> Events &amp; hackathons</Link>
       <LeadMedia clip={media.clips[0]} cover={photos[0]} photos={photos} />
       <header className="page-intro case-intro event-intro">

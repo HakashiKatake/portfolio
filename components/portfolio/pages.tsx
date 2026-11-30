@@ -3,10 +3,9 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight, Download } from "lucide-react";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { ExperienceList, ProjectFeature, ProjectRow, WorkingLinks } from "./work";
+import { ArchitectureDiagram, ExperienceList, ProjectFeature, ProjectRow, WorkingLinks } from "./work";
 import { EventPreview, GameJamList } from "./activity";
 import { LeadMedia, ProjectMedia, remainingMedia } from "./media";
-import { DocOrbitExample, FasteroidSteering, RealtimeFlow } from "./project-evidence";
 import { ProjectArchive } from "./project-archive";
 import { activities, activityProjects, activityTitle, featuredFor, linksFor, projectCover, projectMediaFor, projectsFor, tracks, type PortfolioProject, type Track } from "@/lib/portfolio";
 
@@ -23,13 +22,10 @@ export function TrackPage({ track }: { track: Track }) {
 
   return (
     <div className={`container page-content track-${track}`}>
-      <section className="page-intro track-intro">
+      <section className="page-intro">
         <h1>{info.title}</h1>
         <p>{info.summary}</p>
-        <div className="track-actions">
-          <Link className="button button-dark" href="#archive">{track === "games" ? "All games" : "All software projects"} <ArrowRight size={17} aria-hidden="true" /></Link>
-          <a className="inline-link" href={info.resume}>{info.resumeLabel} <Download size={17} aria-hidden="true" /></a>
-        </div>
+        <a className="button button-dark" href={info.resume}>{info.resumeLabel} <Download size={17} aria-hidden="true" /></a>
       </section>
       <section className="page-section" aria-labelledby="featured-title">
         <div className="section-heading"><h2 id="featured-title">{track === "games" ? "Featured games" : "Featured projects"}</h2></div>
@@ -41,10 +37,14 @@ export function TrackPage({ track }: { track: Track }) {
           <div className="feature-grid">
             <ProjectFeature project={featured[0]} />
             <ul className="project-list track-secondary">
-              {featured.slice(1).map((project) => <li key={project.slug}><ProjectFeature project={project} /></li>)}
+              {featured.slice(1).map((project) => <ProjectRow key={project.slug} project={project} />)}
             </ul>
           </div>
         )}
+      </section>
+      <section className="page-section" aria-labelledby="track-experience">
+        <div className="section-heading"><h2 id="track-experience">Experience</h2></div>
+        <ExperienceList items={info.experience} detailed />
       </section>
       <section className="page-section" id="archive" aria-labelledby="archive-title">
         <div className="section-heading"><h2 id="archive-title">Project archive</h2></div>
@@ -54,10 +54,6 @@ export function TrackPage({ track }: { track: Track }) {
           category: categoryLabels[project.category] ?? project.category,
           row: <ProjectRow project={project} />,
         }))} />
-      </section>
-      <section className="page-section" aria-labelledby="track-experience">
-        <div className="section-heading"><h2 id="track-experience">Experience</h2></div>
-        <ExperienceList items={info.experience} detailed />
       </section>
       <EventPreview track={track} title={track === "games" ? "Launches & workshops" : "Hackathons & showcases"} />
       {track === "games" ? <GameJamList /> : null}
@@ -164,7 +160,7 @@ export function CasePage({ track, slug }: { track: Track; slug: string }) {
   const details = project.details;
   const article = relatedWriting[slug];
   const isNebula = slug === "nebula-realtime";
-  const displayRole = details?.role ?? project.role;
+  const displayRole = project.role ?? details?.role;
   const relatedEvents = activities.filter((activity) => activityProjects[activity.slug]?.includes(project.href));
   const media = projectMediaFor(project);
   const cover = projectCover(project);
@@ -173,15 +169,14 @@ export function CasePage({ track, slug }: { track: Track; slug: string }) {
   const hasNotes = details || project.whatILearned || project.responsibilities?.length || project.learning || project.dossier?.length;
 
   return (
-    <article className="container page-content detail-page">
+    <div className="container page-content">
       <Link className="breadcrumb" href={`/${track}`}><ArrowLeft size={16} aria-hidden="true" /> {tracks[track].name}</Link>
-      <LeadMedia clip={media.clips[0]} cover={cover} photos={media.images} poster={slug === "docorbit" ? "/portfolio/media/projects/docorbit-recording-still.webp" : undefined} />
+      <LeadMedia clip={media.clips[0]} cover={cover} photos={media.images} />
       <header className="case-header">
         <div className="page-intro case-intro">
           <h1>{project.name}</h1>
-          {displayRole ? <span className="case-role">{displayRole}</span> : null}
           <p>{details?.summary ?? project.description}</p>
-          <WorkingLinks links={linksFor(project)} compact />
+          <WorkingLinks links={linksFor(project)} />
           {media.clips.length || hasGallery || hasNotes ? <div className="case-jumps">
             {media.clips.length ? <Link href="#project-lead-media" className="inline-link">Watch video <ArrowRight size={16} aria-hidden="true" /></Link> : null}
             {hasGallery ? <Link href="#project-media" className="inline-link">{gallery.title} <ArrowRight size={16} aria-hidden="true" /></Link> : null}
@@ -190,6 +185,7 @@ export function CasePage({ track, slug }: { track: Track; slug: string }) {
         </div>
         <div className="case-facts">
           <dl className="case-meta">
+            {displayRole ? <div><dt>Role</dt><dd>{displayRole}</dd></div> : null}
             {details?.status || project.status ? <div><dt>Status</dt><dd>{details?.status ?? project.status}</dd></div> : null}
             <div><dt>Technology</dt><dd>{project.engine}</dd></div>
             {project.platform?.length ? <div><dt>Platform</dt><dd>{project.platform.join(" · ")}</dd></div> : null}
@@ -202,17 +198,15 @@ export function CasePage({ track, slug }: { track: Track; slug: string }) {
         </div>
       </header>
       {isNebula ? (
-        <section className="case-evidence" aria-labelledby="nebula-match"><h2 id="nebula-match">From player input to match state</h2><RealtimeFlow /></section>
-      ) : slug === "docorbit" ? (
-        <DocOrbitExample />
-      ) : slug === "fasteroid" ? (
-        <><FasteroidSteering /><figure className="case-media">
+        <figure className="case-media"><ArchitectureDiagram /><figcaption>Simplified match flow. Redis coordinates matchmaking and messaging. Background workers persist match history.</figcaption></figure>
+      ) : cover && slug === "fasteroid" ? (
+        <figure className="case-media">
           <div className="case-gameplay">
             <div className="case-image"><Image src="/portfolio/media/fasteroid-gameplay.webp" alt="Fasteroid gameplay on Android" fill sizes="(max-width: 720px) 45vw, 30vw" /></div>
             <div className="case-image"><Image src="/portfolio/media/fasteroid-menu.webp" alt="The Fasteroid title screen with a pixel-art Earth and a high score" fill sizes="(max-width: 720px) 45vw, 30vw" /></div>
           </div>
           <figcaption>Fasteroid gameplay and main menu on Android.</figcaption>
-        </figure></>
+        </figure>
       ) : slug === "socioconnect" ? (
         <SocioConnectFlow />
       ) : slug === "go-json-db" ? (
@@ -234,6 +228,6 @@ export function CasePage({ track, slug }: { track: Track; slug: string }) {
         <ul className="writing-list">{relatedEvents.map((event) => <li key={event.slug}><Link href={`/events/${event.slug}`}>{activityTitle(event)} <ArrowRight size={17} aria-hidden="true" /></Link></li>)}</ul>
       </section> : null}
       <div className="case-next"><Link className="inline-link" href={`/${track}#archive`}>More {track === "games" ? "games" : "software projects"} <ArrowRight size={17} aria-hidden="true" /></Link></div>
-    </article>
+    </div>
   );
 }
