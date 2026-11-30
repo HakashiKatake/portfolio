@@ -68,6 +68,7 @@ export interface Project {
 }
 
 export interface Blog {
+  mediaSlug?: string;
   slug?: string;
   title: string;
   description: string;

@@ -29,7 +29,7 @@ export const experience = experienceData as Experience[];
 const gameData = getGameData();
 const webData = getWebData();
 export const contact = gameData.contact;
-export const writing = getSortedBlogs(gameData).map((article) => ({ ...article, slug: resolveBlogSlug(article) }));
+export const writing = getSortedBlogs({ ...gameData, blogs: [...gameData.blogs, ...webData.blogs] }).map((article) => ({ ...article, slug: resolveBlogSlug(article) }));
 export const projectSources = { games: gameData, software: webData };
 export const gameJams = gameData.gameJams;
 export const activities = Object.entries(projectSources).flatMap(([track, data]) =>
@@ -94,7 +94,7 @@ const playStore = "https://play.google.com/store/apps/details?id=com.stopwatchga
 export const tracks = {
   games: {
     name: "Games",
-    title: "Gameplay programming",
+    title: "Game Developer",
     summary: "Unity and C# gameplay systems, from early game jam builds to an Android release.",
     resume: gameData.meta!.resumeUrl,
     resumeLabel: "Unity gameplay resume",
@@ -103,7 +103,7 @@ export const tracks = {
   },
   software: {
     name: "Software",
-    title: "Software engineering",
+    title: "Software Engineer",
     summary: "Backend systems and full-stack tools for multiplayer games, publishing workflows, and data storage.",
     resume: webData.meta!.resumeUrl,
     resumeLabel: "Software engineering resume",
@@ -241,7 +241,7 @@ export function projectCover(project: PortfolioProject): Media | undefined {
   return entryCover(project);
 }
 
-export function entryCover(entry: { slug: string; cover?: string; title?: string; name?: string }): Media | undefined {
+export function entryCover(entry: { slug: string; mediaSlug?: string; cover?: string; title?: string; name?: string }): Media | undefined {
   const title = entry.title ?? entry.name ?? entry.slug;
   const media = projectMediaFor(entry);
   if (entry.cover && isPublicAssetAvailable(entry.cover)) {
@@ -253,8 +253,8 @@ export function entryCover(entry: { slug: string; cover?: string; title?: string
     : undefined);
 }
 
-export function projectMediaFor(entry: { slug: string }) {
-  const media = mediaByProject[entry.slug];
+export function projectMediaFor(entry: { slug: string; mediaSlug?: string }) {
+  const media = mediaByProject[entry.mediaSlug ?? entry.slug];
   const images = (media?.images ?? []).filter(({ src }) => isPublicAssetAvailable(src));
   const clips = (media?.clips ?? []).filter(({ src }) => isPublicAssetAvailable(src));
   return {

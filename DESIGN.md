@@ -79,7 +79,7 @@ components:
 
 ## Overview
 
-The homepage pairs an oversized name with a real Fasteroid showcase photograph on a dark green field. A light surface below the opening gives selected work, event photography and writing a clearer reading hierarchy. A wide Fasteroid cover is paired with a narrower technical figure for NebulaRealtime. The typography-first composition gave the name and the two responsibilities more space than an alternative with the work above the introduction. Game work is visual. Software evidence uses diagrams, repository links and measured results where available. Both disciplines share one shell and a short path to the matching resume.
+The first screen uses the same dark green field, sage reading surface, and display typography as the earlier portfolio. Two project images sit along thin SVG routes. Fasteroid uses the existing Android gameplay screenshot. DocOrbit uses the original project artwork. A wide curve leads into selected work, with the Google Play × Unity showcase photograph beside the events section. Both disciplines share a navigation shell and a short path to the matching resume.
 
 ## Colors
 
@@ -91,7 +91,7 @@ Use the self-hosted Anybody display face for the name and major headings. Set bo
 
 ## Layout
 
-A shared container caps at 88 rem. Desktop pairs the name and role statement with the exhibit photograph and uses unequal columns for the selected work. Mobile stacks the identity, role statement, photograph and project features in reading order. Case prose stays within 67 characters of measure. Flat index and experience rows use horizontal rules.
+A shared container caps at 88 rem. Desktop pairs the name and titles with offset project art. Mobile keeps the identity and roles first, then shows two linked project images in the same order. Case prose stays within 67 characters of measure. Flat index and experience rows use horizontal rules.
 
 ## Elevation & Depth
 
@@ -99,15 +99,16 @@ Surface color, size, alignment and fine rules provide separation. Let the projec
 
 ## Shapes
 
-Use square edges for the header mark, work media, diagram, actions and footer detail. Give focused links a clearly visible outline and offset.
+Use asymmetrical curves for featured artwork, article covers, and the boundary between the hero and selected work. Keep utility controls and archives simple. Give focused links a clearly visible outline and offset.
 
 ## Components
 
-- The wordmark and five text links provide the primary navigation on desktop and mobile.
+- The wordmark and six text links provide the primary navigation on desktop and mobile.
 - A project feature pairs artwork or a diagram with an explicit title, concise summary and a visible link destination. The architecture diagram describes a real project and labels its main path.
 - Track pages link directly to the relevant PDF. Case pages place any source, store or play actions beside the title and role metadata.
 - Lists give the archive and experience conventional reading order. Benchmark data uses a native table with workload and conditions.
 - Event previews use real photography with links to full event write-ups. Case and event galleries preserve image proportions and open a keyboard- and touch-operable viewer with captions. Original image links serve as the direct destination when JavaScript is unavailable. Project clips begin on request with native controls. Project, article, and event detail pages place playable video above the title when available. Image-led pages reuse the listing cover and open it in the same photo viewer.
+- The Blog brings together game devlogs, engineering notes, and learning posts. A procedural maze diagram and the DocOrbit workflow show processes with SVG and short factual labels. Existing writing URLs redirect to the matching blog pages.
 - The Resume page opens with the role-specific PDFs. The Interactive tab exposes a filterable timeline of roles, project evidence and event photos.
 - The footer provides a direct email address and public profiles.
 

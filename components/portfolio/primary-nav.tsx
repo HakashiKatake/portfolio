@@ -8,6 +8,7 @@ const pages = [
   { href: "/games", label: "Games" },
   { href: "/software", label: "Software" },
   { href: "/events", label: "Events" },
+  { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
   { href: "/resume", label: "Resume" },
 ];

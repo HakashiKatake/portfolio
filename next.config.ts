@@ -8,13 +8,15 @@ const nextConfig: NextConfig = {
   devIndicators: false,
   async redirects() {
     const redirects = [
+      ["/writing", "/blog"],
+      ["/writing/:slug", "/blog/:slug"],
       ["/software/nebularealtime", "/software/nebula-realtime"],
       ...gamePrefixes.flatMap((prefix) => [
         [prefix, "/games"],
         [`${prefix}/about`, "/about"],
         [`${prefix}/contact`, "/contact"],
-        [`${prefix}/blog`, "/writing"],
-        [`${prefix}/blog/:slug`, "/writing/:slug"],
+        [`${prefix}/blog`, "/blog"],
+        [`${prefix}/blog/:slug`, "/blog/:slug"],
         [`${prefix}/games`, "/games#archive"],
         [`${prefix}/games/:slug`, "/games/:slug"],
         [`${prefix}/projects`, "/games#archive"],

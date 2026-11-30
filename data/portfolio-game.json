@@ -1258,8 +1258,15 @@
   ],
   "blogs": [
     {
+      "slug": "chicken-panic-playtesting",
+      "title": "Chicken Panic: From Prototype to Playtesting",
+      "description": "How our mobile prototype connects joystick and camera controls with catching and delivering a flock.",
+      "tags": ["devlog", "playtesting", "Unity"],
+      "linkedin": "https://in.linkedin.com/company/stopwatchgames"
+    },
+    {
       "slug": "game-design-patterns",
-      "title": "🔧 Taking a Close Look at Game Design with Game Programming Patterns 🎮",
+      "title": "Game Design with Game Programming Patterns",
       "description": "Six patterns from Robert Nystrom’s book and how I apply them to game development.",
       "date": "2024-08-15",
       "tags": [
@@ -1287,7 +1294,7 @@
     {
       "slug": "looming-shadows-journey-begins",
       "linkedin": "",
-      "title": "Looming Shadows — The Journey Begins! 🌑",
+      "title": "Looming Shadows: The Journey Begins",
       "description": "The first look at the Shadow Castle, its tilesets, and the light-and-shadow mechanics.",
       "tags": [
         "game design",
@@ -1298,7 +1305,7 @@
     {
       "slug": "castle-map-and-enemy-brainstorming",
       "linkedin": "",
-      "title": "Castle Map Progress & Enemy Brainstorming! 🚀",
+      "title": "Castle Map Progress and Enemy Brainstorming",
       "description": "A Looming Shadows level design update on castle rooms, secret passages, and enemy concepts.",
       "tags": [
         "level design",

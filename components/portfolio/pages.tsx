@@ -6,6 +6,7 @@ import type { Metadata } from "next";
 import { ArchitectureDiagram, ExperienceList, ProjectFeature, ProjectRow, WorkingLinks } from "./work";
 import { EventPreview, GameJamList } from "./activity";
 import { LeadMedia, ProjectMedia, remainingMedia } from "./media";
+import { DocOrbitDiagram } from "./portfolio-diagrams";
 import { ProjectArchive } from "./project-archive";
 import { activities, activityProjects, activityTitle, featuredFor, linksFor, projectCover, projectMediaFor, projectsFor, tracks, type PortfolioProject, type Track } from "@/lib/portfolio";
 
@@ -25,7 +26,10 @@ export function TrackPage({ track }: { track: Track }) {
       <section className="page-intro">
         <h1>{info.title}</h1>
         <p>{info.summary}</p>
-        <a className="button button-dark" href={info.resume}>{info.resumeLabel} <Download size={17} aria-hidden="true" /></a>
+        <div className="track-actions">
+          <Link className="button button-dark" href="#archive">{track === "games" ? "All games" : "All software projects"} <ArrowRight size={17} aria-hidden="true" /></Link>
+          <a className="inline-link" href={info.resume}>{info.resumeLabel} <Download size={17} aria-hidden="true" /></a>
+        </div>
       </section>
       <section className="page-section" aria-labelledby="featured-title">
         <div className="section-heading"><h2 id="featured-title">{track === "games" ? "Featured games" : "Featured projects"}</h2></div>
@@ -42,10 +46,6 @@ export function TrackPage({ track }: { track: Track }) {
           </div>
         )}
       </section>
-      <section className="page-section" aria-labelledby="track-experience">
-        <div className="section-heading"><h2 id="track-experience">Experience</h2></div>
-        <ExperienceList items={info.experience} detailed />
-      </section>
       <section className="page-section" id="archive" aria-labelledby="archive-title">
         <div className="section-heading"><h2 id="archive-title">Project archive</h2></div>
         <ProjectArchive entries={archive.map((project) => ({
@@ -54,6 +54,10 @@ export function TrackPage({ track }: { track: Track }) {
           category: categoryLabels[project.category] ?? project.category,
           row: <ProjectRow project={project} />,
         }))} />
+      </section>
+      <section className="page-section" aria-labelledby="track-experience">
+        <div className="section-heading"><h2 id="track-experience">Experience</h2></div>
+        <ExperienceList items={info.experience} detailed />
       </section>
       <EventPreview track={track} title={track === "games" ? "Launches & workshops" : "Hackathons & showcases"} />
       {track === "games" ? <GameJamList /> : null}
@@ -149,9 +153,11 @@ function ProjectNotes({ project }: { project: PortfolioProject }) {
 }
 
 const relatedWriting: Record<string, { href: string; label: string }> = {
-  "the-keyhole": { href: "/writing/infinite-dread", label: "Read the procedural horror devlog" },
-  fasteroid: { href: "/writing/fasteroid-closed-test-to-launch", label: "Read the closed test to launch write-up" },
-  "looming-shadows": { href: "/writing/looming-shadows-platformer-pivot", label: "Read the platformer design retrospective" },
+  docorbit: { href: "/blog/docorbit-walkthrough", label: "Read the documentation search walkthrough" },
+  "chicken-panic": { href: "/blog/chicken-panic-playtesting", label: "Read the playtesting devlog" },
+  "the-keyhole": { href: "/blog/infinite-dread", label: "Read the procedural horror devlog" },
+  fasteroid: { href: "/blog/fasteroid-closed-test-to-launch", label: "Read the closed test to launch write-up" },
+  "looming-shadows": { href: "/blog/looming-shadows-platformer-pivot", label: "Read the platformer design retrospective" },
 };
 
 export function CasePage({ track, slug }: { track: Track; slug: string }) {
@@ -207,6 +213,8 @@ export function CasePage({ track, slug }: { track: Track; slug: string }) {
           </div>
           <figcaption>Fasteroid gameplay and main menu on Android.</figcaption>
         </figure>
+      ) : slug === "docorbit" ? (
+        <DocOrbitDiagram />
       ) : slug === "socioconnect" ? (
         <SocioConnectFlow />
       ) : slug === "go-json-db" ? (

@@ -37,14 +37,18 @@ export function ArchitectureDiagram() {
     <div className="architecture">
       <div className="architecture-head"><span>NebulaRealtime</span><span>System diagram</span></div>
       <div className="architecture-map">
+        <svg className="architecture-route-svg" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path d="M85 65C198 65 205 102 300 102S404 65 515 65M300 102v68" />
+          <circle cx="85" cy="65" r="6" /><circle cx="515" cy="65" r="6" /><circle cx="300" cy="170" r="6" />
+        </svg>
         <ol className="architecture-flow" aria-label="Match data path">
-          <li><Gamepad2 aria-hidden="true" size={20} /><span>Game client</span></li>
-          <li className="architecture-server"><Server aria-hidden="true" size={21} /><span>Game server</span></li>
-          <li><Database aria-hidden="true" size={20} /><span>PostgreSQL</span></li>
+          <li><Gamepad2 aria-hidden="true" size={20} /><span>Player input</span></li>
+          <li className="architecture-server"><Server aria-hidden="true" size={21} /><span>Validate on tick</span></li>
+          <li><Database aria-hidden="true" size={20} /><span>Match history</span></li>
         </ol>
         <div className="architecture-redis"><Layers3 aria-hidden="true" size={16} /><span>Redis coordination</span></div>
       </div>
-      <div className="architecture-foot"><span>WebSocket input</span><span>Server authority</span><span>Match history</span></div>
+      <div className="architecture-foot"><span>WebSocket input</span><span>Server authority</span><span>PostgreSQL</span></div>
     </div>
   );
 }
