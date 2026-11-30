@@ -169,6 +169,7 @@
   },
   {
     "id": "ikhtiyaar",
+    "collection": "professional",
     "name": "Ikhtiyaar",
     "description": "An early freelance website project for an NGO.",
     "engine": "Web development",
@@ -210,6 +211,7 @@
   },
   {
     "id": "india-gold-trading",
+    "collection": "professional",
     "name": "India Gold Trading",
     "description": "An early freelance website project for a gold trading business, listed on my LinkedIn profile.",
     "engine": "Web development",

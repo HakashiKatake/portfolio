@@ -56,6 +56,7 @@ export interface Project {
   featured?: boolean;
   links?: { play?: string; github?: string; store?: string; linkedin?: string; demo?: string };
   engagement?: "personal" | "team";
+  collection?: "professional";
   teamSize?: number;
   responsibilities?: string[];
   learning?: {

@@ -1,60 +1,57 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, Download } from "lucide-react";
+import { ArrowDown, ArrowLeft, ArrowRight, Download } from "lucide-react";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { ArchitectureDiagram, ExperienceList, ProjectFeature, ProjectRow, WorkingLinks } from "./work";
+import { ArchitectureDiagram, ExperienceList, WorkingLinks } from "./work";
 import { EventPreview, GameJamList } from "./activity";
 import { LeadMedia, ProjectMedia, remainingMedia } from "./media";
 import { DocOrbitDiagram } from "./portfolio-diagrams";
-import { ProjectArchive } from "./project-archive";
-import { activities, activityProjects, activityTitle, featuredFor, linksFor, projectCover, projectMediaFor, projectsFor, tracks, type PortfolioProject, type Track } from "@/lib/portfolio";
+import { ProjectGallery } from "./project-gallery";
+import { ProjectExhibit } from "./project-exhibit";
+import { activities, activityProjects, activityTitle, gameJams, linksFor, projectCover, projectMediaFor, projectsFor, tracks, type PortfolioProject, type Track } from "@/lib/portfolio";
 
-const categoryLabels: Record<string, string> = {
-  mobile: "Mobile", pc: "PC", gamejam: "Game jam", personal: "Personal project", tools: "Tools",
+const projectTypes: Record<string, string> = {
+  mobile: "Mobile", pc: "PC", gamejam: "Game Jam", personal: "Independent Project", tools: "Developer Tools",
   saas: "SaaS", ecommerce: "E-commerce", backend: "Backend", systems: "Systems",
-  ai: "AI", fullstack: "Full stack", automation: "Automation", devsecops: "DevSecOps", healthtech: "Health tech",
+  ai: "AI", fullstack: "Full Stack", automation: "Automation", devsecops: "DevSecOps", healthtech: "Health Tech",
 };
 
 export function TrackPage({ track }: { track: Track }) {
   const info = tracks[track];
-  const featured = featuredFor(track);
-  const archive = projectsFor(track);
+  const projects = projectsFor(track);
+  const bySlug = new Map(projects.map((project) => [project.slug, project]));
+  const prioritized = [...new Set([...info.featured, ...bySlug.keys()])]
+    .map((slug) => bySlug.get(slug))
+    .filter((project) => project !== undefined);
+  const collections = [
+    { id: "professional-projects", title: "Professional Projects", description: track === "games" ? "Studio productions, from prototypes in playtesting to shipped games." : "Product development and freelance client work.", professional: true },
+    { id: "personal-projects", title: track === "games" ? "Game Jams & Personal Projects" : "Hackathons & Personal Projects", description: track === "games" ? "Jam entries, team experiments, and games I built while learning new engines." : "Open-source tools, hackathon builds, and independent engineering projects.", professional: false },
+  ].map(({ id, title, description, professional }) => ({
+    id, title, description,
+    entries: prioritized.filter((project) => (project.collection === "professional") === professional)
+      .map((project, index) => {
+        const jam = track === "games" ? gameJams.find(({ project: name }) => name === project.name) : undefined;
+        const context = jam?.name ?? projectTypes[project.category] ?? project.category;
+        return {
+          slug: project.slug,
+          searchText: [project.name, project.description, project.details?.summary, project.details?.role, project.role, project.engine, project.status, project.year, context, title, ...(project.tools ?? []), ...(project.tags ?? [])].filter(Boolean).join(" ").toLocaleLowerCase(),
+          card: <ProjectExhibit project={project} context={context} lead={index === 0} preload={professional && index === 0} />,
+        };
+      }),
+  }));
 
   return (
     <div className={`container page-content track-${track}`}>
       <section className="page-intro">
         <h1>{info.title}</h1>
         <p>{info.summary}</p>
-        <div className="track-actions">
-          <Link className="button button-dark" href="#archive">{track === "games" ? "All games" : "All software projects"} <ArrowRight size={17} aria-hidden="true" /></Link>
+        <nav className="track-actions" aria-label="Project collections">
+          {collections.map(({ id, title }) => <Link key={id} className="collection-jump" href={`#${id}`}>{title} <ArrowDown size={16} aria-hidden="true" /></Link>)}
           <a className="inline-link" href={info.resume}>{info.resumeLabel} <Download size={17} aria-hidden="true" /></a>
-        </div>
+        </nav>
       </section>
-      <section className="page-section" aria-labelledby="featured-title">
-        <div className="section-heading"><h2 id="featured-title">{track === "games" ? "Featured games" : "Featured projects"}</h2></div>
-        {track === "games" ? (
-          <div className="feature-grid">
-            {featured.map((project, index) => <ProjectFeature key={project.slug} project={project} lead={index === 0} />)}
-          </div>
-        ) : (
-          <div className="feature-grid">
-            <ProjectFeature project={featured[0]} />
-            <ul className="project-list track-secondary">
-              {featured.slice(1).map((project) => <ProjectRow key={project.slug} project={project} />)}
-            </ul>
-          </div>
-        )}
-      </section>
-      <section className="page-section" id="archive" aria-labelledby="archive-title">
-        <div className="section-heading"><h2 id="archive-title">Project archive</h2></div>
-        <ProjectArchive entries={archive.map((project) => ({
-          slug: project.slug,
-          searchText: [project.name, project.description, project.role, project.engine, ...(project.tools ?? []), ...(project.tags ?? [])].join(" ").toLocaleLowerCase(),
-          category: categoryLabels[project.category] ?? project.category,
-          row: <ProjectRow project={project} />,
-        }))} />
-      </section>
+      <ProjectGallery collections={collections} />
       <section className="page-section" aria-labelledby="track-experience">
         <div className="section-heading"><h2 id="track-experience">Experience</h2></div>
         <ExperienceList items={info.experience} detailed />
@@ -235,7 +232,7 @@ export function CasePage({ track, slug }: { track: Track; slug: string }) {
         <div className="section-heading"><h2>Events &amp; recognition</h2></div>
         <ul className="writing-list">{relatedEvents.map((event) => <li key={event.slug}><Link href={`/events/${event.slug}`}>{activityTitle(event)} <ArrowRight size={17} aria-hidden="true" /></Link></li>)}</ul>
       </section> : null}
-      <div className="case-next"><Link className="inline-link" href={`/${track}#archive`}>More {track === "games" ? "games" : "software projects"} <ArrowRight size={17} aria-hidden="true" /></Link></div>
+      <div className="case-next"><Link className="inline-link" href={`/${track}#${project.collection === "professional" ? "professional-projects" : "personal-projects"}`}>More {track === "games" ? "games" : "software projects"} <ArrowRight size={17} aria-hidden="true" /></Link></div>
     </div>
   );
 }

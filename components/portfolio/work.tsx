@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, Database, Gamepad2, Layers3, Server } from "lucide-react";
+import { ArrowUpRight, Database, Gamepad2, Layers3, Server } from "lucide-react";
 import { projectCover, type EvidenceLink, type Experience, type PortfolioProject } from "@/lib/portfolio";
 
 export function WorkingLinks({ links }: { links: EvidenceLink[] }) {
@@ -13,22 +13,6 @@ export function WorkingLinks({ links }: { links: EvidenceLink[] }) {
         </a>
       ))}
     </div>
-  );
-}
-
-export function ProjectRow({ project }: { project: PortfolioProject }) {
-  const preview = projectCover(project);
-  return (
-    <li>
-      <Link className="project-row" href={project.href}>
-        <span className="project-row-info">
-          {preview ? <span className="project-thumbnail"><Image src={preview.src} alt="" fill sizes="104px" /></span> : null}
-          <span className="project-row-label"><strong>{project.name}</strong><span>{project.details?.status ?? project.status ?? project.engine}</span></span>
-        </span>
-        <span className="project-row-summary">{project.details?.summary ?? project.description}</span>
-        <span className="project-row-end"><span>{project.year}</span><ArrowRight size={19} aria-hidden="true" /></span>
-      </Link>
-    </li>
   );
 }
 

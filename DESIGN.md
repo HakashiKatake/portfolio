@@ -99,14 +99,14 @@ Surface color, size, alignment and fine rules provide separation. Let the projec
 
 ## Shapes
 
-Use asymmetrical curves for featured artwork, article covers, and the boundary between the hero and selected work. Keep utility controls and archives simple. Give focused links a clearly visible outline and offset.
+Use asymmetrical curves for featured artwork, article covers, and the boundary between the hero and selected work. Keep utility controls simple and frame the two project collections with restrained SVG paths. Give focused links a clearly visible outline and offset.
 
 ## Components
 
 - The wordmark and six text links provide the primary navigation on desktop and mobile.
 - A project feature pairs artwork or a diagram with an explicit title, concise summary and a visible link destination. The architecture diagram describes a real project and labels its main path.
 - Track pages link directly to the relevant PDF. Case pages place any source, store or play actions beside the title and role metadata.
-- Lists give the archive and experience conventional reading order. Benchmark data uses a native table with workload and conditions.
+- Games and Software each open into two visible project collections. Studio and client work appear under Professional Projects, with jams, hackathons, open-source tools and other independent work in the second collection. Each collection starts with a lead project and continues into an artwork-led gallery. Use original artwork and video posters where available. SVG illustrations show documented project workflows when screenshots are unavailable. Search covers both collections. Benchmark data uses a native table with workload and conditions.
 - Event previews use real photography with links to full event write-ups. Case and event galleries preserve image proportions and open a keyboard- and touch-operable viewer with captions. Original image links serve as the direct destination when JavaScript is unavailable. Project clips begin on request with native controls. Project, article, and event detail pages place playable video above the title when available. Image-led pages reuse the listing cover and open it in the same photo viewer.
 - The Blog brings together game devlogs, engineering notes, and learning posts. A procedural maze diagram and the DocOrbit workflow show processes with SVG and short factual labels. Existing writing URLs redirect to the matching blog pages.
 - The Resume page opens with the role-specific PDFs. The Interactive tab exposes a filterable timeline of roles, project evidence and event photos.

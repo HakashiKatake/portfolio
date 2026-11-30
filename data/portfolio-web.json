@@ -119,6 +119,7 @@
     },
     {
       "id": "socioconnect",
+      "collection": "professional",
       "name": "SocioConnect",
       "description": "Centralized social media management SaaS - create once, publish everywhere. Omnichannel composer, platform-specific customization, scheduling, unified inbox, and analytics for creators and agencies.",
       "engine": "Next.js + React",
