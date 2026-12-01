@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
       ["/writing/:slug", "/blog/:slug"],
       ["/software/nebularealtime", "/software/nebula-realtime"],
       ...gamePrefixes.flatMap((prefix) => [
-        [prefix, "/games"],
+        [prefix, prefix.endsWith("/cool") ? "/games/cool" : "/games"],
         [`${prefix}/about`, "/about"],
         [`${prefix}/contact`, "/contact"],
         [`${prefix}/blog`, "/blog"],
@@ -23,7 +23,7 @@ const nextConfig: NextConfig = {
         [`${prefix}/projects/:slug`, "/games/:slug"],
       ]),
       ...softwarePrefixes.flatMap((prefix) => [
-        [prefix, "/software"],
+        [prefix, prefix.endsWith("/cool") ? "/software/cool" : "/software"],
         [`${prefix}/about`, "/about"],
         [`${prefix}/contact`, "/contact"],
         [`${prefix}/projects`, "/software#archive"],
